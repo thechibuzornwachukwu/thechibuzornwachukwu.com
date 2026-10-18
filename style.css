@@ -112,59 +112,18 @@ em, i, cite, dfn, var, address { font-style: normal; }
 
 html {
   scroll-behavior: smooth;
+  --zoom: 1;
 }
 
-body {
-  font-family: var(--font-main);
-  font-weight: 300;
-  line-height: 1.6;
-  color: var(--color-text);
-  background: #fff;
-  -webkit-font-smoothing: antialiased;
-}
-
-img {
-  max-width: 100%;
-  display: block;
-}
-
-a {
-  text-decoration: none;
-  color: var(--color-primary);
-  transition: color 0.2s ease;
-}
-
-a:hover {
-  color: var(--color-accent);
-}
-
-ul {
-  list-style: none;
-}
-
-h1, h2, h3, h4 {
-  color: var(--color-heading);
-  line-height: 1.2;
-}
-
-h1 {
-  font-size: 48px;
-  font-weight: 700;
-}
-
-h2 {
-  font-size: 36px;
-  font-weight: 700;
-}
-
-h3 {
-  font-size: 30px;
-  font-weight: 700;
-}
-
-h4 {
-  font-size: 24px;
-  font-weight: 500;
+/* Desktop default scale: matches what the site looked like at 125% browser
+   zoom. Starts at 1380px so the zoomed layout width (1380 / 1.25 = 1104px)
+   stays above every existing max-width breakpoint; tablets and phones are
+   untouched. */
+@media (min-width: 1380px) {
+  html {
+    zoom: 1.25;
+    --zoom: 1.25;
+  }
 }
 
 /* ============================================
@@ -2084,6 +2043,7 @@ h1.about-intro__lead {
 
 .visually-hidden {
   position: absolute;
+  left: 0;
   width: 1px;
   height: 1px;
   overflow: hidden;
@@ -2977,6 +2937,86 @@ h1.about-intro__lead {
    the logo well before 768px (tested wrapping up to ~1000px with the
    larger logo and "About Chibuzor" label). Only the logo and hamburger
    show below this; the rest lives in the full-screen overlay. */
+/* Under the desktop zoom (see html rule), laptops between 1380 and 1700px only get 1104 to 1360
+   layout px, which the full-size nav (~1215px) overflows. Tighten it. */
+@media (min-width: 1380px) and (max-width: 1700px) {
+  .site-nav {
+    padding: 0 40px;
+  }
+
+  .nav-logo {
+    font-size: 2rem;
+  }
+
+  .nav-links {
+    gap: 26px;
+  }
+
+  .nav-links a:not(.nav-logo):not(.nav-cta),
+  .nav-cta {
+    font-size: 15.5px;
+  }
+
+  .nav-cta {
+    padding: 10px 22px;
+  }
+}
+
+body {
+  font-family: var(--font-main);
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  /* 100vw full-bleed blocks include the scrollbar width; stop the sideways scroll */
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-primary);
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--color-accent);
+}
+
+ul {
+  list-style: none;
+}
+
+h1, h2, h3, h4 {
+  color: var(--color-heading);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+h4 {
+  font-size: 24px;
+  font-weight: 500;
+}
+
 @media (max-width: 1080px) {
   .site-nav {
     padding: 0 24px;
@@ -6327,11 +6367,11 @@ h1.about-intro__lead {
 
 /* Essay pages: signup runs edge to edge; content stays on the essay's text column */
 .article-detail .essay-subscribe:not(.essay-subscribe--wide) {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
+  width: calc(100vw / var(--zoom));
+  margin-left: calc(50% - 50vw / var(--zoom));
   border-radius: 0;
-  padding-left: max(24px, calc((100vw - 640px) / 2));
-  padding-right: max(24px, calc((100vw - 640px) / 2));
+  padding-left: max(24px, calc((100vw / var(--zoom) - 640px) / 2));
+  padding-right: max(24px, calc((100vw / var(--zoom) - 640px) / 2));
 }
 
 /* Uniform essay heading style, reverted on request (kept for reference):
@@ -6354,11 +6394,11 @@ h1.about-intro__lead {
 
 /* Homepage signup: edge to edge too; content stays on the 1040px editorial column */
 .essay-subscribe--wide {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
+  width: calc(100vw / var(--zoom));
+  margin-left: calc(50% - 50vw / var(--zoom));
   border-radius: 0;
-  padding-left: max(24px, calc((100vw - 1040px) / 2));
-  padding-right: max(24px, calc((100vw - 1040px) / 2));
+  padding-left: max(24px, calc((100vw / var(--zoom) - 1040px) / 2));
+  padding-right: max(24px, calc((100vw / var(--zoom) - 1040px) / 2));
 }
 
 /* Cover credit under the essay's top image */
@@ -6574,5 +6614,364 @@ h1.about-intro__lead {
   .wwm-inquiry > *,
   .wwm-confirm {
     transition: none;
+  }
+}
+
+/* ============================================
+   Portfolio (v2)   two-pane project browser
+   Filter bar on top, project list on the left, the selected project on the right.
+   Without work.js (.work lacks .is-ready) every project is shown in full, stacked.
+   ============================================ */
+.work {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 140px 56px 96px;
+}
+
+.work__head {
+  max-width: 640px;
+  margin-bottom: 36px;
+}
+
+.work__title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 56px;
+  line-height: 1.05;
+  margin-bottom: 14px;
+}
+
+.work__intro {
+  font-size: 18px;
+  color: var(--color-muted);
+}
+
+/* Filters: plain text tabs with an underline, not pills */
+.work__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 40px;
+}
+
+.work__filter {
+  position: relative;
+  background: none;
+  border: none;
+  padding: 12px 0 14px;
+  font-family: var(--font-main);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.work__filter::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--color-primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.work__filter:hover,
+.work__filter[aria-pressed="true"] {
+  color: var(--color-primary);
+}
+
+.work__filter[aria-pressed="true"]::after {
+  transform: scaleX(1);
+}
+
+.work__filter:focus-visible,
+.work__item:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.work__count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-muted);
+  margin-left: 2px;
+}
+
+/* Without JS the list and filters have nothing to drive, so only the projects show */
+.work:not(.is-ready) .work__filters,
+.work:not(.is-ready) .work__list {
+  display: none;
+}
+
+.work:not(.is-ready) .work-project + .work-project {
+  margin-top: 64px;
+  padding-top: 64px;
+  border-top: 1px solid var(--color-border);
+}
+
+.work__group {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-muted);
+  margin: 0 0 8px 14px;
+}
+
+.work__items + .work__group {
+  margin-top: 28px;
+}
+
+.work__item {
+  display: block;
+  scroll-margin-top: 96px; /* clears the fixed nav when an item is scrolled into view */
+  padding: 11px 14px;
+  border-left: 2px solid transparent;
+  border-radius: 0 6px 6px 0;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.work__item:hover {
+  background: var(--color-light);
+}
+
+.work__item[aria-current="true"] {
+  background: var(--color-light);
+  border-left-color: var(--color-primary);
+}
+
+.work__item-name {
+  display: block;
+  font-size: 15.5px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--color-heading);
+}
+
+.work__item-meta {
+  display: block;
+  margin-top: 3px;
+  font-size: 12.5px;
+  color: var(--color-muted);
+}
+
+.work__empty {
+  padding: 12px 14px;
+  color: var(--color-muted);
+}
+
+/* Detail */
+.is-ready .work-project {
+  display: none;
+}
+
+.is-ready .work-project.is-active {
+  display: block;
+  animation: workIn 0.3s ease;
+}
+
+@keyframes workIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.work-project__cats {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-secondary);
+  margin-bottom: 10px;
+}
+
+.work-project__name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 42px;
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+.work-project__lede {
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--color-text);
+  font-weight: 400;
+  max-width: 62ch;
+  margin-bottom: 28px;
+}
+
+.work-project__shot {
+  display: block;
+  margin-bottom: 32px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(40, 2, 1, 0.12);
+}
+
+.work-project__body p {
+  font-size: 16.5px;
+  line-height: 1.75;
+  max-width: 68ch;
+  margin-bottom: 18px;
+}
+
+.work-project__outcome,
+.work-project__tools {
+  max-width: 68ch;
+  margin-top: 28px;
+  padding: 20px 24px;
+  background: var(--color-light);
+  border-radius: 8px;
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+.work-project__outcome span,
+.work-project__tools span {
+  display: block;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 6px;
+}
+
+.work-project__link {
+  margin-top: 28px;
+}
+
+.work-project__link .link-arrow,
+.work__more .link-arrow {
+  font-size: 13px;
+}
+
+.work__more {
+  margin-top: 72px;
+  padding-top: 28px;
+  border-top: 1px solid var(--color-border);
+}
+
+/* Desktop: two panes. The list sticks and scrolls on its own. */
+@media (min-width: 900px) {
+  .work__layout {
+    scroll-margin-top: 108px;
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    gap: 56px;
+    align-items: start;
+  }
+
+  .is-ready .work__list {
+    position: sticky;
+    top: 108px;
+    max-height: calc(100vh / var(--zoom) - 132px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 8px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+  }
+
+  .is-ready .work__detail {
+    min-height: calc(100vh / var(--zoom) - 132px);
+    padding-top: 6px;
+  }
+}
+
+/* Mobile: filters scroll sideways, the detail opens under the tapped title */
+@media (max-width: 899px) {
+  .work {
+    padding: 112px 24px 72px;
+  }
+
+  .work__title {
+    font-size: 40px;
+  }
+
+  .work__intro {
+    font-size: 16px;
+  }
+
+  .work__filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 22px;
+    margin: 0 -24px 28px;
+    padding: 0 24px;
+    scrollbar-width: none;
+  }
+
+  .work__filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .work__group {
+    margin-left: 0;
+  }
+
+  .work__item {
+    position: relative;
+    padding: 14px 36px 14px 0;
+    border-left: none;
+    border-bottom: 1px solid var(--color-border);
+    border-radius: 0;
+  }
+
+  .work__item:hover,
+  .work__item[aria-current="true"] {
+    background: none;
+  }
+
+  /* Chevron shows the title opens and closes */
+  .work__item::after {
+    content: '';
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    width: 8px;
+    height: 8px;
+    border-right: 1.5px solid var(--color-muted);
+    border-bottom: 1.5px solid var(--color-muted);
+    transform: translateY(-70%) rotate(45deg);
+    transition: transform 0.25s ease;
+  }
+
+  .work__item[aria-current="true"]::after {
+    transform: translateY(-30%) rotate(-135deg);
+    border-color: var(--color-primary);
+  }
+
+  .work__item[aria-current="true"] .work__item-name {
+    color: var(--color-primary);
+  }
+
+  .is-ready .work__detail {
+    padding: 24px 0 32px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .is-ready .work-project__name {
+    display: none; /* the title is right above it already */
+  }
+
+  .work-project__name {
+    font-size: 32px;
+  }
+
+  .work-project__lede {
+    font-size: 17px;
+  }
+
+  .work-project__outcome,
+  .work-project__tools {
+    padding: 16px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-ready .work-project.is-active {
+    animation: none;
   }
 }

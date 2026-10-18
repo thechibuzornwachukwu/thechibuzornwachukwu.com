@@ -35,8 +35,7 @@
           <a href="/press-kit" role="menuitem">Press Kit</a>
         </div>
       </div>
-      <a href="/contact">Contact</a>
-      <a href="/work-with-me" class="nav-cta">Work With Me</a>
+      <a href="/work-with-me" class="nav-cta">Reach Chibuzor</a>
     </div>
     <button class="menu-toggle" aria-label="Toggle menu">
       <span></span><span></span><span></span>
@@ -56,12 +55,297 @@
           <a href="/press-kit">Press Kit</a>
         </div>
       </div>
-      <a href="/contact">Contact</a>
-      <a href="/work-with-me" class="nav-cta">Work With Me</a>
+      <a href="/work-with-me" class="nav-cta">Reach Chibuzor</a>
     </div>
   </div>
 
-  <!-- Quotla: full-bleed dark band, doubles as this page's hero (same device as About's Bio section) -->
+  <!-- Portfolio (v2): filter bar, project list on the left, selected project on the right.
+       Every project is plain HTML below, so search engines, LLMs and visitors without
+       JavaScript still get all of it, stacked. work.js turns it into the two-pane browser. -->
+  <main class="work" id="work">
+    <header class="work__head">
+      <h1 class="work__title">Selected Work</h1>
+      <p class="work__intro">Products, research and data projects across AI governance, product management and software.</p>
+    </header>
+
+    <div class="work__filters" role="toolbar" aria-label="Filter projects by area">
+      <button type="button" class="work__filter" data-filter="all" aria-pressed="true">All <span class="work__count">31</span></button>
+      <button type="button" class="work__filter" data-filter="governance" aria-pressed="false">AI Governance <span class="work__count">2</span></button>
+      <button type="button" class="work__filter" data-filter="ethics" aria-pressed="false">Ethics <span class="work__count">3</span></button>
+      <button type="button" class="work__filter" data-filter="product" aria-pressed="false">Product Management <span class="work__count">4</span></button>
+      <button type="button" class="work__filter" data-filter="software" aria-pressed="false">Software <span class="work__count">13</span></button>
+      <button type="button" class="work__filter" data-filter="research" aria-pressed="false">Research <span class="work__count">2</span></button>
+      <button type="button" class="work__filter" data-filter="data" aria-pressed="false">Data &amp; Analytics <span class="work__count">25</span></button>
+    </div>
+
+    <div class="work__layout">
+      <nav class="work__list" aria-label="Projects">
+        <p class="work__group">Featured</p>
+        <ul class="work__items">
+        <li><a href="#quotla" class="work__item" data-tags="product software"><span class="work__item-name">Quotla</span><span class="work__item-meta">Product Management &middot; Software</span></a></li>
+        <li><a href="#adversarial-attacks-on-rag-based-large-language-models" class="work__item" data-tags="research software governance"><span class="work__item-name">Adversarial Attacks on RAG-based Large Language Models</span><span class="work__item-meta">Research &middot; Software &middot; AI Governance</span></a></li>
+        <li><a href="#testifi" class="work__item" data-tags="product software ethics"><span class="work__item-name">Testifi</span><span class="work__item-meta">Product Management &middot; Software &middot; Ethics</span></a></li>
+        <li><a href="#ai-governance-and-assurance" class="work__item" data-tags="governance ethics"><span class="work__item-name">AI Governance &amp; Assurance</span><span class="work__item-meta">AI Governance &middot; Ethics</span></a></li>
+        <li><a href="#bluesky-scraper" class="work__item" data-tags="software data research"><span class="work__item-name">BlueSky Scraper</span><span class="work__item-meta">Software &middot; Data &amp; Analytics &middot; Research</span></a></li>
+        <li><a href="#safe-signal" class="work__item" data-tags="product ethics"><span class="work__item-name">Safe Signal</span><span class="work__item-meta">Product Management &middot; Ethics</span></a></li>
+        </ul>
+        <p class="work__group">Archive</p>
+        <ul class="work__items">
+        <li><a href="#project-valor-ai" class="work__item" data-tags="product software data"><span class="work__item-name">Project Valor AI</span><span class="work__item-meta">Product Management &middot; Software &middot; Data &amp; Analytics</span></a></li>
+        <li><a href="#fileconverter" class="work__item" data-tags="software"><span class="work__item-name">FileConverter</span><span class="work__item-meta">Software</span></a></li>
+        <li><a href="#assessing-business-and-sales-trends" class="work__item" data-tags="data"><span class="work__item-name">Assessing Business &amp; Sales Trends</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#employee-performance-and-attrition" class="work__item" data-tags="data"><span class="work__item-name">Employee Performance &amp; Attrition</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#movie-licensing-prediction" class="work__item" data-tags="data"><span class="work__item-name">Movie Licensing Prediction</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#assessing-inflation-and-food-prices-in-nigeria" class="work__item" data-tags="data"><span class="work__item-name">Assessing Inflation &amp; Food Prices in Nigeria</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#collecting-and-assessing-nimc-enrolments" class="work__item" data-tags="software data"><span class="work__item-name">Collecting &amp; Assessing NIMC Enrolments</span><span class="work__item-meta">Software &middot; Data &amp; Analytics</span></a></li>
+        <li><a href="#retail-analytics-for-roduct-retail-co" class="work__item" data-tags="data"><span class="work__item-name">Retail Analytics for Roduct Retail Co.</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#in-depth-analysis-of-transactions-and-products" class="work__item" data-tags="data"><span class="work__item-name">In-depth Analysis of Transactions and Products</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#analysis-of-call-centre-trends" class="work__item" data-tags="data"><span class="work__item-name">Analysis of Call Centre Trends</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#end-to-end-spotify-analysis" class="work__item" data-tags="software data"><span class="work__item-name">End-to-end Spotify Analysis</span><span class="work__item-meta">Software &middot; Data &amp; Analytics</span></a></li>
+        <li><a href="#history-and-insights-into-father-s-day" class="work__item" data-tags="data"><span class="work__item-name">History and Insights into Father's Day</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#screen-time-analytics" class="work__item" data-tags="data"><span class="work__item-name">Screen Time Analytics</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#uk-travel-and-ticket-sales" class="work__item" data-tags="data"><span class="work__item-name">UK Travel &amp; Ticket Sales</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#tuberculosis-in-nigeria-and-west-africa" class="work__item" data-tags="data"><span class="work__item-name">Tuberculosis in Nigeria and West Africa</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#movie-book-recommendation-engine" class="work__item" data-tags="software data"><span class="work__item-name">Movie, Book Recommendation Engine</span><span class="work__item-meta">Software &middot; Data &amp; Analytics</span></a></li>
+        <li><a href="#numerical-methods-and-viz" class="work__item" data-tags="software data"><span class="work__item-name">Numerical Methods and Viz</span><span class="work__item-meta">Software &middot; Data &amp; Analytics</span></a></li>
+        <li><a href="#kpmg-au-data-analytics-simulation" class="work__item" data-tags="data"><span class="work__item-name">KPMG AU Data Analytics Simulation</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#medical-insurance-analysis" class="work__item" data-tags="data"><span class="work__item-name">Medical Insurance Analysis</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#analysis-of-market-fire-incidents-in-nigeria" class="work__item" data-tags="data"><span class="work__item-name">Analysis of Market Fire Incidents in Nigeria</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#google-search-results-scraper" class="work__item" data-tags="software data"><span class="work__item-name">Google Search Results Scraper</span><span class="work__item-meta">Software &middot; Data &amp; Analytics</span></a></li>
+        <li><a href="#crime-trends-in-west-africa" class="work__item" data-tags="software data"><span class="work__item-name">Crime Trends in West Africa</span><span class="work__item-meta">Software &middot; Data &amp; Analytics</span></a></li>
+        <li><a href="#jumia-review-scraping-and-sentiment-analysis" class="work__item" data-tags="software data"><span class="work__item-name">Jumia Review Scraping &amp; Sentiment Analysis</span><span class="work__item-meta">Software &middot; Data &amp; Analytics</span></a></li>
+        <li><a href="#overview-of-commodity-processing-points-in-nigeria" class="work__item" data-tags="data"><span class="work__item-name">Overview of Commodity Processing Points in Nigeria</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        <li><a href="#linear-regression-for-advertising" class="work__item" data-tags="data"><span class="work__item-name">Linear Regression for Advertising</span><span class="work__item-meta">Data &amp; Analytics</span></a></li>
+        </ul>
+        <p class="work__empty" hidden>No projects in this area yet.</p>
+      </nav>
+
+      <div class="work__detail">
+      <article class="work-project" id="quotla" data-tags="product software">
+        <p class="work-project__cats">Product Management &middot; Software</p>
+        <h2 class="work-project__name">Quotla</h2>
+        <p class="work-project__lede">AI-native business operating system for African small businesses</p>
+        <a class="work-project__shot" href="https://quotla.app" target="_blank" rel="noopener">
+          <img src="../assets/images/portfolio/quotla-app-preview.png" alt="Quotla product landing page" loading="lazy">
+        </a>
+        <div class="work-project__body">
+          <p>Small business owners often manage quotes, invoices, expenses, inventory and customer records across WhatsApp, notebooks, spreadsheets and disconnected tools. This creates unnecessary administrative work and makes it harder to understand the state of the business.</p>
+          <p>I built Quotla to bring these workflows into one platform, starting with quoting and invoicing and expanding toward broader business management. I conducted user research to understand friction across B2B and B2C workflows, then designed and engineered a document management system with automated tax logic, multi-currency support and AI-assisted content generation.</p>
+          <p>The product is now live and has evolved toward a more ambitious direction: an AI-native business assistant that allows owners to complete business tasks conversationally, including through WhatsApp.</p>
+        </div>
+        <p class="work-project__outcome"><span>Outcome</span> Reduced manual work around business documentation, created a scalable foundation for broader financial and operational workflows, and validated a product direction around making business management accessible to non-technical users.</p>
+        <p class="work-project__link"><a href="https://quotla.app" target="_blank" rel="noopener" class="link-arrow">Visit quotla.app</a></p>
+      </article>
+      <article class="work-project" id="adversarial-attacks-on-rag-based-large-language-models" data-tags="research software governance">
+        <p class="work-project__cats">Research &middot; Software &middot; AI Governance</p>
+        <h2 class="work-project__name">Adversarial Attacks on RAG-based Large Language Models</h2>
+        <p class="work-project__lede">AI Security &amp; Evaluation Research</p>
+        <div class="work-project__body">
+          <p>Retrieval-Augmented Generation improves the reliability of language models by grounding responses in external information, but the retrieval and generation pipeline can still be manipulated by adversarial inputs.</p>
+          <p>For my undergraduate research, I investigated how adversarial text perturbations could affect a RAG system's ability to retrieve relevant information and maintain semantic integrity. I developed a hybrid retrieval pipeline combining FAISS vector search and TF-IDF keyword retrieval, followed by cross-encoder reranking and FLAN-T5 answer generation.</p>
+          <p>I then introduced adversarial transformations such as synonym substitution and word deletion, developed an Adversarial Risk Index and additional similarity measures to evaluate the resulting changes, and built an interactive Gradio interface for testing normal and adversarial responses.</p>
+        </div>
+        <p class="work-project__outcome"><span>Outcome</span> Produced a modular RAG security evaluation system that made adversarial behaviour measurable and observable. The work established the technical foundation for my broader interest in AI security, evaluation and governance.</p>
+      </article>
+      <article class="work-project" id="testifi" data-tags="product software ethics">
+        <p class="work-project__cats">Product Management &middot; Software &middot; Ethics</p>
+        <h2 class="work-project__name">Testifi</h2>
+        <p class="work-project__lede">Building safer digital spaces for personal testimony and community stories</p>
+        <div class="work-project__body">
+          <p>Sharing personal experiences online can create tension between community participation, privacy and personal control. Testifi was built around the idea of giving people a structured space to share testimonies while retaining greater control over how their stories are presented.</p>
+          <p>I conducted user and market research, synthesised more than 40 qualitative responses and translated the findings into the product roadmap. Working with the design team, I also reworked onboarding around accessibility and then helped build the functional MVP using TypeScript, Supabase and Claude Code.</p>
+        </div>
+        <p class="work-project__outcome"><span>Outcome</span> The MVP attracted more than four dozen active users within its first week and created a feedback loop for validating the product's core assumptions through real user behaviour.</p>
+      </article>
+      <article class="work-project" id="ai-governance-and-assurance" data-tags="governance ethics">
+        <p class="work-project__cats">AI Governance &middot; Ethics</p>
+        <h2 class="work-project__name">AI Governance &amp; Assurance</h2>
+        <p class="work-project__lede">Turning responsible AI principles into practical engineering controls</p>
+        <div class="work-project__body">
+          <p>As AI systems move into products and institutional workflows, governance cannot stop at broad principles. Teams need practical ways to identify risks, evaluate systems and establish controls before and after deployment.</p>
+          <p>I have been developing a practical AI governance approach that connects technical AI security with frameworks including the NIST AI Risk Management Framework, EU AI Act and OWASP guidance for LLM applications. My focus is on translating governance requirements into things engineering and product teams can actually implement: risk assessment, data governance, security controls, evaluation, human oversight, documentation, monitoring and incident response.</p>
+          <p>This work builds directly on my research into adversarial RAG systems and my experience building AI-enabled products.</p>
+        </div>
+        <p class="work-project__outcome"><span>Outcome</span> Now applied in contract AI regulatory research for an AI governance company.</p>
+      </article>
+      <article class="work-project" id="bluesky-scraper" data-tags="software data research">
+        <p class="work-project__cats">Software &middot; Data &amp; Analytics &middot; Research</p>
+        <h2 class="work-project__name">BlueSky Scraper</h2>
+        <p class="work-project__lede">Data infrastructure for social and policy intelligence</p>
+        <div class="work-project__body">
+          <p>Researchers and analysts often need access to public discourse data without building a new collection system for every source. I built BlueSky Scraper as a lightweight, modular FastAPI service for collecting and analysing social and institutional data.</p>
+          <p>The system supports keyword-based searches, pagination, rate limiting, deduplication and incremental data storage, while remaining structured for deployment as either a standalone backend or microservice. Although it began with Bluesky, the architecture was designed to support additional sources such as news, YouTube and other platforms.</p>
+        </div>
+        <p class="work-project__outcome"><span>Outcome</span> Created reusable data infrastructure that can support research, monitoring, analytics and policy intelligence rather than a single-purpose scraping workflow.</p>
+      </article>
+      <article class="work-project" id="safe-signal" data-tags="product ethics">
+        <p class="work-project__cats">Product Management &middot; Ethics</p>
+        <h2 class="work-project__name">Safe Signal</h2>
+        <p class="work-project__lede">Anonymous reporting product</p>
+        <div class="work-project__body">
+          <p>People need ways to report sensitive issues without exposing themselves to unnecessary risk. Safe Signal explored how a digital product could support anonymous reporting while maintaining a usable experience for both reporters and organisations receiving reports.</p>
+          <p>As product manager, I helped define the product direction, prioritise capabilities and shape development timelines around the needs identified through user and market discovery.</p>
+        </div>
+        <p class="work-project__outcome"><span>Outcome</span> Established a product foundation for anonymous reporting with privacy and trust treated as core product considerations rather than secondary features.</p>
+      </article>
+      <article class="work-project" id="project-valor-ai" data-tags="product software data">
+        <p class="work-project__cats">Product Management &middot; Software &middot; Data &amp; Analytics</p>
+        <h2 class="work-project__name">Project Valor AI</h2>
+        <p class="work-project__lede">Automated analysis of produce quality through image recognition for farmers, vendors, and consumers.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> AI, Computer Vision, Product Management</p>
+      </article>
+      <article class="work-project" id="fileconverter" data-tags="software">
+        <p class="work-project__cats">Software</p>
+        <h2 class="work-project__name">FileConverter</h2>
+        <p class="work-project__lede">A lightweight Python utility for converting between Excel, CSV, and structured JSON formats with CLI support.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Python, CLI</p>
+      </article>
+      <article class="work-project" id="assessing-business-and-sales-trends" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Assessing Business &amp; Sales Trends</h2>
+        <p class="work-project__lede">A deep dive into the trends and volume of sales, exploring best performing products and profit ratios.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Tableau, Data Analytics, Strategic Insights</p>
+      </article>
+      <article class="work-project" id="employee-performance-and-attrition" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Employee Performance &amp; Attrition</h2>
+        <p class="work-project__lede">Insights into employee demographics, satisfaction, and performance to improve HR management across departments.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Tableau, Data Analytics, Strategic Insights</p>
+      </article>
+      <article class="work-project" id="movie-licensing-prediction" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Movie Licensing Prediction</h2>
+        <p class="work-project__lede">Identifying which titles generate more revenue, achieving 88% accuracy with hyper-parameter tuning.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Machine Learning, Prediction</p>
+      </article>
+      <article class="work-project" id="assessing-inflation-and-food-prices-in-nigeria" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Assessing Inflation &amp; Food Prices in Nigeria</h2>
+        <p class="work-project__lede">Comprehensive analysis of food price surges and inflation driven by exchange rate volatility in Nigeria.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Power BI, Python, Data Analytics</p>
+      </article>
+      <article class="work-project" id="collecting-and-assessing-nimc-enrolments" data-tags="software data">
+        <p class="work-project__cats">Software &middot; Data &amp; Analytics</p>
+        <h2 class="work-project__name">Collecting &amp; Assessing NIMC Enrolments</h2>
+        <p class="work-project__lede">Scraping and classifying LGA enrollment data across Nigeria with rural/urban breakdowns.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Data Scraping, Python, Data Quality</p>
+      </article>
+      <article class="work-project" id="retail-analytics-for-roduct-retail-co" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Retail Analytics for Roduct Retail Co.</h2>
+        <p class="work-project__lede">End-to-end retail analytics with SQL views, Power BI dashboards, and actionable recommendations.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> SQL, Power BI, Data Science</p>
+      </article>
+      <article class="work-project" id="in-depth-analysis-of-transactions-and-products" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">In-depth Analysis of Transactions and Products</h2>
+        <p class="work-project__lede">Extracting actionable insights from 31K+ transactions worth &#8358;73bn to improve sales and operations.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Power BI, Data Analysis, Data Visualization</p>
+      </article>
+      <article class="work-project" id="analysis-of-call-centre-trends" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Analysis of Call Centre Trends</h2>
+        <p class="work-project__lede">Visualizing KPIs and metrics from call data using Power BI and DAX measures across timelines.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Power BI, DAX, Data Analytics</p>
+      </article>
+      <article class="work-project" id="end-to-end-spotify-analysis" data-tags="software data">
+        <p class="work-project__cats">Software &middot; Data &amp; Analytics</p>
+        <h2 class="work-project__name">End-to-end Spotify Analysis</h2>
+        <p class="work-project__lede">Data scraping and visual analysis of the Nigerian music industry, focused on Dunsin Oyekan's releases.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Python, Power BI, Web Scraping</p>
+      </article>
+      <article class="work-project" id="history-and-insights-into-father-s-day" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">History and Insights into Father's Day</h2>
+        <p class="work-project__lede">A fun-sized analysis of Father's Day spending patterns and volumes from NRF survey data.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Data Analytics, Power BI, Excel</p>
+      </article>
+      <article class="work-project" id="screen-time-analytics" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Screen Time Analytics</h2>
+        <p class="work-project__lede">Reclaiming digital sovereignty by tracking, analyzing, and visualizing personal screen time habits.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Python, Tableau, Power BI</p>
+      </article>
+      <article class="work-project" id="uk-travel-and-ticket-sales" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">UK Travel &amp; Ticket Sales</h2>
+        <p class="work-project__lede">BI analysis for National Rail covering popular routes, peak travel times, and on-time performance.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Power BI, Data Visualization, Data Literacy</p>
+      </article>
+      <article class="work-project" id="tuberculosis-in-nigeria-and-west-africa" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Tuberculosis in Nigeria and West Africa</h2>
+        <p class="work-project__lede">In-depth analysis of TB cases and incidences across nine years, sourced from WHO data.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Tableau, Python, Data Analytics</p>
+      </article>
+      <article class="work-project" id="movie-book-recommendation-engine" data-tags="software data">
+        <p class="work-project__cats">Software &middot; Data &amp; Analytics</p>
+        <h2 class="work-project__name">Movie, Book Recommendation Engine</h2>
+        <p class="work-project__lede">A recommendation system suggesting Christian movies and books tailored to scriptural references.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Machine Learning, Python, Data Analysis</p>
+      </article>
+      <article class="work-project" id="numerical-methods-and-viz" data-tags="software data">
+        <p class="work-project__cats">Software &middot; Data &amp; Analytics</p>
+        <h2 class="work-project__name">Numerical Methods and Viz</h2>
+        <p class="work-project__lede">C++, Java, and Python implementations of Adam Bashforth, Euler, Picard, and Runge Kutta methods.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Python, C++, Data Visualization</p>
+      </article>
+      <article class="work-project" id="kpmg-au-data-analytics-simulation" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">KPMG AU Data Analytics Simulation</h2>
+        <p class="work-project__lede">Customer targeting simulation with data quality assessment, high-value customer analysis, and dashboards.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Tableau, Power BI, Data Science</p>
+      </article>
+      <article class="work-project" id="medical-insurance-analysis" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Medical Insurance Analysis</h2>
+        <p class="work-project__lede">Data visualization project presented at the UNILAG Data Science School and Statistics Without Borders.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Data Visualization, Python, Data Analytics</p>
+      </article>
+      <article class="work-project" id="analysis-of-market-fire-incidents-in-nigeria" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Analysis of Market Fire Incidents in Nigeria</h2>
+        <p class="work-project__lede">Analysing past cases of market fires in Nigeria to understand patterns and causes.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Data Visualization, Data Science, Data Analysis</p>
+      </article>
+      <article class="work-project" id="google-search-results-scraper" data-tags="software data">
+        <p class="work-project__cats">Software &middot; Data &amp; Analytics</p>
+        <h2 class="work-project__name">Google Search Results Scraper</h2>
+        <p class="work-project__lede">Scraping search results from Google, built for data collection and research workflows.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Data Collection, Data Science</p>
+      </article>
+      <article class="work-project" id="crime-trends-in-west-africa" data-tags="software data">
+        <p class="work-project__cats">Software &middot; Data &amp; Analytics</p>
+        <h2 class="work-project__name">Crime Trends in West Africa</h2>
+        <p class="work-project__lede">Five decades of crime data across West Africa sourced from the Global Terrorism Database.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Data Scraping, Python, Data Storytelling</p>
+      </article>
+      <article class="work-project" id="jumia-review-scraping-and-sentiment-analysis" data-tags="software data">
+        <p class="work-project__cats">Software &middot; Data &amp; Analytics</p>
+        <h2 class="work-project__name">Jumia Review Scraping &amp; Sentiment Analysis</h2>
+        <p class="work-project__lede">Collecting and classifying product reviews with rule-based sentiment analysis from Jumia.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Web Scraping, Data Analytics, Data Science</p>
+      </article>
+      <article class="work-project" id="overview-of-commodity-processing-points-in-nigeria" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Overview of Commodity Processing Points in Nigeria</h2>
+        <p class="work-project__lede">Mapping and visualizing recognised food processing points scattered within Nigerian borders.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Data Visualization, Data Science, Data Analysis</p>
+      </article>
+      <article class="work-project" id="linear-regression-for-advertising" data-tags="data">
+        <p class="work-project__cats">Data &amp; Analytics</p>
+        <h2 class="work-project__name">Linear Regression for Advertising</h2>
+        <p class="work-project__lede">Determining optimal ad spend allocation across TV, radio, and newspaper channels to maximise sales.</p>
+        <p class="work-project__tools"><span>Tools and focus</span> Machine Learning, Data Science, EDA</p>
+      </article>
+      </div>
+    </div>
+
+    <p class="work__more"><a href="/portfolio/design/" class="link-arrow">View Design Work</a></p>
+  </main>
+
+  <!-- Portfolio (v1), replaced by the two-pane browser above. Kept for reference.
+  <!-  Quotla: full-bleed dark band, doubles as this page's hero (same device as About's Bio section)  -!>
   <section class="project-hero" id="quotla">
 
     <div class="project-hero__intro-block">
@@ -109,7 +393,7 @@
     </div>
   </section>
 
-  <!-- Featured Projects: floating cream panel, same device as the About page's Experience section -->
+  <!-  Featured Projects: floating cream panel, same device as the About page's Experience section  -!>
   <section class="project-list panel-frame" id="featured-projects">
     <span class="section-label">Featured Projects</span>
     <div class="project-rows">
@@ -192,9 +476,9 @@
         </div>
         <p class="project-row__outcome">
           <span>Outcome</span>
-          <!-- Established a professional direction at the intersection of AI engineering, product
+          <!-  Established a professional direction at the intersection of AI engineering, product
           development, security and policy, with the goal of helping organisations build and deploy
-          AI systems that are useful, accountable and defensible. -->
+          AI systems that are useful, accountable and defensible.  -!>
           Now applied in contract AI regulatory research for an AI governance company.
         </p>
       </article>
@@ -246,7 +530,7 @@
     </div>
   </section>
 
-  <!-- Archive: the earlier data/BI project catalogue, compact and out of the way of the featured work -->
+  <!-  Archive: the earlier data/BI project catalogue, compact and out of the way of the featured work  -!>
   <section class="project-archive" id="archive">
     <span class="section-label">More Projects</span>
     <div class="project-archive__grid">
@@ -408,6 +692,8 @@
     </div>
   </section>
 
+  -->
+
   <!-- Contact + Footer: same floating rounded-panel treatment as homepage -->
   <div class="contact-footer-panel">
   <section class="contact-preview" id="contact">
@@ -416,7 +702,7 @@
       Let's build solutions for problems that deserve more attention.
       Whether you're exploring responsible AI adoption, developing a new product,
       or thinking through a complex challenge, I'd love to connect.</p>
-    <a href="/contact" class="link-arrow">Contact Me</a>
+    <a href="/work-with-me" class="link-arrow">Contact Me</a>
   </section>
 
   <footer class="site-footer">
@@ -429,8 +715,7 @@
           <a href="/portfolio">Portfolio</a>
           <a href="/writing">Writing</a>
           <a href="/musings">Musings</a>
-          <a href="/work-with-me">Work With Me</a>
-          <a href="/contact">Contact</a>
+          <a href="/work-with-me">Reach Chibuzor</a>
         </nav>
       </div>
       <div class="footer-right">
@@ -473,6 +758,7 @@
   </div>
 
   <script src="../nav.js"></script>
+  <script src="../work.js"></script>
 
   <!-- Visitor stats: GoatCounter, cookie-free -->
   <script data-goatcounter="https://chibuzor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
