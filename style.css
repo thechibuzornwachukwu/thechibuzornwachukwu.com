@@ -3167,9 +3167,20 @@ h4 {
     text-align: center;
   }
 
-  .about-image-col img {
+  /* .about-image-col img {
     max-width: 300px;
     margin: 0 auto;
+  } */
+
+  /* Photo runs edge to edge under the nav, cancelling the grid's 24px side padding,
+     so it reads as part of the top of the page rather than a framed inset */
+  .about-image-col {
+    margin: 0 -24px;
+  }
+
+  .about-image-col img {
+    max-width: none;
+    width: 100%;
   }
 
   /* Evidence Section */
