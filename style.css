@@ -6986,3 +6986,19 @@ h4 {
     animation: none;
   }
 }
+.nav-logo,
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+}
+
+.nav-logo::before,
+.footer-logo::before {
+  content: '';
+  display: block;
+  flex: 0 0 1.15em;
+  width: 1.15em;
+  height: 1.15em;
+  background: url('assets/images/icon/chibuzor-mark.svg') center / contain no-repeat;
+}
