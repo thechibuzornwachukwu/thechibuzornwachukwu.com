@@ -6428,26 +6428,8 @@ h4 {
 }
 
 /* In-body copy of the cover: mobile only, shown right after the TLDR */
-/* Framed covers (the black frame and logo tab of the Instagram covers) are finished pictures: shown whole, never cropped */
-.article-hero-img--framed,
-.article-hero-img--framed img {
-  max-height: none;
-}
-
-.article-hero-img--framed {
-  background: var(--color-bg);
-  padding: 104px 24px 0;
-}
-
-.article-hero-img--framed img {
-  width: auto;
-  max-width: min(100%, 960px);
-  max-height: 540px;
-  margin: 0 auto;
-  object-fit: contain;
-  border-radius: 8px;
-}
-
+/* Framed covers (the black frame and logo tab of the Instagram covers) in cards: shown whole, never cropped.
+   Article pages show the plain original instead. */
 .editorial-card__image--framed {
   background: #000;
 }
