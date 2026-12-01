@@ -23,6 +23,7 @@ Contact: thechibuzornwachukwu@gmail.com
 
 Essays on AI policy and ethics. Index: https://thechibuzornwachukwu.com/writing
 
+- [Is AI Making You a Workaholic?](https://thechibuzornwachukwu.com/writing/is-ai-making-you-a-workaholic) (2026-11-25): AI saves time on single tasks, but across a whole job much of it goes back into checking and fixing the output. Where the saved time goes, and who pays for it.
 - [10 Questions on Humanity and AI I'm Still Struggling With](https://thechibuzornwachukwu.com/writing/10-questions-on-humanity-and-ai) (2026-10-16): If AI saves us time, what are we doing with it? Ten open questions on delegation, consent, dependence and thinking for ourselves that I have not answered yet.
 - [Who Is Accountable When Anyone Can Build AI?](https://thechibuzornwachukwu.com/writing/accountability-when-anyone-can-build-ai) (2026-09-19): As building with AI gets easier, more people take consequential actions with it. Four questions to answer before you build or deploy anything with AI in it.
 - [AI as Infrastructure: Open Questions on Reliance and Harm](https://thechibuzornwachukwu.com/writing/ai-as-infrastructure) (2026-09-11): We are trying to govern a technology while our relationship with it is still being negotiated. Three questions on infrastructure, dependence and what counts as harm.
