@@ -1781,7 +1781,7 @@ h1.about-intro__lead {
 }
 
 .editorial-card .editorial-meta {
-  margin-top: auto;
+  margin-top: 0; /* the date stays under its own text, not pushed to the foot of the tallest card in the row */
 }
 
 /* YouTube thumbnail with a play mark; links out instead of embedding a heavy iframe */
