@@ -120,14 +120,15 @@
     </div>
   </section> -->
 
-  <!-- Detached from the card above so the photo can run to the page's own max-width -->
+  <!-- Previous hero (photo left, words on the wine right):
+  <!~~ Detached from the card above so the photo can run to the page's own max-width ~~>
   <div class="content-grid">
-    <!-- Left Column: Profile Image -->
+    <!~~ Left Column: Profile Image ~~>
     <div class="about-image-col">
       <img src="assets/images/profile/chibuzor nwachukwu 50.webp" alt="Chibuzor Nwachukwu">
     </div>
 
-    <!-- <div class="about-panes-col">
+    <!~~ <div class="about-panes-col">
       <p class="about-intro__lead">
         An interdisciplinary builder focused on how technology can address problems that receive too little attention.
       </p>
@@ -135,21 +136,44 @@
         My background spans AI Product Management, Design, AI Engineering, Analytics, and Software development, giving me practical experience across the AI lifecycle, from design and deployment to monitoring and governance.
       </p>
       <a href="/work-with-me" class="link-arrow">Work with Chibuzor</a>
-    </div> -->
-    <div class="about-panes-col">
+    </div> ~~>
+    <!~~ Previous words:
       <h1 class="about-intro__lead">
         AI policy and ethics, informed by how AI systems actually break.
       </h1>
       <p class="about-intro__sub hero-sub">
-        I have attacked retrieval-augmented language models in research and now work in AI
-        regulatory research. My essays ask who is accountable when AI fails, what consent means
+        I have attacked retrieval-augmented language models in research and now do AI regulatory
+        research and QA at Asenion AI. My essays ask who is accountable when AI fails, what consent means
         when nobody reads the terms, and when human oversight exists only on paper.
       </p>
+    ~~>
+    <div class="about-panes-col">
+      <h1 class="about-intro__lead">
+        Studying the consequences of AI on people, relationships and productivity.
+      </h1>
       <div class="hero-links">
-        <a href="mailto:thechibuzornwachukwu@gmail.com" class="link-arrow">Email me</a>
-        <a href="/writing" class="link-arrow">Read the essays</a>
+        <a href="/writing" class="hero-btn">Read the essays</a>
+        <a href="mailto:thechibuzornwachukwu@gmail.com" class="hero-link">Email me</a>
       </div>
     </div>
+  -->
+
+  <!-- Hero: white on the left, wine on the right, the owner standing across the line between them.
+       Left: what he studies. Right: one hard number for proof. One link on each side. -->
+  <section class="hero-split">
+    <div class="hero-split__left">
+      <h1 class="hero-split__lead">Studying the consequences of AI on people, relationships and productivity.</h1>
+      <a href="/writing" class="hero-split__link">Read the essays</a>
+    </div>
+    <div class="hero-split__photo">
+      <img src="assets/images/profile/chibuzor-nwachukwu-cutout.webp" alt="Chibuzor Nwachukwu" width="1373" height="1150">
+    </div>
+    <div class="hero-split__right">
+      <p class="hero-split__figure">490</p>
+      <p class="hero-split__fact">AI laws tracked across 278 jurisdictions for Asenion AI.</p>
+      <a href="/work-with-me" class="hero-split__link hero-split__link--light">Work with me</a>
+    </div>
+  </section>
   </div>
 
 <!--
@@ -255,19 +279,19 @@
 
     <div class="editorial-grid">
       <a href="/writing/will-ai-make-or-break-expertise" class="editorial-card">
-        <span class="editorial-card__image editorial-card__image--framed"><img src="/assets/images/writing/will-ai-make-or-break-expertise.webp" alt="" loading="lazy"></span>
+        <span class="editorial-card__image editorial-card__image--framed"><img src="/assets/images/writing/will-ai-make-or-break-expertise-original.webp" alt="" loading="lazy"></span>
         <h3>Will AI Make or Break Expertise?</h3>
         <p>If AI does the grunt work, how do juniors become experts?</p>
         <span class="editorial-meta"><time datetime="2026-12-04">4 Dec 2026</time></span>
       </a>
       <a href="/writing/is-ai-making-you-a-workaholic" class="editorial-card">
-        <span class="editorial-card__image editorial-card__image--framed"><img src="/assets/images/writing/is-ai-making-you-a-workaholic.webp" alt="" loading="lazy"></span>
+        <span class="editorial-card__image editorial-card__image--framed"><img src="/assets/images/writing/is-ai-making-you-a-workaholic-original.webp" alt="" loading="lazy"></span>
         <h3>Is AI Making You a Workaholic?</h3>
         <p>Where does the time AI saves actually go?</p>
         <span class="editorial-meta"><time datetime="2026-11-25">25 Nov 2026</time></span>
       </a>
       <a href="/writing/10-questions-on-humanity-and-ai" class="editorial-card">
-        <span class="editorial-card__image editorial-card__image--framed"><img src="/assets/images/writing/10-questions-on-humanity-and-ai-zoomed.webp" alt="" loading="lazy"></span>
+        <span class="editorial-card__image editorial-card__image--framed"><img src="/assets/images/writing/10-questions-on-humanity-and-ai-zoomed-original.webp" alt="" loading="lazy"></span>
         <h3>10 Questions on Humanity and AI I’m Still Struggling With</h3>
         <p>If AI saves us time, what are we doing with the time it saves?</p>
         <span class="editorial-meta"><time datetime="2026-10-16">16 Oct 2026</time></span>
@@ -306,8 +330,6 @@
         <form class="essay-subscribe__form" action="https://formspree.io/f/mbdayyqn" method="POST">
           <label for="home-essay-email" class="visually-hidden">Email address</label>
           <input id="home-essay-email" type="email" name="email" placeholder="Your email address" required>
-          <input type="hidden" name="_subject" value="New Subscriber (Homepage essays)">
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
           <button type="submit">Subscribe</button>
         </form>
         <p class="essay-subscribe__done" role="status" aria-live="polite" hidden></p>
@@ -357,6 +379,7 @@
        No eyebrow labels: the heading is a real heading, status sits under each item. -->
   <section class="about-section research-focus" id="research">
     <h2 class="research-focus__heading">Research interests</h2>
+    <!-- Previous list (evaluation capacity, RAG attacks, how Nigerians talk about AI):
     <div class="research-focus__list">
       <article class="research-focus__item">
         <h3>Evaluation capacity in countries that import AI</h3>
@@ -384,6 +407,45 @@
           Bluesky that can be extended to news and video platforms.
         </p>
         <p class="research-focus__status">Under way.</p>
+      </article>
+    </div>
+    -->
+    <div class="research-focus__list">
+      <article class="research-focus__item">
+        <h3>Deepfakes</h3>
+        <p>
+          Whether people can tell AI-made images, voices and video from real ones, and who gets fooled.
+          Deepfakes already sell fake investments in South Africa and cloned a candidate's voice in
+          Ghana's 2024 election.
+        </p>
+        <p class="research-focus__status">Under way, through the Lagos pilot.</p>
+      </article>
+      <article class="research-focus__item">
+        <h3>Lagos AI Oversight Pilot</h3>
+        <p>
+          A 12-week study of whether traders, students and office workers in Lagos catch and override
+          AI errors, including AI-made images, through "Can you spot AI?", a web app I built for it.
+        </p>
+        <p class="research-focus__status">In development.</p>
+      </article>
+      <article class="research-focus__item">
+        <h3>How AI risk sources see Africa</h3>
+        <p>
+          A policy paper on who writes the sources that define AI risk. None of the 74 documents behind
+          the MIT AI Risk Repository is led from an African institution, and African countries make up
+          about 1.3% of the incidents in the OECD's monitor.
+        </p>
+        <p class="research-focus__status">Drafted, December 2026.</p>
+      </article>
+      <article class="research-focus__item">
+        <h3>Adversarial attacks on RAG systems</h3>
+        <p>
+          I built a hybrid retrieval pipeline (FAISS, TF-IDF, cross-encoder reranking, FLAN-T5),
+          attacked it with synonym substitution and word deletion, and scored the damage with an
+          Adversarial Risk Index I developed.
+        </p>
+        <p class="research-focus__status">Completed as my undergraduate thesis.</p>
+        <a href="/portfolio#adversarial-attacks-on-rag-based-large-language-models" class="link-arrow">Read the project</a>
       </article>
     </div>
   </section>
@@ -597,8 +659,6 @@
       <p class="newsletter__subscribe-label"><strong>Get every issue first.</strong> Straight to your inbox, nothing else.</p>
       <form class="newsletter__subscribe-form" action="https://formspree.io/f/mbdayyqn" method="POST">
         <input type="email" name="email" placeholder="Enter your email" required>
-        <input type="hidden" name="_subject" value="New Newsletter Subscriber (Homepage)">
-        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
         <button type="submit">Subscribe</button>
       </form>
       <div class="newsletter__subscribe-success">
@@ -714,8 +774,6 @@
         <span class="footer-newsletter-label">Newsletter</span>
         <form class="footer-newsletter-form" action="https://formspree.io/f/mbdayyqn" method="POST">
           <input type="email" name="email" placeholder="Enter your email" required>
-          <input type="hidden" name="_subject" value="New Newsletter Subscriber">
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
           <button type="submit">Subscribe</button>
         </form>
       </div>

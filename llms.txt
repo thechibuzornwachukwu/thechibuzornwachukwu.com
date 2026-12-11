@@ -2,13 +2,14 @@
 
 > Chibuzor Nwachukwu works on AI policy and ethics, informed by hands-on work testing how AI systems break. Based in Nigeria. Background in AI engineering and data science.
 
-Current work: contract work in AI regulatory research at an AI governance company (Sep 2026 to present). The client is confidential.
+Current work: AI regulatory research and QA at Asenion AI (Sep 2026 to present).
 
 Research interests:
 
-- Evaluation capacity in countries that import AI (under way)
+- Deepfakes: whether people can tell AI-made images, voices and video from real ones (under way, through the Lagos pilot)
+- Lagos AI Oversight Pilot: a 12-week study of whether people in Lagos catch and override AI errors, using the "Can you spot AI?" web app (in development)
+- How AI risk sources see Africa: a policy paper on who writes the sources that define AI risk (drafted, December 2026)
 - Adversarial attacks on retrieval-augmented generation (RAG) systems, including an Adversarial Risk Index (completed, undergraduate thesis)
-- Public discussion of AI in Nigeria, using a data collection service built for Bluesky (under way)
 
 Contact: thechibuzornwachukwu@gmail.com
 

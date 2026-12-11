@@ -1,9 +1,19 @@
 /* Email signup (homepage and essay pages).
-   Posts to Formspree without leaving the page. On success, everything inside the section
+   Posts the email in the background to the Apps Script that saves it to the owner's sheet. On success, everything inside the section
    (heading, line, form) fades out and a confirmation with its own heading fades in; the
    wine background and the section's height stay fixed. On failure the visitor can retry. */
 (function () {
   var FADE_MS = 300;
+
+  // The signup is posted in the background to the form's action (Formspree for now; the owner's Google Apps Script
+  // once it is deployed), which answers in JSON with ok: true. The reader stays on the page.
+  function sendSignup(form, email, done, fail) {
+    var body = new URLSearchParams({ email: email, page: location.pathname });
+    fetch(form.action, { method: 'POST', body: body, headers: { 'Accept': 'application/json' } })
+      .then(function (r) { return r.json(); })
+      .then(function (d) { if (d && d.ok) done(); else fail(); })
+      .catch(fail);
+  }
 
   document.querySelectorAll('.essay-subscribe').forEach(function (box) {
     var form = box.querySelector('.essay-subscribe__form');
@@ -56,6 +66,7 @@
       }, FADE_MS);
     }
 
+    /* Previous handler (Formspree, posted in the background):
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var email = input.value.trim();
@@ -70,6 +81,17 @@
           showSuccess(email);
         })
         .catch(showError);
+    });
+    */
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = input.value.trim();
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      form.classList.add('is-sending');
+      if (done) { done.hidden = true; done.classList.remove('is-shown'); }
+      sendSignup(form, email, function () { showSuccess(email); }, showError);
     });
   });
 })();

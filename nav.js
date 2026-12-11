@@ -236,6 +236,7 @@
 
   */
 
+  /* Previous footer handler (Formspree, posted in the background):
   // Footer signup: same flow as the essay signups. The label and form fade out together,
   // then a confirmation fades in at the same height.
   var newsletterForm = document.querySelector('.footer-newsletter-form');
@@ -284,6 +285,57 @@
           button.disabled = false;
           setTimeout(function () { button.textContent = originalText; }, 3000);
         });
+    });
+  }
+  */
+
+  // The signup is posted in the background to the Google Apps Script in the form's action, which saves the email to
+  // the owner's sheet and sends the welcome mail. The reader stays on the page.
+  function sendSignup(form, email, done, fail) {
+    var body = new URLSearchParams({ email: email, page: location.pathname });
+    fetch(form.action, { method: 'POST', body: body, headers: { 'Accept': 'application/json' } })
+      .then(function (r) { return r.json(); })
+      .then(function (d) { if (d && d.ok) done(); else fail(); })
+      .catch(fail);
+  }
+
+  // Footer signup: posted in the background; the footer then confirms, at the same height.
+  var newsletterForm = document.querySelector('.footer-newsletter-form');
+  var newsletterBox = newsletterForm && newsletterForm.closest('.footer-right');
+  if (newsletterForm && newsletterBox) {
+    newsletterForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = e.target.querySelector('input[type="email"]').value.trim();
+      var button = e.target.querySelector('button[type="submit"]');
+      var label = button.textContent;
+      button.disabled = true;
+      button.textContent = 'Sending...';
+      sendSignup(newsletterForm, email, function () {
+        newsletterBox.style.minHeight = newsletterBox.offsetHeight + 'px';
+        newsletterBox.classList.add('is-leaving');
+        setTimeout(function () {
+          Array.prototype.forEach.call(newsletterBox.children, function (el) { el.hidden = true; });
+          var success = document.createElement('div');
+          success.className = 'footer-newsletter-success';
+          success.setAttribute('role', 'status');
+          var heading = document.createElement('span');
+          heading.className = 'footer-newsletter-label';
+          heading.textContent = 'You are subscribed';
+          var line = document.createElement('p');
+          line.textContent = 'New essays will go to ' + email + '.';
+          success.appendChild(heading);
+          success.appendChild(line);
+          newsletterBox.appendChild(success);
+          newsletterBox.classList.remove('is-leaving');
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () { success.classList.add('is-shown'); });
+          });
+        }, 300);
+      }, function () {
+        button.textContent = 'Try again';
+        button.disabled = false;
+        setTimeout(function () { button.textContent = label; }, 3000);
+      });
     });
   }
 
