@@ -1713,6 +1713,122 @@ h1.hero-split__lead {
   }
 }
 
+/* Standing photo: runs from near the top of the hero down past its bottom, into the research section below,
+   where it fades out (the fade is in the image). The hero keeps its height; the photo overflows it.
+   Heights divide 100vh by --zoom, since the desktop html zoom (1.25) also scales vh. */
+:root {
+  --hero-h: max(520px, min(620px, calc(100vh / var(--zoom) - 84px)));
+  --hero-photo-h: calc(var(--hero-h) * 1.6);
+}
+
+.hero-split {
+  grid-template-columns: 1fr 30% 1fr;
+  min-height: var(--hero-h);
+  margin-bottom: 0;
+}
+
+.hero-split__photo {
+  position: relative;
+  align-self: stretch;
+}
+
+.hero-split__photo img {
+  position: absolute;
+  z-index: 2;
+  top: 48px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: auto;
+  height: var(--hero-photo-h);
+  max-width: none;
+}
+
+.hero-research {
+  display: grid;
+  grid-template-columns: 1fr 30% 1fr;
+  margin: 0 0 96px;
+  min-height: calc(var(--hero-photo-h) + 48px - var(--hero-h) - 40px);
+}
+
+.hero-research__col {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding: 72px 32px 0 clamp(24px, 5vw, 80px);
+}
+
+.hero-research__col:last-child {
+  padding: 72px clamp(24px, 5vw, 80px) 0 32px;
+}
+
+.hero-research__heading {
+  font-family: var(--font-display);
+  font-size: clamp(30px, 2.7vw, 44px);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--color-heading);
+  margin: 0 0 -16px;
+}
+
+@media (max-width: 768px) {
+  .hero-split {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .hero-split__photo img {
+    position: static;
+    transform: none;
+    height: 520px;
+    margin: 0 auto;
+  }
+
+  .hero-research {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .hero-research__gap {
+    display: none;
+  }
+
+  .hero-research__col,
+  .hero-research__col:last-child {
+    padding: 48px 24px 0;
+  }
+
+  .hero-research__col:last-child {
+    padding-top: 40px;
+  }
+}
+
+/* Phones and small tablets wide enough for it (520 to 768px): the words on the left, the photo beside them on
+   the right, fading out; Fion's quote on the wine below, across both. */
+@media (min-width: 520px) and (max-width: 768px) {
+  .hero-split {
+    grid-template-columns: 1fr auto;
+    align-items: end;
+  }
+
+  .hero-split__left {
+    align-self: center;
+    padding: 32px 0 32px 24px;
+  }
+
+  .hero-split__photo {
+    padding: 0;
+  }
+
+  .hero-split__photo img {
+    height: 480px;
+    margin: 24px 0 0;
+  }
+
+  .hero-split__right {
+    grid-column: 1 / -1;
+  }
+}
+
 /* Recent writing: an editorial list straight after the hero. Date | title + line | cover.
    Rows are separated by whitespace only, no rules or card borders. */
 .writing {
