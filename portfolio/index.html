@@ -100,12 +100,12 @@
     </header>
 
     <div class="work__filters" role="toolbar" aria-label="Filter projects by area">
-      <button type="button" class="work__filter" data-filter="all" aria-pressed="true">All <span class="work__count">31</span></button>
-      <button type="button" class="work__filter" data-filter="governance" aria-pressed="false">AI Governance <span class="work__count">2</span></button>
+      <button type="button" class="work__filter" data-filter="all" aria-pressed="true">All <span class="work__count">33</span></button>
+      <button type="button" class="work__filter" data-filter="governance" aria-pressed="false">AI Governance <span class="work__count">4</span></button>
       <button type="button" class="work__filter" data-filter="ethics" aria-pressed="false">Ethics <span class="work__count">3</span></button>
       <button type="button" class="work__filter" data-filter="product" aria-pressed="false">Product Management <span class="work__count">4</span></button>
-      <button type="button" class="work__filter" data-filter="software" aria-pressed="false">Software <span class="work__count">13</span></button>
-      <button type="button" class="work__filter" data-filter="research" aria-pressed="false">Research <span class="work__count">2</span></button>
+      <button type="button" class="work__filter" data-filter="software" aria-pressed="false">Software <span class="work__count">14</span></button>
+      <button type="button" class="work__filter" data-filter="research" aria-pressed="false">Research <span class="work__count">4</span></button>
       <button type="button" class="work__filter" data-filter="data" aria-pressed="false">Data &amp; Analytics <span class="work__count">25</span></button>
     </div>
 
@@ -114,6 +114,8 @@
         <p class="work__group">Featured</p>
         <ul class="work__items">
         <li><a href="#quotla" class="work__item" data-tags="product software"><span class="work__item-name">Quotla</span><span class="work__item-meta">Product Management &middot; Software</span></a></li>
+        <li><a href="#lagos-ai-oversight-pilot" class="work__item" data-tags="research software governance"><span class="work__item-name">Lagos AI Oversight Pilot</span><span class="work__item-meta">Research &middot; Software &middot; AI Governance</span></a></li>
+        <li><a href="#who-counts-the-harm" class="work__item" data-tags="research governance"><span class="work__item-name">Who Counts the Harm?</span><span class="work__item-meta">Research &middot; AI Governance</span></a></li>
         <li><a href="#adversarial-attacks-on-rag-based-large-language-models" class="work__item" data-tags="research software governance"><span class="work__item-name">Adversarial Attacks on RAG-based Large Language Models</span><span class="work__item-meta">Research &middot; Software &middot; AI Governance</span></a></li>
         <li><a href="#testifi" class="work__item" data-tags="product software ethics"><span class="work__item-name">Testifi</span><span class="work__item-meta">Product Management &middot; Software &middot; Ethics</span></a></li>
         <li><a href="#ai-governance-and-assurance" class="work__item" data-tags="governance ethics"><span class="work__item-name">AI Governance &amp; Assurance</span><span class="work__item-meta">AI Governance &middot; Ethics</span></a></li>
@@ -166,6 +168,28 @@
         </div>
         <p class="work-project__outcome"><span>Outcome</span> Reduced manual work around business documentation, created a scalable foundation for broader financial and operational workflows, and validated a product direction around making business management accessible to non-technical users.</p>
         <p class="work-project__link"><a href="https://quotla.app" target="_blank" rel="noopener" class="link-arrow">Visit quotla.app</a></p>
+      </article>
+      <article class="work-project" id="lagos-ai-oversight-pilot" data-tags="research software governance">
+        <p class="work-project__cats">Research &middot; Software &middot; AI Governance</p>
+        <h2 class="work-project__name">Lagos AI Oversight Pilot</h2>
+        <p class="work-project__lede">Testing whether people catch AI when it is wrong</p>
+        <div class="work-project__body">
+          <p>Rules such as the EU AI Act rely on a person to catch an AI system's mistakes. Almost nobody has measured whether people can, in a city like Lagos, on a phone, with AI built somewhere else.</p>
+          <p>I designed a 12-week pilot with traders, students and office workers, and built the web app they take it on, "Can you spot AI?" (Next.js, React, TypeScript, Supabase). The first round shows photos, payment screenshots and posts in Nigerian Pidgin, half real and half AI. The second shows an AI assistant's answers, some of them wrong, and asks whether to trust them.</p>
+          <p>Each AI item is made from the real one it is paired with and given the same crop, size and colour, so the only difference is who made it. The method follows the largest studies of how well people detect AI media (Frank et al. 2024; Kamali et al. 2025).</p>
+        </div>
+        <p class="work-project__outcome"><span>Outcome</span> The app is built. Next come Lagos photos and voice notes gathered with consent, a pre-registered plan, and the first participants.</p>
+      </article>
+      <article class="work-project" id="who-counts-the-harm" data-tags="research governance">
+        <p class="work-project__cats">Research &middot; AI Governance</p>
+        <h2 class="work-project__name">Who Counts the Harm?</h2>
+        <p class="work-project__lede">A policy paper on how the sources that define AI risk see Africa</p>
+        <div class="work-project__body">
+          <p>Governments set AI priorities from a short list of sources: the MIT AI Risk Repository, the International AI Safety Report, the frontier labs' safety frameworks and the public incident databases. I checked who writes them and how often they mention Africa.</p>
+          <p>None of the 74 documents behind the MIT AI Risk Repository is led from an African institution, and only 3 have any author at one. The safety frameworks of Anthropic, OpenAI and Google DeepMind never mention a region, a country or a language. African countries account for about 1.3% of the incidents in the OECD's monitor.</p>
+          <p>The harms are documented elsewhere: deepfake investment scams flagged by South Africa's financial regulator, cloned voices in Ghana's 2024 election, and GPT-4o scoring 20 to 26 points lower in Yoruba, Hausa and Igbo than in English. The paper recommends national incident reporting, error and override logs for public-sector AI, and testing models in local languages before buying them.</p>
+        </div>
+        <p class="work-project__outcome"><span>Outcome</span> Drafted in December 2026 from sources read that month. A few checks remain before it is published.</p>
       </article>
       <article class="work-project" id="adversarial-attacks-on-rag-based-large-language-models" data-tags="research software governance">
         <p class="work-project__cats">Research &middot; Software &middot; AI Governance</p>
