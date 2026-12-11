@@ -1631,6 +1631,41 @@ h1.hero-split__lead {
   text-wrap: pretty;
 }
 
+.hero-split__quote {
+  margin: 0 0 36px;
+}
+
+.hero-split__quote blockquote {
+  font-family: var(--font-main);
+  font-size: clamp(26px, 2.4vw, 36px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--color-light);
+  max-width: 17ch;
+  margin: 0 0 20px;
+  text-indent: -0.4em; /* hang the opening quote mark */
+  text-wrap: balance;
+}
+
+.hero-split__quote figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-family: var(--font-main);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.hero-split__quote-name {
+  font-weight: 700;
+  color: var(--color-light);
+}
+
+.hero-split__quote-role {
+  color: rgba(249, 244, 243, 0.7);
+}
+
 .hero-split__link {
   font-family: var(--font-main);
   font-size: 17px;
