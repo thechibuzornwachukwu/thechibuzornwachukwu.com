@@ -4,4 +4,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thechibuzornwachukwu.com/sitemap.xml
+Sitemap: https://www.thechibuzornwachukwu.com/sitemap.xml

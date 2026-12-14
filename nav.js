@@ -338,5 +338,44 @@
       });
     });
   }
+  // --- Wine hero: the navbar stays wine over it and turns white only once the hero has scrolled away ---
+  // .page-wine is the same wine header on inner pages: wine navbar over it, but no hand-over (no large name there)
+  var wineHero = document.querySelector('.hero-wine, .page-wine');
+  var handOver = wineHero && wineHero.classList.contains('hero-wine');
+  if (wineHero) {
+    // var wide = window.matchMedia('(min-width: 1081px)'); (was; 769px from 14 Dec 2026 so a zoomed desktop gets it too)
+    var wide = window.matchMedia('(min-width: 769px)');
+    var syncNav = function () {
+      nav.classList.toggle('over-hero', wineHero.getBoundingClientRect().bottom > nav.getBoundingClientRect().bottom);
+      // Desktop: no navbar at the very top, where the large name already shows; a little scroll hands over
+      if (!handOver) return;
+      var atTop = wide.matches && window.scrollY < 24;
+      nav.classList.toggle('is-tucked', atTop);
+      wineHero.classList.toggle('is-condensed', wide.matches && !atTop);
+    };
+    syncNav();
+    window.addEventListener('scroll', syncNav, { passive: true });
+    window.addEventListener('resize', syncNav);
+  }
+
+  // --- Reveal on scroll: blocks rise in once as they enter, siblings a beat apart ---
+  var revealable = document.querySelectorAll('.research__item, .research__now, .editorial-card, .editorial-lead, .brands__grid, .reveal-me');
+  if (revealable.length && 'IntersectionObserver' in window &&
+      !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    revealable.forEach(function (el) {
+      var siblings = Array.prototype.filter.call(el.parentNode.children, function (c) { return c.matches && c.matches(el.tagName.toLowerCase() + '.' + el.classList[0]); });
+      el.style.setProperty('--reveal-i', Math.max(0, siblings.indexOf(el)));
+      el.classList.add('reveal');
+      revealObserver.observe(el);
+    });
+  }
 
 })();

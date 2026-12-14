@@ -15,28 +15,28 @@ Contact: thechibuzornwachukwu@gmail.com
 
 ## Pages
 
-- [About](https://thechibuzornwachukwu.com/about): experience, education and credentials
-- [Portfolio](https://thechibuzornwachukwu.com/portfolio): research and product projects, including the RAG security thesis
-- [Press kit](https://thechibuzornwachukwu.com/press-kit): short and long bios, photos
-- [Reach Chibuzor](https://thechibuzornwachukwu.com/work-with-me): enquiry form for engagements, speaking and general messages
+- [About](https://www.thechibuzornwachukwu.com/about): experience, education and credentials
+- [Portfolio](https://www.thechibuzornwachukwu.com/portfolio): research and product projects, including the RAG security thesis
+- [Press kit](https://www.thechibuzornwachukwu.com/press-kit): short and long bios, photos
+- [Contact](https://www.thechibuzornwachukwu.com/contact): email and a short message form
 
 ## Writing
 
-Essays on AI policy and ethics. Index: https://thechibuzornwachukwu.com/writing
+Essays on AI policy and ethics. Index: https://www.thechibuzornwachukwu.com/writing
 
-- [Will AI Make or Break Expertise?](https://thechibuzornwachukwu.com/writing/will-ai-make-or-break-expertise) (2026-12-04): Grunt work used to be how people became experts. If AI takes the routine work, how do juniors learn, and how long does a veteran's experience stay useful?
-- [Is AI Making You a Workaholic?](https://thechibuzornwachukwu.com/writing/is-ai-making-you-a-workaholic) (2026-11-25): AI saves time on single tasks, but across a whole job much of it goes back into checking and fixing the output. Where the saved time goes, and who pays for it.
-- [10 Questions on Humanity and AI I'm Still Struggling With](https://thechibuzornwachukwu.com/writing/10-questions-on-humanity-and-ai) (2026-10-16): If AI saves us time, what are we doing with it? Ten open questions on delegation, consent, dependence and thinking for ourselves that I have not answered yet.
-- [Who Is Accountable When Anyone Can Build AI?](https://thechibuzornwachukwu.com/writing/accountability-when-anyone-can-build-ai) (2026-09-19): As building with AI gets easier, more people take consequential actions with it. Four questions to answer before you build or deploy anything with AI in it.
-- [AI as Infrastructure: Open Questions on Reliance and Harm](https://thechibuzornwachukwu.com/writing/ai-as-infrastructure) (2026-09-11): We are trying to govern a technology while our relationship with it is still being negotiated. Three questions on infrastructure, dependence and what counts as harm.
-- [Formal Control, Real Dependence: Human Oversight and Automation Bias](https://thechibuzornwachukwu.com/writing/human-oversight-and-automation-bias) (2026-09-04): A person can remain formally in control of a decision while losing the ability or confidence to exercise independent judgment. What oversight rules should account for.
-- [Consent Without Comprehension: Agreement in AI Products](https://thechibuzornwachukwu.com/writing/consent-without-comprehension) (2026-08-29): 74% of participants in one study skipped a privacy policy, yet 97% agreed to it. Why a checkbox is not meaningful consent when AI systems use personal data.
-- [Challenger, 1986: Deployment Without Ongoing Governance](https://thechibuzornwachukwu.com/writing/challenger-deployment-without-ongoing-governance) (2026-07-16): The shuttle had flown 24 missions without incident, so it was approved to fly again. What the Challenger launch decision shows about governing AI after deployment.
-- [The Hawthorne Effect and the Limits of AI Evaluation](https://thechibuzornwachukwu.com/writing/hawthorne-effect-ai-evaluation) (2026-07-07): Workers in 1924 changed their behaviour because they were being watched. Some AI systems now do the same, which raises hard questions for testing and oversight.
-- [When Intelligence Is Abundant, What Stays Scarce?](https://thechibuzornwachukwu.com/writing/when-intelligence-is-abundant) (2026-07-02): Ford made the knowledge of building a car abundant, and the advantage moved to judgment. The same shift is happening with AI, and it changes which skills matter.
-- [Apollo's Human Computers and the Quiet Cost of Automation](https://thechibuzornwachukwu.com/writing/apollo-human-computers-and-automation) (2026-06-27): NASA engineers once worked every trajectory by hand. When machines took over, nobody called it a loss. What cognitive offloading means for people and for models.
-- [Bias in AI Systems: Five Ethical Tensions](https://thechibuzornwachukwu.com/writing/bias-in-ai-systems) (2026-06-19): AI inherits bias from our decisions and data, then amplifies it. Five tensions: privacy and personalisation, transparency, fairness, autonomy, and reliability.
-- [Model Collapse: The Risk of Training AI on AI Output](https://thechibuzornwachukwu.com/writing/model-collapse-training-on-ai-output) (2026-06-13): The Habsburgs stayed in power through intermarriage until inbreeding depression caught up with them. Models trained on their own output face a similar decline.
+- [Will AI Make or Break Expertise?](https://www.thechibuzornwachukwu.com/writing/will-ai-make-or-break-expertise) (2026-12-04): Grunt work used to be how people became experts. If AI takes the routine work, how do juniors learn, and how long does a veteran's experience stay useful?
+- [Is AI Making You a Workaholic?](https://www.thechibuzornwachukwu.com/writing/is-ai-making-you-a-workaholic) (2026-11-25): AI saves time on single tasks, but across a whole job much of it goes back into checking and fixing the output. Where the saved time goes, and who pays for it.
+- [10 Questions on Humanity and AI I'm Still Struggling With](https://www.thechibuzornwachukwu.com/writing/10-questions-on-humanity-and-ai) (2026-10-16): If AI saves us time, what are we doing with it? Ten open questions on delegation, consent, dependence and thinking for ourselves that I have not answered yet.
+- [Who Is Accountable When Anyone Can Build AI?](https://www.thechibuzornwachukwu.com/writing/accountability-when-anyone-can-build-ai) (2026-09-19): As building with AI gets easier, more people take consequential actions with it. Four questions to answer before you build or deploy anything with AI in it.
+- [AI as Infrastructure: Open Questions on Reliance and Harm](https://www.thechibuzornwachukwu.com/writing/ai-as-infrastructure) (2026-09-11): We are trying to govern a technology while our relationship with it is still being negotiated. Three questions on infrastructure, dependence and what counts as harm.
+- [Formal Control, Real Dependence: Human Oversight and Automation Bias](https://www.thechibuzornwachukwu.com/writing/human-oversight-and-automation-bias) (2026-09-04): A person can remain formally in control of a decision while losing the ability or confidence to exercise independent judgment. What oversight rules should account for.
+- [Consent Without Comprehension: Agreement in AI Products](https://www.thechibuzornwachukwu.com/writing/consent-without-comprehension) (2026-08-29): 74% of participants in one study skipped a privacy policy, yet 97% agreed to it. Why a checkbox is not meaningful consent when AI systems use personal data.
+- [Challenger, 1986: Deployment Without Ongoing Governance](https://www.thechibuzornwachukwu.com/writing/challenger-deployment-without-ongoing-governance) (2026-07-16): The shuttle had flown 24 missions without incident, so it was approved to fly again. What the Challenger launch decision shows about governing AI after deployment.
+- [The Hawthorne Effect and the Limits of AI Evaluation](https://www.thechibuzornwachukwu.com/writing/hawthorne-effect-ai-evaluation) (2026-07-07): Workers in 1924 changed their behaviour because they were being watched. Some AI systems now do the same, which raises hard questions for testing and oversight.
+- [When Intelligence Is Abundant, What Stays Scarce?](https://www.thechibuzornwachukwu.com/writing/when-intelligence-is-abundant) (2026-07-02): Ford made the knowledge of building a car abundant, and the advantage moved to judgment. The same shift is happening with AI, and it changes which skills matter.
+- [Apollo's Human Computers and the Quiet Cost of Automation](https://www.thechibuzornwachukwu.com/writing/apollo-human-computers-and-automation) (2026-06-27): NASA engineers once worked every trajectory by hand. When machines took over, nobody called it a loss. What cognitive offloading means for people and for models.
+- [Bias in AI Systems: Five Ethical Tensions](https://www.thechibuzornwachukwu.com/writing/bias-in-ai-systems) (2026-06-19): AI inherits bias from our decisions and data, then amplifies it. Five tensions: privacy and personalisation, transparency, fairness, autonomy, and reliability.
+- [Model Collapse: The Risk of Training AI on AI Output](https://www.thechibuzornwachukwu.com/writing/model-collapse-training-on-ai-output) (2026-06-13): The Habsburgs stayed in power through intermarriage until inbreeding depression caught up with them. Models trained on their own output face a similar decline.
 
 ## Profiles
 
