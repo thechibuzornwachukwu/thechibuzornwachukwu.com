@@ -9746,3 +9746,22 @@ body.menu-open .hero-wine__photo { visibility: hidden; }
     padding-bottom: 88px;
   }
 }
+
+/* "Download my CV" and "Email me" on one line (owner, 14 Dec 2026): the two columns share the hero's rows
+   (subgrid), so each link starts below the taller of the two texts. Rows: name, text, figcaption, link, rest. */
+@media (min-width: 769px) {
+  .hero-wine {
+    grid-template-rows: auto auto auto auto 1fr;
+  }
+
+  .hero-wine__intro,
+  .hero-wine__quote {
+    grid-row: 2 / span 3;
+    display: grid;
+    grid-template-rows: subgrid;
+  }
+
+  .hero-wine__focus { grid-row: 1 / span 2; }
+  .hero-wine__links { grid-row: 3; align-self: start; }
+  .hero-wine__quote > .hero-wine__link { grid-row: 3; align-self: start; justify-self: end; } /* right edge on the surname's */
+}
