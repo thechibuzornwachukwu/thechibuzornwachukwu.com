@@ -9851,3 +9851,258 @@ body.menu-open .hero-wine__photo { visibility: hidden; }
 }
 
 .rp-numbers .lead-study__link { display: inline-block; margin-top: 20px; } /* the paper's link, under its status line */
+
+/* The policy paper as a book: cover, spine and page edges in 3D. It turns toward the reader as it scrolls in
+   (rotate) and opens a little more on hover (transform), so the two never fight (owner, 15 Dec 2026). */
+.book3d {
+  --w: inherit;
+  --t: calc(var(--w) * 0.075);
+  position: relative;
+  display: block;
+  width: var(--w);
+  perspective: 1600px;
+  color: inherit;
+}
+
+.book3d::after { /* its shadow on the surface below */
+  content: '';
+  position: absolute;
+  left: 2%;
+  right: -8%;
+  bottom: -26px;
+  height: 40px;
+  background: radial-gradient(closest-side, rgba(40, 2, 1, 0.38), rgba(40, 2, 1, 0));
+  filter: blur(4px);
+  z-index: -1;
+  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.9s ease;
+}
+
+.book3d__body {
+  position: relative;
+  display: block;
+  aspect-ratio: 720 / 1019;
+  transform-style: preserve-3d;
+  rotate: y 26deg;
+  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), translate 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.book3d:hover .book3d__body,
+.book3d:focus-visible .book3d__body {
+  transform: rotateY(-16deg);
+  translate: 0 -10px;
+}
+
+.book3d:hover::after,
+.book3d:focus-visible::after {
+  transform: scaleX(0.92);
+  opacity: 0.75;
+}
+
+.book3d__cover,
+.book3d__back {
+  position: absolute;
+  inset: 0;
+  display: block;
+  border-radius: 1px 3px 3px 1px;
+  overflow: hidden;
+}
+
+.book3d__cover {
+  transform: translateZ(calc(var(--t) / 2));
+}
+
+.book3d__cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.book3d__cover::after { /* the hinge where the cover meets the spine */
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.32) 0, rgba(255, 255, 255, 0.14) 1.4%, rgba(0, 0, 0, 0.08) 3%, rgba(0, 0, 0, 0) 7%);
+}
+
+.book3d__back {
+  transform: translateZ(calc(var(--t) / -2)) rotateY(180deg);
+  background: #2a0907;
+}
+
+.book3d__spine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(var(--t) / -2);
+  width: var(--t);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotateY(-90deg);
+  background: linear-gradient(90deg, #1c0504, #3d100e 45%, #2a0907);
+  color: rgba(249, 244, 243, 0.85);
+  font-family: var(--font-display);
+  font-size: calc(var(--t) * 0.5);
+  line-height: 1;
+  white-space: nowrap;
+  writing-mode: vertical-rl;
+}
+
+.book3d__pages {
+  position: absolute;
+  top: 1.2%;
+  bottom: 1.2%;
+  left: calc(100% - var(--t) / 2 - 2px);
+  width: calc(var(--t) - 2px);
+  transform: rotateY(90deg);
+  background: repeating-linear-gradient(90deg, #f6f1ee 0 2px, #dcd1cd 2px 3px);
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .book3d__body {
+      animation: bookTurn linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 40%;
+    }
+  }
+}
+
+@keyframes bookTurn {
+  from { rotate: y 62deg; }
+  to   { rotate: y 26deg; }
+}
+
+/* Home: the paper's own pale panel, the book rising out of its top edge */
+.paper-feature {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 48px clamp(48px, 7vw, 128px);
+  margin-top: clamp(140px, 13vw, 200px);
+  padding: 0 clamp(40px, 6vw, 112px) clamp(56px, 5vw, 88px);
+  background: color-mix(in srgb, var(--color-primary) 6%, #fff);
+  border-radius: 4px;
+}
+
+.paper-feature__book {
+  --w: clamp(220px, calc(26vw / var(--zoom)), 360px);
+  margin-top: calc(-1 * clamp(64px, 7vw, 112px));
+  padding-left: calc(var(--t, 20px) * 1.2);
+}
+
+.paper-feature__text {
+  align-self: center;
+  padding-top: clamp(48px, 5vw, 88px);
+}
+
+.paper-feature__meta {
+  font-family: var(--font-main);
+  font-size: 15px;
+  color: var(--color-muted);
+  margin: 0 0 16px;
+}
+
+.paper-feature__title {
+  font-family: var(--font-display);
+  font-size: clamp(40px, calc(4.4vw / var(--zoom)), 72px);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--color-heading);
+  margin: 0 0 28px;
+  text-wrap: balance;
+}
+
+.paper-feature__text p:not([class]) {
+  font-family: var(--font-main);
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--color-text);
+  max-width: 54ch;
+  margin: 0 0 36px;
+  text-wrap: pretty;
+}
+
+.paper-feature__action {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 20px;
+  margin: 0;
+  font-family: var(--font-main);
+  font-size: 15px;
+  color: var(--color-muted);
+}
+
+.paper-feature__link {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+  transition: text-underline-offset 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.paper-feature__link:hover {
+  text-underline-offset: 3px;
+}
+
+.paper-feature__action--light {
+  margin-top: 32px;
+  color: rgba(249, 244, 243, 0.7);
+}
+
+.paper-feature__action--light .paper-feature__link {
+  color: var(--color-light);
+}
+
+/* Research page: the book breaks out of the wine band's top edge, beside the title */
+.rp-paper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 40px clamp(48px, 7vw, 128px);
+  align-items: start;
+}
+
+.rp-paper__book {
+  --w: clamp(210px, calc(22vw / var(--zoom)), 300px);
+  margin-top: calc(-112px - clamp(64px, 7vw, 112px));
+  padding-left: calc(var(--t, 20px) * 1.2);
+}
+
+.rp-paper .book3d::after {
+  background: radial-gradient(closest-side, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0));
+}
+
+@media (max-width: 760px) {
+  .paper-feature {
+    grid-template-columns: minmax(0, 1fr);
+    margin: 140px calc(-1 * clamp(24px, 5vw, 80px)) 0;
+    padding: 0 24px 48px;
+    border-radius: 0;
+  }
+
+  .paper-feature__book {
+    justify-self: center;
+    margin-top: -88px;
+  }
+
+  .paper-feature__text {
+    padding-top: 8px;
+  }
+
+  .rp-paper {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .rp-paper__book {
+    order: -1;
+    justify-self: center;
+    margin-top: -168px;
+  }
+
+  .rp-numbers {
+    margin-top: 168px;
+  }
+}
