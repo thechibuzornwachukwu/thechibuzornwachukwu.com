@@ -75,8 +75,9 @@
     </div>
     -->
     <div class="nav-links">
-      <a href="/portfolio">Research</a>
+      <a href="/research">Research</a>
       <a href="/writing">Writing</a>
+      <a href="/projects">Projects</a>
       <a href="/about" class="active" aria-current="page">About</a>
       <a href="/contact" class="nav-cta">Contact</a>
     </div>
@@ -103,8 +104,9 @@
     </div>
     -->
     <div class="mobile-menu-links">
-      <a href="/portfolio">Research</a>
+      <a href="/research">Research</a>
       <a href="/writing">Writing</a>
+      <a href="/projects">Projects</a>
       <a href="/about" aria-current="page">About</a>
       <a href="/contact" class="nav-cta">Contact</a>
     </div>
@@ -577,7 +579,7 @@
           <h3 class="row__title">BSc Computer Science, First Class (4.64/5.0)</h3>
           <span class="row__when">Nov 2021 to Aug 2025</span>
           <p class="row__where">Caleb University, Lagos</p>
-          <p class="row__note">Thesis: Adversarial Attacks on Retrieval Augmented Generation-based Large Language Models, advised by Dr. Aaron Oludehinwa.</p>
+          <p class="row__note">Thesis: Adversarial Attacks on Retrieval Augmented Generation-based Large Language Models, advised by Dr. Aaron Irewola Oludehinwa.</p>
         </li>
         <li class="row">
           <h3 class="row__title">The Future of AI</h3>
@@ -679,7 +681,7 @@
       <p class="about-q__lead">One question runs through my research.</p>
       <h2 class="about-q__question" id="about-question">What evidence should anyone accept before trusting the oversight of an AI system, when the overseer is another model or a person who has learned to trust AI?</h2>
       <div class="about-q__story">
-        <p>For my undergraduate thesis I built RAGiant, a retrieval pipeline, attacked it, and developed an Adversarial Risk Index to score the damage. Deleting words succeeded 80% of the time at medium strength, while synonym swaps succeeded less than 30% of the time. I'm now building Can You Spot AI?, a 12-week study in Lagos of whether traders, students and office workers can tell AI-generated media from real and catch errors in AI answers. I've also drafted a policy paper on how few AI risk sources come from African institutions.</p>
+        <p>For my undergraduate thesis I built RAGiant, a retrieval pipeline, attacked it, and developed an Adversarial Risk Index to score the damage. Deleting words succeeded 80% of the time at medium strength, while synonym swaps succeeded less than 30% of the time. I'm now building Can you spot AI?, a 12-week study in Lagos of whether traders, students and office workers can tell AI-generated media from real and catch errors in AI answers. I've also drafted a policy paper on how few AI risk sources come from African institutions.</p>
         <p>Before this I was a contract researcher for the University of Birmingham on how counter-terrorism financing rules affect charities in the UK and Nigeria, an AI engineer at DecisionSpaak, an AI engineer and product manager at Valor AI, and a data science intern at Wema Bank. I want to do a research MSc in AI security and human oversight, then work at an AI safety institute, a standards body or an assurance team.</p>
       </div>
     </section>
@@ -739,7 +741,7 @@
         <div class="about-edu__detail">
           <h3 class="row__title">BSc Computer Science</h3>
           <p class="row__where">Caleb University, Lagos, Nov 2021 to Aug 2025</p>
-          <p class="row__note">Thesis: Adversarial Attacks on Retrieval Augmented Generation-based Large Language Models, advised by Dr. Aaron Oludehinwa.</p>
+          <p class="row__note">Thesis: Adversarial Attacks on Retrieval Augmented Generation-based Large Language Models, advised by Dr. Aaron Irewola Oludehinwa.</p>
         </div>
       </div>
       <ol class="rows about-edu__more">
@@ -757,7 +759,10 @@
     </section>
 
     <section class="about-talks reveal-me" aria-labelledby="about-talks">
-      <img class="about-talks__photo" src="../assets/images/profile/chibuzor nwachukwu 11.webp" alt="Chibuzor speaking at a podium" loading="lazy">
+      <!-- Photo before 15 Dec 2026 (owner asked for another): profile/chibuzor nwachukwu 11.webp, "Chibuzor speaking at a podium" -->
+      <!-- Then photo 10 the same day, "not very clear" (owner) -->
+      <!-- Then photo 27 in full; now the same photo cut out, standing on the panel (owner, 15 Dec 2026) -->
+      <img class="about-talks__photo about-talks__photo--cutout" src="../assets/images/profile/chibuzor-nwachukwu-speaking-cutout.webp" alt="Chibuzor speaking into a microphone" loading="lazy">
       <div class="about-talks__text">
         <h2 class="page-section__heading" id="about-talks">Talks and writing</h2>
         <ol class="rows">
@@ -767,7 +772,7 @@
             <p class="row__where">Fireside conversation, Data Fellows</p>
           </li>
           <li class="row">
-            <h3 class="row__title">AI Redefiner's Blueprint</h3>
+            <h3 class="row__title"><a href="https://thefutureafrica.com/wp-content/uploads/2018/04/THE-REDEFINERS-BLUEPRINT.pdf#page=12" target="_blank" rel="noopener">AI Redefiner's Blueprint</a></h3>
             <span class="row__when">Oct 2026</span>
             <p class="row__where">Page editorial, Future Africa</p>
           </li>
@@ -779,6 +784,7 @@
       </div>
     </section>
 
+    <!-- Before 15 Dec 2026 (owner): Teaching and Awards side by side; now each stands alone.
     <div class="about-pair">
       <section class="about-pair__col reveal-me" aria-labelledby="about-teaching">
         <img class="about-pair__photo" src="../assets/images/profile/chibuzor nwachukwu 9.webp" alt="Chibuzor teaching a class" loading="lazy" style="object-position: 30% center">
@@ -799,27 +805,81 @@
       </section>
 
       <section class="about-pair__col reveal-me" aria-labelledby="about-recognition">
-        <img class="about-pair__photo" src="../assets/images/profile/chibuzor nwachukwu 13.webp" alt="Chibuzor receiving the Vice-Chancellor for One Day award" loading="lazy" style="object-position: center 20%">
-        <h2 class="page-section__heading" id="about-recognition">Recognition</h2>
+        <!~~ Before 15 Dec 2026: photo 13 under the heading "Recognition" (owner asked for "Awards" and photo 14, cut out) ~~>
+        <img class="about-pair__photo about-pair__photo--cutout" src="../assets/images/profile/chibuzor-nwachukwu-award-cutout.webp" alt="Chibuzor with his Vice-Chancellor for One Day sash, medal and award" loading="lazy">
+        <h2 class="page-section__heading" id="about-recognition">Awards</h2>
         <ol class="rows">
           <li class="row">
             <h3 class="row__title">First place, BellsTech hackathon, with Valor AI</h3>
             <span class="row__when">May 2025</span>
             <p class="row__where">₦350,000 prize</p>
+            <p class="row__note">Valor, the AI tool my team built to tell whether mangoes are ripe or spoiling, also won Most Innovative Solution.</p>
           </li>
           <li class="row">
             <h3 class="row__title">Vice-Chancellor for One Day</h3>
             <span class="row__when">Dec 2024</span>
             <p class="row__where">Caleb University Council</p>
+            <p class="row__note">Chosen to take part in the university's leadership at its highest level for a day.</p>
           </li>
           <li class="row">
             <h3 class="row__title">Vice-Chancellor's List, three times</h3>
             <span class="row__when">2022 to 2025</span>
             <p class="row__where">Caleb University</p>
+            <p class="row__note">On the way to a First Class degree in Computer Science, with a CGPA of 4.64 out of 5.</p>
           </li>
         </ol>
       </section>
     </div>
+    -->
+    <section class="about-awards reveal-me" aria-labelledby="about-recognition">
+      <div class="about-awards__stage">
+        <span class="about-awards__word" aria-hidden="true">AWARDS</span>
+        <img class="about-awards__photo" src="../assets/images/profile/chibuzor-nwachukwu-award-cutout.webp" alt="Chibuzor with his Vice-Chancellor for One Day sash, medal and award" loading="lazy">
+      </div>
+      <div class="about-awards__text">
+        <h2 class="visually-hidden" id="about-recognition">Awards</h2><!-- shown only as the big word behind the photo (owner, 15 Dec 2026) -->
+        <ol class="rows">
+          <li class="row">
+            <h3 class="row__title">First place, BellsTech hackathon, with Valor AI</h3>
+            <span class="row__when">May 2025</span>
+            <p class="row__where">₦350,000 prize</p>
+            <p class="row__note">Valor, the AI tool my team built to tell whether mangoes are ripe or spoiling, also won Most Innovative Solution.</p>
+          </li>
+          <li class="row">
+            <h3 class="row__title">Vice-Chancellor for One Day</h3>
+            <span class="row__when">Dec 2024</span>
+            <p class="row__where">Caleb University Council</p>
+            <p class="row__note">Chosen to take part in the university's leadership at its highest level for a day.</p>
+          </li>
+          <li class="row">
+            <h3 class="row__title">Vice-Chancellor's List, three times</h3>
+            <span class="row__when">2022 to 2025</span>
+            <p class="row__where">Caleb University</p>
+            <p class="row__note">On the way to a First Class degree in Computer Science, with a CGPA of 4.64 out of 5.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="about-teach reveal-me" aria-labelledby="about-teaching">
+      <img class="about-teach__photo" src="../assets/images/profile/chibuzor nwachukwu 9.webp" alt="Chibuzor teaching a class" loading="lazy">
+      <div class="about-teach__box">
+        <h2 class="page-section__heading" id="about-teaching">Teaching and service</h2>
+        <ol class="rows">
+          <li class="row">
+            <h3 class="row__title">Volunteer Data Science Instructor</h3>
+            <span class="row__when">Jan 2023 to present</span>
+            <p class="row__where">Statistics Without Borders</p>
+            <p class="row__note">Taught the 2023 University of Lagos Data Science School, 20+ professionals including Central Bank of Nigeria staff.</p>
+          </li>
+          <li class="row">
+            <h3 class="row__title">President, NACOS Caleb Chapter</h3>
+            <span class="row__when">Sep 2024 to Sep 2025</span>
+            <p class="row__note">Led student teams through InnovationFest 2025 and campus events for 700+ students.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
 
     <section class="about-voices reveal-me" aria-labelledby="about-endorsements">
       <h2 class="about-voices__heading" id="about-endorsements">What people say</h2>
@@ -870,8 +930,9 @@
         </nav>
         -->
         <nav class="footer-nav" aria-label="Footer">
-          <a href="/portfolio">Research</a>
+          <a href="/research">Research</a>
           <a href="/writing">Writing</a>
+          <a href="/projects">Projects</a>
           <a href="/about">About</a>
           <a href="/contact">Contact</a>
           <a href="/musings">Musings</a>

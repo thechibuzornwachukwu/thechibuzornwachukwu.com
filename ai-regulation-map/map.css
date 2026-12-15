@@ -1,0 +1,393 @@
+/* AI regulation map: every country on a world map (Natural Earth, Equal Earth projection).
+   One wine, five textures, from paper to law: blank, dots, lines, cross-hatch, solid. */
+.aimap {
+  --ink: var(--color-primary);
+  --edge: #D2B5B2;
+  --side: 280px;
+  --stage-gap: 40px;
+  max-width: 1280px;
+  margin: 0 auto;
+  /* padding: 56px 24px 96px; (before 15 Dec 2026, under the wine header) */
+  padding: 140px 24px 96px;
+}
+
+/* The map is the hero: the title, then the live sentence, then the map */
+.aimap__title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(40px, calc(4.4vw / var(--zoom)), 72px);
+  line-height: 1;
+  color: var(--color-heading);
+  margin: 0 0 16px;
+}
+
+.aimap__now {
+  /* font-family: var(--font-display); font-size: clamp(28px, 3.2vw, 44px); line-height: 1.15; max-width: 24ch; (the headline before 15 Dec 2026) */
+  font-family: var(--font-main);
+  font-size: clamp(18px, 1.5vw, 21px);
+  line-height: 1.5;
+  color: var(--color-text);
+  max-width: 52ch;
+  text-wrap: balance;
+  margin: 0 0 32px;
+  font-weight: 400;
+}
+.aimap__now b { font-weight: 400; color: var(--color-primary); font-variant-numeric: tabular-nums; }
+
+.aimap__stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) var(--side);
+  gap: var(--stage-gap);
+  align-items: start;
+}
+
+.aimap__board { position: relative; }
+.aimap__svg { display: block; width: 100%; height: auto; overflow: visible; }
+.aimap__other { fill: #F4ECEB; }
+.aimap__country { cursor: pointer; outline: none; }
+.aimap__country path, .aimap__country circle {
+  fill: #fff;
+  stroke: var(--edge);
+  stroke-width: 0.45;
+  stroke-linejoin: round;
+  transition: opacity 0.2s ease;
+}
+.aimap__country[data-s="1"] path, .aimap__country[data-s="1"] circle { fill: url(#aimap-p1); }
+.aimap__country[data-s="2"] path, .aimap__country[data-s="2"] circle { fill: url(#aimap-p2); }
+.aimap__country[data-s="3"] path, .aimap__country[data-s="3"] circle { fill: url(#aimap-p3); }
+.aimap__country[data-s="4"] path, .aimap__country[data-s="4"] circle { fill: var(--ink); stroke: #fff; }
+.aimap__country circle { stroke: var(--ink); stroke-width: 0.6; }
+.aimap__country:hover path, .aimap__country:focus-visible path,
+.aimap__country:hover circle, .aimap__country:focus-visible circle { stroke: var(--color-heading); stroke-width: 1.2; }
+.aimap__country[aria-pressed="true"] path, .aimap__country[aria-pressed="true"] circle { stroke: var(--color-heading); stroke-width: 1.6; }
+.aimap__board.is-filtered .aimap__country:not(.is-match) path,
+.aimap__board.is-filtered .aimap__country:not(.is-match) circle { opacity: 0.15; }
+
+/* the same five textures, small, for the key and the panel */
+.aimap .glyph { display: inline-block; flex: none; width: 14px; height: 14px; border-radius: 3px; }
+.aimap .glyph, .aimap__steps li::before {
+  background: #fff;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+.aimap [data-s="1"].glyph, .aimap__steps li[data-s="1"]::before {
+  background: radial-gradient(circle, var(--ink) 0.9px, #fff 1.2px) 0 0 / 4px 4px;
+}
+.aimap [data-s="2"].glyph, .aimap__steps li[data-s="2"]::before {
+  background: repeating-linear-gradient(45deg, var(--ink) 0 1.3px, #fff 1.3px 3.4px);
+}
+.aimap [data-s="3"].glyph, .aimap__steps li[data-s="3"]::before {
+  background: repeating-linear-gradient(45deg, var(--ink) 0 1.1px, transparent 1.1px 3px),
+              repeating-linear-gradient(-45deg, var(--ink) 0 1.1px, #fff 1.1px 3px);
+}
+.aimap [data-s="4"].glyph, .aimap__steps li[data-s="4"]::before { background: var(--ink); box-shadow: none; }
+/* A setback (withdrawn, rejected, stalled): an empty box struck through, not one of the five stages */
+.aimap .glyph--off {
+  background: linear-gradient(to top right, transparent calc(50% - 0.75px), var(--color-muted) calc(50% - 0.75px), var(--color-muted) calc(50% + 0.75px), transparent calc(50% + 0.75px));
+  box-shadow: inset 0 0 0 1.5px var(--color-muted);
+}
+.aimap__doc--off strong { color: var(--color-text); }
+
+/* the timeline */
+.aimap__time {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+}
+.aimap__play {
+  all: unset;
+  box-sizing: border-box;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.aimap__play:focus-visible { outline: 2px solid var(--color-heading); outline-offset: 3px; }
+.aimap__play svg { width: 14px; height: 14px; fill: #fff; }
+.aimap__range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(var(--color-primary), var(--color-primary)) 0 / var(--p, 100%) 100% no-repeat, var(--color-border);
+  cursor: pointer;
+}
+.aimap__range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px; height: 18px; border-radius: 50%;
+  background: #fff; border: 2px solid var(--color-primary);
+}
+.aimap__range::-moz-range-thumb {
+  width: 14px; height: 14px; border-radius: 50%;
+  background: #fff; border: 2px solid var(--color-primary);
+}
+.aimap__when {
+  font: 700 16px/1 var(--font-main);
+  color: var(--color-heading);
+  min-width: 8ch;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* the key: a ladder from paper to law; each bar as long as its count; click a row to light only those countries */
+.aimap__key li { display: contents; }
+.aimap__key li[hidden] { display: none; }
+.aimap__key {
+  display: grid;
+  grid-template-columns: max-content minmax(40px, 1fr) 3ch;
+  gap: 0;
+  margin: 0 -6px 24px;
+  padding: 0;
+  list-style: none;
+}
+.aimap__key button {
+  all: unset;
+  box-sizing: border-box;
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid; /* every row shares the ladder's columns, so the bars line up */
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 5px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.aimap__key button:hover { background: var(--color-light); }
+.aimap__key button:focus-visible { outline: 2px solid var(--color-heading); outline-offset: 1px; }
+.aimap__key button[aria-pressed="true"] { box-shadow: inset 0 0 0 1.5px var(--color-heading); }
+.aimap__label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  font: 500 14px/1.4 var(--font-main);
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+.aimap__key .is-current { background: var(--color-light); }
+.aimap__key .is-zero b { color: var(--color-muted); font-weight: 500; }
+.aimap__key .is-current .aimap__label { color: var(--color-heading); font-weight: 700; }
+.aimap__bar { display: block; height: 12px; }
+.aimap__bar .glyph { display: block; height: 100%; width: 0; border-radius: 2px; transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+.aimap__key b { font: 700 14px/1 var(--font-main); color: var(--color-heading); text-align: right; font-variant-numeric: tabular-nums; }
+
+/* the country */
+.aimap__card {
+  position: sticky;
+  top: 96px;
+  min-height: 300px;
+}
+/* the search box is the heading: the chosen country's name, or all countries, in the display face */
+.aimap__find {
+  box-sizing: border-box;
+  width: 100%;
+  font: 400 32px/1.15 var(--font-display);
+  color: var(--color-heading);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--color-border);
+  border-radius: 0;
+  padding: 4px 40px 12px 0;
+  margin: 0;
+  text-overflow: ellipsis;
+}
+.aimap__find::placeholder { color: var(--color-heading); opacity: 1; }
+.aimap__find:focus::placeholder { color: var(--color-muted); }
+.aimap__search { position: relative; margin-bottom: 20px; }
+.aimap__clear {
+  all: unset;
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: 28px;
+  height: 28px;
+  margin-top: -18px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.aimap__clear[hidden] { display: none; }
+/* a magnifier while nothing is chosen */
+.aimap__lens {
+  position: absolute; right: 6px; top: 50%; width: 13px; height: 13px; margin-top: -12px;
+  border: 1.5px solid var(--color-muted); border-radius: 50%; pointer-events: none;
+}
+.aimap__lens::after {
+  content: ""; position: absolute; right: -5px; bottom: -4px; width: 6px; height: 1.5px;
+  background: var(--color-muted); transform: rotate(45deg);
+}
+.aimap__lens[hidden] { display: none; }
+.aimap__find::-webkit-calendar-picker-indicator { display: none !important; }
+.aimap__clear::before, .aimap__clear::after {
+  content: ""; position: absolute; left: 8px; top: 13px; width: 12px; height: 1.5px;
+  background: var(--color-muted); transform: rotate(45deg);
+}
+.aimap__clear::after { transform: rotate(-45deg); }
+.aimap__clear:hover { background: var(--color-light); }
+.aimap__clear:hover::before, .aimap__clear:hover::after { background: var(--color-heading); }
+.aimap__clear:focus-visible { outline: 2px solid var(--color-heading); outline-offset: 1px; }
+.aimap__find:focus { outline: none; border-bottom-color: var(--color-heading); }
+.aimap__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 15px/1.4 var(--font-main);
+  color: var(--color-primary);
+  margin: 0 0 20px;
+}
+.aimap__card h3 {
+  font: 700 17px/1.4 var(--font-main);
+  color: var(--color-heading);
+  margin: 0 0 4px;
+}
+.aimap__card p { font: 400 16px/1.6 var(--font-main); color: var(--color-text); margin: 0 0 16px; }
+.aimap__card .aimap__date { color: var(--color-muted); margin-bottom: 12px; }
+.aimap__steps { list-style: none; margin: 8px 0 20px; padding: 0; border-left: 1px solid var(--color-border); }
+.aimap__steps li { position: relative; padding: 0 0 12px 18px; font: 400 15px/1.5 var(--font-main); color: var(--color-text); }
+.aimap__steps li::before {
+  content: ""; position: absolute; left: -5px; top: 6px;
+  width: 9px; height: 9px; border-radius: 2px;
+}
+.aimap__steps time { display: block; font-weight: 700; color: var(--color-heading); font-variant-numeric: tabular-nums; }
+.aimap__source { font: 600 16px/1.4 var(--font-main); color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; }
+
+/* the country's instruments, one row each */
+.aimap__doc { border-top: 1px solid var(--color-border); }
+.aimap__doc:last-of-type { border-bottom: 1px solid var(--color-border); }
+.aimap__doc summary {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr) 12px;
+  gap: 12px;
+  align-items: start;
+  padding: 14px 0;
+  cursor: pointer;
+  list-style: none;
+}
+.aimap__doc summary::-webkit-details-marker { display: none; }
+.aimap__doc summary::after {
+  content: ""; width: 8px; height: 8px; margin-top: 6px;
+  border-right: 1.5px solid var(--color-muted); border-bottom: 1.5px solid var(--color-muted);
+  transform: rotate(45deg); transition: transform 0.2s ease;
+}
+.aimap__doc[open] summary::after { transform: rotate(-135deg); margin-top: 10px; }
+.aimap__doc summary:focus-visible { outline: 2px solid var(--color-heading); outline-offset: 2px; }
+.aimap__doc summary .glyph { margin-top: 4px; }
+.aimap__doc strong { display: block; font: 700 16px/1.4 var(--font-main); color: var(--color-heading); }
+.aimap__meta { display: block; font: 400 14px/1.5 var(--font-main); color: var(--color-muted); margin-top: 2px; }
+.aimap__doc-body { padding: 0 0 16px 26px; }
+.aimap__doc-body p { margin: 0 0 10px; }
+
+.aimap__more {
+  all: unset;
+  margin-top: 14px;
+  font: 600 15px/1.4 var(--font-main);
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.aimap__more:focus-visible { outline: 2px solid var(--color-heading); outline-offset: 3px; }
+
+/* how it was made */
+.aimap__method {
+  max-width: 68ch;
+  margin: 88px 0 0;
+}
+.aimap__method h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 28px;
+  color: var(--color-heading);
+  /* margin: 0 0 16px; (before it became an accordion) */
+  margin: 0;
+}
+/* Closed by default (owner, 15 Dec 2026): the same chevron as the instrument accordions */
+.aimap__method summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  cursor: pointer;
+  list-style: none;
+}
+.aimap__method summary::-webkit-details-marker { display: none; }
+.aimap__method summary::after {
+  content: ""; width: 9px; height: 9px; margin: -4px 4px 0 auto;
+  border-right: 1.5px solid var(--color-muted); border-bottom: 1.5px solid var(--color-muted);
+  transform: rotate(45deg); transition: transform 0.2s ease;
+}
+.aimap__method[open] summary { border-bottom-color: transparent; margin-bottom: 8px; }
+.aimap__method[open] summary::after { transform: rotate(-135deg); margin-top: 4px; }
+.aimap__method summary:focus-visible { outline: 2px solid var(--color-heading); outline-offset: 2px; }
+.aimap__method p, .aimap__method li { font: 400 16px/1.65 var(--font-main); color: var(--color-text); }
+.aimap__method dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 20px; margin: 20px 0; }
+.aimap__method dt { font-weight: 700; color: var(--color-heading); display: flex; gap: 8px; align-items: center; }
+.aimap__method dd { margin: 0; color: var(--color-text); }
+
+/* Desktop (owner, 15 Dec 2026): the title takes the name's place at the left of the navbar, and the name and
+   logo move to its centre. The title stays the page's h1 in <main>, pinned over the fixed navbar. Below 1240px (phones, tablets) keep
+   the name left and the menu right, with the title under them. */
+@media (min-width: 1240px) {
+  body:has(.aimap) .nav-logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  body:has(.aimap) .nav-links { margin-left: auto; }
+  .aimap__title {
+    position: fixed;
+    z-index: 1001;
+    top: 0;
+    left: 72px;
+    height: 84px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    font-size: 2.3rem;
+    animation: navFadeIn 0.6s ease forwards;
+  }
+  .aimap { padding-top: 120px; }
+}
+@media (min-width: 1380px) and (max-width: 1700px) {
+  .aimap__title { left: 40px; font-size: 2rem; }
+}
+/* Small laptops: the three no longer fit at full size */
+@media (min-width: 1240px) and (max-width: 1379px) {
+  body:has(.aimap) .site-nav { padding: 0 40px; }
+  body:has(.aimap) .nav-logo,
+  .aimap__title { font-size: 1.8rem; }
+  .aimap__title { left: 40px; }
+  body:has(.aimap) .nav-links { gap: 26px; }
+}
+
+@media (max-width: 1000px) {
+  .aimap__stage { grid-template-columns: 1fr; }
+  .aimap__card { position: static; }
+}
+@media (max-width: 640px) {
+  /* .aimap { padding: 40px 16px 72px; } (before the map became the hero) */
+  .aimap { padding: 112px 16px 72px; }
+  .aimap__time { margin-top: 20px; }
+  .aimap__method dl { grid-template-columns: 1fr; gap: 2px; }
+  .aimap__method dd { margin-bottom: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aimap__country path { transition: none; }
+}
+/* With Projects in the menu (15 Dec 2026) the centred name no longer fits beside the title and five links
+   below 1920px: the mark alone sits in the centre there */
+@media (min-width: 1240px) and (max-width: 2399px) {
+  body:has(.aimap) .nav-logo {
+    width: 1.2em;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+}

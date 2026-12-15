@@ -90,8 +90,9 @@
     </div>
     -->
     <div class="nav-links">
-      <a href="/portfolio">Research</a>
+      <a href="/research">Research</a>
       <a href="/writing">Writing</a>
+      <a href="/projects">Projects</a>
       <a href="/about">About</a>
       <a href="/contact" class="nav-cta">Contact</a>
     </div>
@@ -115,13 +116,13 @@
         </div>
       </div>
 
-  <div id="main" tabindex="-1"></div>
       <a href="/work-with-me" class="nav-cta">Reach Chibuzor</a>
     </div>
     -->
     <div class="mobile-menu-links">
-      <a href="/portfolio">Research</a>
+      <a href="/research">Research</a>
       <a href="/writing">Writing</a>
+      <a href="/projects">Projects</a>
       <a href="/about">About</a>
       <a href="/contact" class="nav-cta">Contact</a>
     </div>
@@ -213,6 +214,7 @@
   <!-- Hero, 14 Dec 2026: one wine field that runs up behind the navbar. The name across the top, the owner standing
        full length between its two words; who he is on the left, Fion's line on the right. -->
   <!-- The stage gives the hero a short pinned stretch on desktop: the name hands over to the navbar while the photo stays still. -->
+  <div id="main" tabindex="-1"></div><!-- skip-link target; it had slipped inside a commented-out menu (15 Dec 2026) -->
   <div class="hero-stage">
   <section class="hero-wine" id="top">
     <h1 class="hero-wine__name">
@@ -269,9 +271,18 @@
       </article>
     </div>
     -->
+    <!-- Before 15 Dec 2026 (owner): small heading with "All research" on the right, interests below in a narrow column.
     <div class="study-index__top">
       <h2 class="research__heading">Research</h2>
-      <a href="/portfolio" class="text-link">All research</a>
+      <a href="/research" class="text-link">All research</a>
+    </div>
+    <p class="research__interests">My research interests are AI security, human oversight of AI, and how AI harms in Africa are recorded.</p>
+    -->
+    <!-- RESEARCH blown up to the full width, the interests justified to the same width (owner, 15 Dec 2026) -->
+    <div class="research__intro">
+      <h2 class="research__word">Research</h2>
+      <p class="research__interests research__interests--wide">My research interests are AI security, human oversight of AI, and how AI harms in Africa are recorded.</p>
+      <a href="/research" class="text-link research__all">All research</a>
     </div>
     <!-- Index of three equal rows, figure first (replaced, owner: "looks like slop", lead with the RAG thesis, 14 Dec 2026):
     <ol class="study-index">
@@ -312,7 +323,7 @@
         <!-- <p class="lead-study__meta">Undergraduate thesis, 2025</p> --> <!-- secondary labels folded into the text (owner, 15 Dec 2026) -->
         <h3 class="lead-study__title">Adversarial attacks on RAG systems</h3>
         <p>A RAG system answers from documents it retrieves, so whoever can tamper with the question can steer the answer. For my undergraduate thesis I built one, RAGiant, attacked it with small changes to the wording, and developed an Adversarial Risk Index to score the damage.</p>
-        <a class="lead-study__link" href="/portfolio#adversarial-attacks-on-rag-based-large-language-models">Read the study</a>
+        <a class="lead-study__link" href="/research#adversarial-attacks-on-rag-based-large-language-models">Read the study</a>
       </div>
       <figure class="lead-study__bars" aria-label="How often each attack succeeded">
         <div class="lead-study__row">
@@ -363,41 +374,137 @@
     -->
     <article class="paper-feature paper-feature--split reveal-me">
       <div class="paper-feature__side">
-        <!-- <h3 class="paper-feature__title">Who Counts the Harm?</h3> (removed, owner 15 Dec 2026: the cover shows it) --><h3 class="visually-hidden">Who Counts the Harm?</h3>
+        <!-- <h3 class="paper-feature__title">Who Counts the Harm?</h3> (removed, owner 15 Dec 2026: the cover shows it) --><h3 class="visually-hidden">Missing from the record</h3>
         <p>Governments set AI priorities from a few shared sources of evidence. None of the 74 documents behind the MIT AI Risk Repository is led from an African institution, and only 1.3% of the incidents in the OECD's monitor come from African countries.</p>
       </div>
       <div class="paper-feature__book">
-        <a class="book3d" href="/assets/research/Who-Counts-the-Harm-Chibuzor-Nwachukwu.pdf" target="_blank" rel="noopener" aria-label="Read Who Counts the Harm? (PDF, 17 pages)">
+        <a class="book3d" href="/research/africa-ai-risk-evidence" aria-label="Read Missing from the record">
           <span class="book3d__body">
-            <span class="book3d__cover"><img src="/assets/research/who-counts-the-harm-cover.webp" alt="" width="720" height="1019" loading="lazy"></span>
-            <span class="book3d__spine" aria-hidden="true">Who Counts the Harm?</span>
+            <span class="book3d__cover"><img src="/assets/research/missing-from-the-record-cover.webp" alt="" width="720" height="1019" loading="lazy"></span>
+            <span class="book3d__spine" aria-hidden="true">Missing from the record</span>
             <span class="book3d__pages" aria-hidden="true"></span>
             <span class="book3d__back" aria-hidden="true"></span>
           </span>
         </a>
-        <p class="paper-feature__action"><a class="paper-feature__link" href="/assets/research/Who-Counts-the-Harm-Chibuzor-Nwachukwu.pdf" target="_blank" rel="noopener">Read the paper</a></p>
+        <p class="paper-feature__action"><a class="paper-feature__link" href="/research/africa-ai-risk-evidence">Read the paper</a></p>
       </div>
       <div class="paper-feature__side paper-feature__side--end">
         <p>The harms are documented elsewhere: deepfake investment scams flagged by South Africa's financial regulator, and cloned voices in Ghana's 2024 election. This policy paper, written for Mission To Scale, sets out what African governments and the global risk mappers should do about it.</p>
       </div>
     </article>
+    <!-- The AI laws map, as a still that opens the live one (owner, 15 Dec 2026) -->
+    <article class="map-feature reveal-me">
+      <div class="map-feature__text">
+        <h3 class="map-feature__title">AI laws around the world</h3>
+        <p>Where every country stands on AI rules, from a first strategy to a law in force, and the drafts withdrawn along the way.</p>
+        <a class="map-feature__link" href="/ai-regulation-map">Explore the map</a>
+      </div>
+      <div class="map-feature__visual">
+        <a class="map-feature__map" href="/ai-regulation-map" tabindex="-1" aria-hidden="true">
+          <img src="/assets/images/ai-regulation-map.svg" alt="" width="1000" height="441" loading="lazy">
+        </a>
+        <!-- The years replay under a pause button and a year slider, as on the map page (owner, 15 Dec 2026: "an option to turn off motion") -->
+        <div class="map-feature__time" hidden>
+          <button class="map-feature__play" type="button"></button>
+          <input class="map-feature__range" type="range" min="0" max="9" value="0" step="1" aria-label="Year">
+          <span class="map-feature__year"></span>
+        </div>
+      </div>
+      <!-- Previous: the SVG animated itself, the year in its corner ("so poor", owner, 15 Dec 2026) -->
+      <script>
+        (function () {
+          var box = document.querySelector('.map-feature__visual');
+          if (!box || !('IntersectionObserver' in window)) return;
+          var link = box.querySelector('.map-feature__map'), bar = box.querySelector('.map-feature__time');
+          var btn = bar.querySelector('.map-feature__play'), range = bar.querySelector('.map-feature__range'), label = bar.querySelector('.map-feature__year');
+          var FILL = ['#fff', 'url(#p1)', 'url(#p2)', 'url(#p3)', '#5B1A18'];
+          var PLAY = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z"/></svg>';
+          var PAUSE = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5h3v11H3zM8 1.5h3v11H8z"/></svg>';
+          var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+          var paths, first, last, i, timer = null, held = 0, stopped = still, seen = false;
+          function draw(n) {
+            i = n;
+            paths.forEach(function (p) { p.setAttribute('fill', FILL[+p.getAttribute('data-l')[n]]); });
+            range.value = n;
+            range.style.setProperty('--p', (n / last) * 100 + '%');
+            label.textContent = n === last ? 'Today' : first + n;
+          }
+          function tick() {
+            if (i < last) return draw(i + 1);
+            if (++held > 3) { held = 0; draw(0); } // hold on today for a few beats, then start again
+          }
+          function run(on) {
+            clearInterval(timer); timer = on ? setInterval(tick, 1100) : null;
+            btn.innerHTML = on ? PAUSE : PLAY;
+            btn.setAttribute('aria-label', on ? 'Pause' : 'Play the years');
+          }
+          btn.addEventListener('click', function () { stopped = Boolean(timer); if (!timer && i === last) draw(0); run(!stopped); });
+          range.addEventListener('input', function () { stopped = true; run(false); draw(+range.value); });
+          var io = new IntersectionObserver(function (es) {
+            var on = es[0].isIntersecting;
+            if (on && !seen) {
+              seen = true;
+              fetch('/assets/images/ai-regulation-map.svg').then(function (r) { return r.text(); }).then(function (t) {
+                link.innerHTML = t;
+                var svg = link.querySelector('svg');
+                paths = [].slice.call(svg.querySelectorAll('[data-l]'));
+                first = +svg.getAttribute('data-first');
+                last = paths[0].getAttribute('data-l').length - 1;
+                range.max = last;
+                bar.hidden = false;
+                draw(still ? last : 0);
+                run(!stopped);
+              });
+            } else if (paths) run(on && !stopped); // no motion off screen
+          }, { rootMargin: '100px' });
+          io.observe(box);
+        })();
+      </script>
+    </article>
+    <!-- Previous: Can You Spot AI? as a lone title and line, and Now as one long paragraph (owner, 15 Dec 2026: "so weak"):
     <div class="study-also">
-      <a class="study-also__item reveal-me" href="/portfolio#lagos-ai-oversight-pilot">
-        <!-- <span class="study-also__status">In design</span> -->
+      <a class="study-also__item reveal-me" href="/research#lagos-ai-oversight-pilot">
+        <!~~ <span class="study-also__status">In design</span> ~~>
         <span class="study-also__title">Can You Spot AI?</span>
         <span class="study-also__line">Whether traders, students and office workers in Lagos can tell AI-made media from real, and catch an AI when it is wrong.</span>
       </a>
-      <!-- Moved up to its own entry with the cover (15 Dec 2026):
+      <!~~ Moved up to its own entry with the cover (15 Dec 2026):
       <a class="study-also__item reveal-me" href="/portfolio#who-counts-the-harm">
         <span class="study-also__status">Drafted, Dec 2026</span>
         <span class="study-also__title">Who Counts the Harm?</span>
         <span class="study-also__line">None of the 74 documents behind the MIT AI Risk Repository is led from an African institution. A policy paper on whose harms AI rules count.</span>
-      </a> -->
+      </a> ~~>
     </div>
     <div class="research__now">
       <h2 class="research__heading">Now</h2>
       <p>At a Canadian AI governance company, I turn the EU AI Act, ISO/IEC 42001, the NIST AI RMF and Alberta's PIPA into controls and audit evidence an organisation can act on, and I built its tracker of about 490 AI laws and policies across 278 jurisdictions. On its AI red-teaming product I examined whether LLM judges could be trusted to score a children's tutoring chatbot across 500 cases, and I co-author monthly security reports against the OWASP Top 10 for LLM applications, 155 tests each.</p>
     </div>
+    -->
+    <article class="map-feature spot-feature reveal-me">
+      <div class="map-feature__text">
+        <h3 class="map-feature__title">Can you spot AI?</h3>
+        <p>Whether traders, students and office workers in Lagos can tell AI-made media from real, and catch an AI when it is wrong. I built the app the study runs on.</p>
+        <a class="map-feature__link" href="/research#lagos-ai-oversight-pilot">See the study</a>
+      </div>
+      <a class="spot-feature__screens" href="/research#lagos-ai-oversight-pilot" tabindex="-1" aria-hidden="true">
+        <img src="/assets/images/portfolio/spot-ai-start.webp" alt="" width="600" height="1299" loading="lazy">
+        <img src="/assets/images/portfolio/spot-ai-results.webp" alt="" width="600" height="1299" loading="lazy">
+      </a>
+    </article>
+    <div class="research__now now">
+      <img class="now__photo" src="/assets/images/profile/chibuzor-nwachukwu-at-work.webp" alt="Chibuzor Nwachukwu at work at his laptop" width="710" height="410" loading="lazy">
+      <div class="now__text">
+        <h2 class="research__heading">Now</h2>
+        <p class="now__lead">I'm an AI policy and compliance analyst at a Canadian AI governance company. I turn the EU AI Act, ISO/IEC 42001 and the NIST AI RMF into controls and audit evidence an organisation can act on.</p>
+        <dl class="now__figures">
+          <div><dt>490</dt><dd>AI laws and policies, across 278 jurisdictions, in the tracker I built</dd></div>
+          <div><dt>500</dt><dd>cases I used to test whether AI judges can fairly score a children's tutoring chatbot</dd></div>
+          <div><dt>155</dt><dd>tests in each monthly security report I co-author, against the OWASP Top 10 for LLMs</dd></div>
+        </dl>
+      </div>
+    </div>
+    <!-- The builder side, one click away (owner, 15 Dec 2026: "is the home page not meant to link to products?") -->
+    <p class="research__built">I also build products, among them <a href="https://quotla.app" target="_blank" rel="noopener">Quotla</a>, an AI business assistant for African small businesses. <a href="/projects">See my projects</a></p>
   </section>
 
   <!-- Previous research interests (four items; the pilot was "In development" while Deepfakes said "Under way"):
@@ -594,7 +701,7 @@
       </div>
     </article>
 
-    <!-- Email signup, same list as the essay pages -->
+    <!-- Email signup cut 15 Dec 2026 (owner): the footer carries the same signup.
     <div class="essay-subscribe essay-subscribe--wide" aria-label="Subscribe">
       <div class="essay-subscribe__intro">
         <h2 class="essay-subscribe__heading">Get new essays by email</h2>
@@ -608,7 +715,7 @@
         </form>
         <p class="essay-subscribe__done" role="status" aria-live="polite" hidden></p>
       </div>
-      <!-- Inline handler replaced by /subscribe.js:
+      <!~~ Inline handler replaced by /subscribe.js:
 <script>
         (function () {
           var f = document.querySelector('.essay-subscribe--wide .essay-subscribe__form');
@@ -626,8 +733,9 @@
           });
         })();
       </script>
-      -->
+      ~~>
     </div>
+    -->
   </section>
 
 <!-- Cut in the 14 Dec 2026 review (services cards, the slogan, two testimonials and the 16-logo wall point away from the research claim):
@@ -854,7 +962,7 @@
     </div>
   </section>
   -->
-  <!-- Organisations, cut to the ones behind the claim (14 Dec 2026 review): employers and the newsletter only. -->
+  <!-- Organisations cut 15 Dec 2026 (owner). Earlier note: Organisations, cut to the ones behind the claim (14 Dec 2026 review): employers and the newsletter only.
   <section class="brands brands--short">
     <h2>Organisations I have worked with</h2>
     <div class="brands__grid">
@@ -865,6 +973,7 @@
       <div class="brands__logo"><img src="assets/images/partners/mission-to-scale.webp" alt="Mission To SCALE" width="849" height="134"></div>
     </div>
   </section>
+  -->
 
 
 <!-- Testimonial cut in the 14 Dec 2026 review (Home keeps one: Fion Lee-Madan):
@@ -1073,8 +1182,9 @@
         </nav>
         -->
         <nav class="footer-nav" aria-label="Footer">
-          <a href="/portfolio">Research</a>
+          <a href="/research">Research</a>
           <a href="/writing">Writing</a>
+          <a href="/projects">Projects</a>
           <a href="/about">About</a>
           <a href="/contact">Contact</a>
           <a href="/musings">Musings</a>

@@ -340,7 +340,7 @@
   }
   // --- Wine hero: the navbar stays wine over it and turns white only once the hero has scrolled away ---
   // .page-wine is the same wine header on inner pages: wine navbar over it, but no hand-over (no large name there)
-  var wineHero = document.querySelector('.hero-wine, .page-wine');
+  var wineHero = document.querySelector('.hero-wine, .page-wine, .paper-page__band'); // the paper page's wine band too (15 Dec 2026)
   var handOver = wineHero && wineHero.classList.contains('hero-wine');
   if (wineHero) {
     // var wide = window.matchMedia('(min-width: 1081px)'); (was; 769px from 14 Dec 2026 so a zoomed desktop gets it too)

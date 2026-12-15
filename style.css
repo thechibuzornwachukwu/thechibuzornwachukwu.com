@@ -7939,10 +7939,21 @@ h1.hero-wine__name {
     transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease, background 0.45s ease, box-shadow 0.45s ease;
   }
 
+  /* Was: the whole navbar hidden at the top, which left the first screen with no menu (owner, 15 Dec 2026).
   .site-nav.is-tucked {
     transform: translateY(-100%);
     opacity: 0;
     pointer-events: none;
+  }
+  */
+  /* Now only the small name hides at the top, where the large one already shows; the links stay */
+  .site-nav.is-tucked .nav-logo {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .site-nav .nav-logo {
+    transition: opacity 0.4s ease;
   }
 
   /* Keyboard users still reach the links: focus brings the navbar back */
@@ -8704,6 +8715,33 @@ h1.hero-wine__name {
   max-height: none;
   aspect-ratio: 1 / 1.08;
   object-position: center top;
+}
+
+/* Photo 27 (owner, 15 Dec 2026): the words on the left, the photo on the right, where he faces them across the
+   lectern; on phones the photo stays on top */
+.about-talks__photo {
+  order: 2;
+  object-position: 88% 40%;
+}
+
+@media (max-width: 900px) {
+  .about-talks__photo {
+    order: 0;
+    object-position: 80% 35%;
+  }
+}
+
+/* The cut-out stands on the panel's own cream: it fills the cell from the bottom right corner, where the
+   photo was cut, so nothing floats */
+.about-talks__photo--cutout {
+  object-position: right bottom;
+  align-self: end;
+}
+
+@media (max-width: 900px) {
+  .about-talks__photo--cutout {
+    object-position: right bottom;
+  }
 }
 
 /* Writing: the talk and the print editorial, after the essays */
@@ -10303,4 +10341,657 @@ body.menu-open .hero-wine__photo { visibility: hidden; }
   .paper-feature__side p:not([class]) {
     margin-bottom: 0;
   }
+}
+
+/* Home: the AI laws map, a still beside its words; the whole still opens the live map (15 Dec 2026) */
+.map-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr);
+  gap: 48px clamp(40px, 5vw, 96px);
+  align-items: center;
+  margin-top: clamp(72px, 8vw, 120px);
+}
+
+.map-feature__title {
+  font-family: var(--font-display);
+  font-size: clamp(34px, calc(3.4vw / var(--zoom)), 54px);
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--color-heading);
+  margin: 0 0 24px;
+  text-wrap: balance;
+}
+
+.map-feature__text p {
+  font-family: var(--font-main);
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--color-text);
+  max-width: 44ch;
+  margin: 0 0 32px;
+  text-wrap: pretty;
+}
+
+.map-feature__link {
+  font-family: var(--font-main);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+
+.map-feature__link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.map-feature__map {
+  display: block;
+}
+
+.map-feature__map img,
+.map-feature__map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* The year slider under the map: the map page's own control, smaller */
+.map-feature__time {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) 5.5ch;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.map-feature__time[hidden] {
+  display: none;
+}
+
+.map-feature__play {
+  all: unset;
+  box-sizing: border-box;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.map-feature__play:focus-visible {
+  outline: 2px solid var(--color-heading);
+  outline-offset: 3px;
+}
+
+.map-feature__play svg {
+  width: 12px;
+  height: 12px;
+  fill: #fff;
+}
+
+.map-feature__range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(var(--color-primary), var(--color-primary)) 0 / var(--p, 0%) 100% no-repeat, var(--color-border);
+  cursor: pointer;
+}
+
+.map-feature__range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--color-primary);
+}
+
+.map-feature__range::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--color-primary);
+}
+
+.map-feature__year {
+  font: 700 16px/1 var(--font-main);
+  color: var(--color-heading);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .map-feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+}
+
+/* Research: Can You Spot AI?, four real screens of the app on its own dark wine (15 Dec 2026) */
+.rp-screens {
+  grid-column: 1 / -1;
+  margin: 32px 0 0;
+  padding: clamp(32px, 5vw, 72px) clamp(20px, 4vw, 64px);
+  background: #170201;
+  border-radius: 4px;
+}
+
+.rp-screens__row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(16px, 2.5vw, 40px);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.rp-screen {
+  margin: 0;
+}
+
+.rp-screen:nth-child(even) {
+  margin-top: clamp(24px, 4vw, 56px);
+}
+
+.rp-screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: clamp(14px, 1.6vw, 24px);
+  box-shadow: 0 0 0 1px rgba(249, 244, 243, 0.14), 0 24px 48px rgba(0, 0, 0, 0.45);
+}
+
+.rp-screen figcaption {
+  font-family: var(--font-main);
+  font-size: 15px;
+  color: rgba(249, 244, 243, 0.78);
+  margin-top: 16px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .rp-screens__row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* About, Awards: photo 14 cut out, head to sash on the page itself (15 Dec 2026) */
+.about-pair__photo--cutout {
+  object-position: center 8%;
+}
+
+/* Writing: his page in The Redefiner's Blueprint, quoted on the wine (15 Dec 2026) */
+.blueprint-quote {
+  margin-top: 104px;
+  padding: clamp(48px, 7vw, 112px) clamp(24px, 6vw, 112px);
+  background: var(--color-primary);
+  color: var(--color-light);
+  border-radius: 4px;
+}
+
+.blueprint-quote figure {
+  margin: 0 auto; /* the block centred in the band; its lines stay left-aligned (owner, 15 Dec 2026) */
+  max-width: 920px; /* was 28ch: ch counted the 16px body font, so the quote ran 6 words a line */
+}
+
+.blueprint-quote blockquote {
+  margin: 0 0 40px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(34px, calc(4vw / var(--zoom)), 64px);
+  line-height: 1.1;
+  color: var(--color-light);
+  text-wrap: balance;
+}
+
+.blueprint-quote figcaption {
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(249, 244, 243, 0.75);
+}
+
+.blueprint-quote figcaption a {
+  color: var(--color-light);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+  margin-left: 8px;
+}
+
+.blueprint-quote figcaption a:hover {
+  text-decoration-thickness: 2px;
+}
+
+@media (max-width: 900px) {
+  .blueprint-quote {
+    margin-top: 72px;
+  }
+}
+
+/* About, Awards: the cut-out at full length, its feet level with the photo beside it, its head rising above
+   that photo's top edge (owner, 15 Dec 2026: "should show full length") */
+.about-pair__photo--cutout {
+  aspect-ratio: auto;
+  width: 62%;
+  height: auto;
+  object-fit: contain;
+  margin: -26.1% auto 32px; /* 62% x 1.496 tall, less the neighbour's 66.7%: the bottoms line up */
+}
+
+@media (max-width: 900px) {
+  .about-pair__photo--cutout {
+    width: 70%;
+    margin-top: 0;
+  }
+}
+
+/* Research: the regulation map as the fourth piece, on the same column as the studies above it (15 Dec 2026) */
+.rp-map {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 120px clamp(24px, 5vw, 80px) 0;
+}
+
+/* The paper's own page (/research/africa-ai-risk-evidence, 15 Dec 2026): the wine band under the navbar,
+   the book inside it rather than breaking out of its top, then the summary as a readable column */
+.paper-page__band {
+  margin-top: 0;
+  padding-top: calc(84px + clamp(56px, 7vw, 96px));
+}
+
+.paper-page__band .rp-paper__book {
+  margin-top: 0;
+}
+
+.paper-page__band .rp-numbers__title {
+  margin-bottom: 24px;
+}
+
+.paper-page__body {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(72px, 8vw, 112px) 24px 0;
+}
+
+.paper-page__body section + section {
+  margin-top: 64px;
+}
+
+.paper-page__body h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(32px, calc(3vw / var(--zoom)), 44px);
+  line-height: 1.1;
+  color: var(--color-heading);
+  margin: 0 0 24px;
+}
+
+.paper-page__body h3 {
+  font-family: var(--font-main);
+  font-weight: 700;
+  font-size: 19px;
+  color: var(--color-heading);
+  margin: 32px 0 12px;
+}
+
+.paper-page__body p,
+.paper-page__body li {
+  font-family: var(--font-main);
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+.paper-page__body p + p {
+  margin-top: 18px;
+}
+
+.paper-page__body ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.paper-page__body li + li {
+  margin-top: 12px;
+}
+
+.paper-page__body li::marker {
+  color: var(--color-primary);
+}
+
+.paper-page__cite {
+  padding: 20px 24px;
+  background: var(--color-light);
+  border-radius: 4px;
+  font-size: 16px !important;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+  .paper-page__band {
+    padding-top: calc(72px + 48px);
+  }
+}
+
+/* Phone menu (15 Dec 2026): the name and the close button stay above the open menu, and the links are set in
+   the display face in sentence case, like every heading on the site (was 22px capitals in a fallback sans) */
+body.menu-open .site-nav {
+  z-index: 1060;
+  background: transparent;
+  box-shadow: none;
+  border-color: transparent;
+}
+
+body.menu-open .site-nav .nav-logo {
+  color: var(--color-light);
+  opacity: 1;
+}
+
+body.menu-open .site-nav .nav-logo img,
+body.menu-open .site-nav .nav-logo svg {
+  filter: brightness(0) invert(1);
+}
+
+.mobile-menu-links {
+  gap: 22px;
+}
+
+.mobile-menu-links > a {
+  font-family: var(--font-display);
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--color-light);
+}
+
+.mobile-menu-links > a[aria-current="page"] {
+  color: #E3A49E;
+}
+
+.mobile-menu-links .nav-cta {
+  margin-top: 20px;
+  padding: 14px 32px;
+  font-family: var(--font-main);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1;
+  background: var(--color-light) !important;
+  color: var(--color-primary) !important; /* an older rule sets it light with !important */
+  border-radius: 999px;
+}
+
+body.menu-open .site-nav .nav-logo::before {
+  filter: brightness(0) invert(0.97);
+}
+
+/* Home, research (15 Dec 2026): the interests line, Can You Spot AI? with two real screens of the app,
+   Now with a photo at work and its three numbers, and a line to the Projects page */
+.research__interests {
+  font-family: var(--font-main);
+  font-size: clamp(18px, 1.5vw, 21px);
+  line-height: 1.6;
+  color: var(--color-text);
+  max-width: 52ch;
+  margin: -16px 0 56px;
+  text-wrap: pretty;
+}
+
+.spot-feature__screens {
+  display: flex;
+  justify-content: center;
+  gap: clamp(16px, 2.5vw, 32px);
+  padding: clamp(28px, 4vw, 56px) clamp(20px, 3vw, 48px);
+  background: #170201;
+  border-radius: 4px;
+}
+
+.spot-feature__screens img {
+  width: min(40%, 170px);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.7);
+}
+
+.spot-feature__screens img:nth-child(2) {
+  margin-top: 40px;
+}
+
+.now {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: center;
+}
+
+.now__photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 710 / 410;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.now__text .research__heading {
+  margin: 0 0 20px;
+}
+
+.research__now .now__lead {
+  margin: 0 0 40px;
+  text-wrap: pretty;
+}
+
+.now__figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin: 0;
+}
+
+.now__figures dt {
+  font-family: var(--font-display);
+  font-size: clamp(40px, calc(4vw / var(--zoom)), 60px);
+  line-height: 1;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.now__figures dd {
+  margin: 0;
+  font-family: var(--font-main);
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--color-text);
+}
+
+.research__built {
+  margin: 96px 0 0;
+  font-family: var(--font-main);
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--color-text);
+  max-width: 60ch;
+}
+
+.research__built a {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+.research__built a:hover {
+  text-decoration-thickness: 2px;
+}
+
+@media (max-width: 900px) {
+  .now {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .now__figures {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .now__figures div {
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr);
+    align-items: baseline;
+    gap: 16px;
+  }
+
+  .research__built {
+    margin-top: 64px;
+  }
+}
+
+/* About: Teaching and service on its photo, full width, the words in a box on it (owner, 15 Dec 2026) */
+.about-teach {
+  position: relative;
+  min-height: calc(88vh / var(--zoom));
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end; /* the box on the right (owner, 15 Dec 2026) */
+  padding: clamp(24px, 5vw, 80px);
+  overflow: hidden;
+}
+
+.about-teach__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 30% center;
+}
+
+.about-teach__box {
+  position: relative;
+  max-width: 560px;
+  background: var(--color-light);
+  padding: clamp(28px, 3.5vw, 48px);
+}
+
+.about-teach__box .page-section__heading {
+  margin-bottom: 24px;
+}
+
+/* About: Awards alone, the word huge and faint behind him (owner, 15 Dec 2026) */
+.about-awards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr); /* picture on top, list below (owner, 15 Dec 2026) */
+  gap: 56px;
+  padding: 120px clamp(24px, 5vw, 80px);
+  overflow: hidden;
+}
+
+.about-awards > * {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.about-awards__stage {
+  position: relative;
+  display: grid;
+  justify-items: center;
+}
+
+.about-awards__word {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font-display);
+  font-size: clamp(120px, calc(26vw / var(--zoom)), 440px);
+  line-height: 1;
+  color: var(--color-primary);
+  opacity: 0.09;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+}
+
+.about-awards__photo {
+  position: relative;
+  display: block;
+  width: min(70%, 400px);
+  height: auto;
+}
+
+.about-awards__text .page-section__heading {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+  .about-teach {
+    min-height: 0;
+    display: block;
+    padding: 0;
+  }
+
+  .about-teach__photo {
+    position: static;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .about-teach__box {
+    max-width: none;
+    margin: -64px 16px 0;
+  }
+
+  .about-awards {
+    padding-top: 80px;
+  }
+
+  .about-awards__word {
+    font-size: 30vw;
+  }
+}
+
+/* --- Home Research: RESEARCH set large, the interests justified to the word's width (owner, 15 Dec 2026) --- */
+.research__intro {
+  display: grid;
+  width: fit-content;
+  margin: 0 auto 72px;
+}
+
+.research__word {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  font-size: clamp(50px, calc(7vw / var(--zoom)), 105px);
+  line-height: 0.82;
+  color: var(--color-primary);
+  opacity: 0.18;
+  white-space: nowrap;
+  margin: 0 0 28px;
+}
+
+/* width 0 plus min-width 100% keeps the paragraph from widening the box: it takes the word's width */
+.research__interests--wide {
+  width: 0;
+  min-width: 100%;
+  max-width: none;
+  margin: 0 0 24px;
+  font-size: clamp(14px, 1.05vw, 15px);
+  line-height: 1.6;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.research__all {
+  justify-self: center;
 }
