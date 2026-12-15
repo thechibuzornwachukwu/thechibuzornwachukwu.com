@@ -589,11 +589,11 @@ body.menu-open {
 }
 
 .link-arrow {
-  font-size: 10px;
+  font-size: 14px; /* was 10px */
   font-weight: 500;
   color: var(--color-primary);
   transition: color 0.2s ease;
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
 
 }
 
@@ -607,21 +607,21 @@ body.menu-open {
 
 .section-label {
   display: block;
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 11px */
   font-weight: 700;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.3em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin-bottom: 12px;
 }
 
 .section-label--page {
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-size: 14px;
   font-weight: 400;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.25em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin-bottom: 48px;
 }
@@ -695,11 +695,11 @@ body.menu-open {
 }
 
 .footer-newsletter-label {
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 11px */
   font-weight: 700;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.15em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
 }
 
@@ -871,11 +871,11 @@ body.menu-open {
 }
 
 .hero-v2__roles {
-  font-family: var(--font-mono);
-  font-size: 9px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 9px */
   font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.18em */
+  text-transform: none; /* was uppercase */
   color: rgba(249, 244, 243, 0.6);
   margin-top: 24px;
 }
@@ -1007,11 +1007,11 @@ body.menu-open {
 .brands h2 {
   font-size: 14px;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  text-transform: none; /* was uppercase */
+  letter-spacing: normal; /* was 0.12em */
   color: var(--color-secondary);
   margin-bottom: 45px;
-  font-family: var(--font-mono)
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */
 }
 
 /* Marquee CSS retired along with the marquee markup, see .brands__grid below
@@ -1254,10 +1254,10 @@ body.menu-open {
 }
 
 .about-tagline {
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-size: 14px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.2em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin-bottom: 48px;
 }
@@ -1301,11 +1301,11 @@ body.menu-open {
 }
 
 .stat-card h4 {
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 11px */
   font-weight: 700;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.25em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin-bottom: 12px;
 }
@@ -1426,11 +1426,11 @@ body.menu-open {
 
 .about-pane__tag {
   display: block;
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 10px */
   font-weight: 700;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.25em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin-bottom: 10px;
 }
@@ -1486,11 +1486,11 @@ body.menu-open {
   display: inline-block;
   background: var(--color-primary);
   color: #fff;
-  font-family: var(--font-mono);
-  font-size: 13px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 13px */
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.08em */
+  text-transform: none; /* was uppercase */
   padding: 14px 32px;
   border-radius: 999px;
   transition: background 0.2s ease, transform 0.2s ease;
@@ -2023,9 +2023,9 @@ h1.hero-split__lead {
 }
 
 .editorial-meta {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.04em;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 11px */
+  letter-spacing: normal; /* was 0.04em */
   color: var(--color-muted);
 }
 
@@ -2155,8 +2155,8 @@ h1.hero-split__lead {
 .video-feature__caption {
   display: block;
   margin-top: 12px;
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 11px */
   color: var(--color-muted);
 }
 
@@ -2255,7 +2255,7 @@ h1.hero-split__lead {
 
 .article-body .article-refs summary::after {
   content: '+';
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-size: 18px;
   color: var(--color-secondary);
 }
@@ -2331,11 +2331,11 @@ h1.hero-split__lead {
 
 .essay-subscribe__form button {
   padding: 14px 24px;
-  font-family: var(--font-mono);
-  font-size: 12px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 12px */
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.06em */
+  text-transform: none; /* was uppercase */
   color: var(--color-light);
   background: var(--color-deepest);
   border: 0;
@@ -2611,12 +2611,12 @@ h1.hero-split__lead {
 .evidence-card__content { position: relative; z-index: 3; padding: 48px 40px; }
 
 
-.evidence-card__tag { display: inline-block; font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-accent); border: 1px solid rgba(168,87,81,0.4); padding: 5px 14px; margin-bottom: 20px; }
+.evidence-card__tag { display: inline-block; font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */; font-size: 14px; /* was 10px */ font-weight: 700; letter-spacing: normal; /* was 0.2em */ text-transform: none; /* was uppercase */ color: var(--color-accent); border: 1px solid rgba(168,87,81,0.4); padding: 5px 14px; margin-bottom: 20px; }
 .evidence-card__title { font-family: var(--font-display); font-size: 32px; font-weight: 400; color: #fff; line-height: 1.2; margin-bottom: 12px; }
 .evidence-card--featured .evidence-card__title { font-size: 36px; }
 .evidence-card__thesis { font-family: var(--font-body-serif); font-size: 18px; font-style: normal; line-height: 1.6; color: var(--color-border); margin-bottom: 16px; }
 .evidence-card__excerpt { font-family: var(--font-body-serif); font-size: 15px; line-height: 1.7; color: rgba(249,244,243,0.7); margin-bottom: 20px; }
-.evidence-card__award { display: inline-block; font-family: var(--font-mono); font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-accent); margin-bottom: 20px; }
+.evidence-card__award { display: inline-block; font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */; font-size: 14px; /* was 11px */ font-weight: 700; letter-spacing: normal; /* was 0.15em */ text-transform: none; /* was uppercase */ color: var(--color-accent); margin-bottom: 20px; }
 .evidence-card__cta { display: inline-block; font-family: var(--font-main); font-size: 13px; font-weight: 500; letter-spacing: 0.05em; color: var(--color-light); border-bottom: 1px solid rgba(249,244,243,0.3); padding-bottom: 2px; transition: border-color 0.3s ease, color 0.3s ease; }
 .evidence-card:hover .evidence-card__cta { color: #fff; border-bottom-color: #fff; }
 
@@ -2626,7 +2626,7 @@ h1.hero-split__lead {
 .evidence__testimonial { max-width: 700px; margin: 64px auto 0; text-align: center; padding: 0 20px; }
 .evidence__testimonial-border { width: 48px; height: 3px; background: var(--color-accent); margin: 0 auto 28px; }
 .evidence__testimonial-text { font-family: var(--font-body-serif); font-size: 16px; font-style: normal; line-height: 1.7; color: var(--color-text); margin-bottom: 16px; }
-.evidence__testimonial-cite { font-family: var(--font-mono); font-size: 10px; font-style: normal; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-secondary); display: block; }
+.evidence__testimonial-cite { font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */; font-size: 14px; /* was 10px */ font-style: normal; letter-spacing: normal; /* was 0.08em */ text-transform: none; /* was uppercase */ color: var(--color-secondary); display: block; }
 
 /* Split testimonial: quote and attribution as two large, opposite-aligned blocks */
 .testimonial-split {
@@ -2640,7 +2640,7 @@ h1.hero-split__lead {
 }
 
 .testimonial-split__quote {
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-weight: 700;
   font-size: clamp(22px, 2.8vw, 34px);
   line-height: 1.45;
@@ -2666,10 +2666,10 @@ h1.hero-split__lead {
 }
 
 .testimonial-split__title {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 10px */
+  letter-spacing: normal; /* was 0.06em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin-top: 8px;
 }
@@ -2847,20 +2847,20 @@ h1.hero-split__lead {
 }
 
 .testimonial-card__author {
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 11px */
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+  text-transform: none; /* was uppercase */
+  letter-spacing: normal; /* was 1px */
   color: #fff;
   margin-bottom: 4px;
 }
 
 .testimonial-card__title {
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 10px */
   color: rgba(255, 255, 255, 0.65);
-  letter-spacing: 0.5px;
+  letter-spacing: normal; /* was 0.5px */
 }
 
 
@@ -2973,11 +2973,11 @@ h1.hero-split__lead {
 }
 
 .distinctions-heading {
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-size: 14px;
   font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.14em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin-bottom: 24px;
 }
@@ -3017,11 +3017,11 @@ h1.hero-split__lead {
 .experience-org,
 .distinction-source {
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 10px */
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.08em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   background: rgba(91, 26, 24, 0.06);
   padding: 4px 10px;
@@ -3152,11 +3152,11 @@ h1.hero-split__lead {
 
 .awards-eyebrow {
   display: block;
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 11px */
   font-weight: 700;
-  letter-spacing: 0.3em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.3em */
+  text-transform: none; /* was uppercase */
   color: var(--color-gold);
   text-align: center;
   margin-bottom: 32px;
@@ -3227,11 +3227,11 @@ h1.hero-split__lead {
 }
 
 .values-title {
-  font-family: var(--font-mono);
-  font-size: 12px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 12px */
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.12em */
+  text-transform: none; /* was uppercase */
   color: var(--color-heading);
   display: block;
   margin-bottom: 8px;
@@ -3991,10 +3991,10 @@ h4 {
 }
 
 .article-card .read-link {
-  font-family: var(--font-mono);
-  font-size: 13px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 13px */
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: normal; /* was 0.05em */
   color: var(--color-primary);
   transition: color 0.2s ease;
 }
@@ -4011,9 +4011,9 @@ h4 {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.05em;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 12px */
+  letter-spacing: normal; /* was 0.05em */
   color: var(--color-secondary);
   padding: 10px 20px;
   border: 1px solid var(--color-border);
@@ -4077,9 +4077,9 @@ h4 {
 
 .contact-hero__email {
   display: inline-block;
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-size: 14px;
-  letter-spacing: 0.03em;
+  letter-spacing: normal; /* was 0.03em */
   color: var(--color-light);
   border-bottom: 1px solid rgba(249, 244, 243, 0.35);
   padding-bottom: 4px;
@@ -4130,11 +4130,11 @@ h4 {
 }
 
 .form-group label {
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 10px */
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.12em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
 }
 
@@ -4185,11 +4185,11 @@ h4 {
 }
 
 .contact-submit-btn {
-  font-family: var(--font-mono);
-  font-size: 13px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 13px */
   font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.1em */
+  text-transform: none; /* was uppercase */
   padding: 16px 32px;
   background: var(--color-primary);
   color: #fff;
@@ -4546,8 +4546,8 @@ h4 {
 }
 
 .gallery-lightbox__counter {
-  font-family: var(--font-mono);
-  font-size: 13px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 13px */
   color: rgba(255,255,255,0.6);
 }
 
@@ -4706,7 +4706,7 @@ h4 {
 }
 
 .project-hero__lede {
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-weight: 700;
   font-size: 16px;
   color: var(--color-accent);
@@ -4740,11 +4740,11 @@ h4 {
 
 .project-hero__outcome span {
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 10px */
   font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.1em */
+  text-transform: none; /* was uppercase */
   color: var(--color-accent);
   margin-right: 8px;
 }
@@ -4779,10 +4779,10 @@ h4 {
 }
 
 .project-row__lede {
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-weight: 700;
-  font-size: 12px;
-  letter-spacing: 0.03em;
+  font-size: 14px; /* was 12px */
+  letter-spacing: normal; /* was 0.03em */
   color: var(--color-accent);
   margin-bottom: 20px;
 }
@@ -4803,11 +4803,11 @@ h4 {
 
 .project-row__outcome span {
   display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 10px */
   font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.1em */
+  text-transform: none; /* was uppercase */
   color: var(--color-primary);
   margin-right: 8px;
 }
@@ -4862,11 +4862,11 @@ h4 {
 }
 
 .project-archive__tags span {
-  font-family: var(--font-mono);
-  font-size: 9px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 9px */
   font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.06em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
 }
 
@@ -4983,10 +4983,10 @@ h4 {
 
 .article-meta__read-time,
 .article-meta__date {
-  font-family: var(--font-mono);
-  font-size: 12px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 12px */
   font-weight: 400;
-  letter-spacing: 0.05em;
+  letter-spacing: normal; /* was 0.05em */
   color: var(--color-muted);
 }
 
@@ -5142,10 +5142,10 @@ h4 {
 .article-back-link {
   display: inline-block;
   margin-top: 48px;
-  font-family: var(--font-mono);
-  font-size: 13px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 13px */
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: normal; /* was 0.05em */
   color: var(--color-primary);
   transition: color 0.2s ease;
 }
@@ -5420,9 +5420,9 @@ h4 {
 }
 
 .work-bento__link {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.02em;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 12px */
+  letter-spacing: normal; /* was 0.02em */
 }
 .work-bento__cell--dark .work-bento__link,
 .work-bento__cell--light .work-bento__link,
@@ -5573,11 +5573,11 @@ h4 {
   border: none;
   border-radius: 999px;
   padding: 11px 24px;
-  font-family: var(--font-mono);
-  font-size: 12px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 12px */
   font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.04em */
+  text-transform: none; /* was uppercase */
   cursor: pointer;
   transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease, opacity 0.25s ease;
 }
@@ -5607,9 +5607,9 @@ h4 {
   transform: translateY(8px) scale(0.98);
   pointer-events: none;
   transition: opacity 0.5s ease, transform 0.5s ease;
-  font-family: var(--font-mono);
-  font-size: 13px;
-  letter-spacing: 0.02em;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 13px */
+  letter-spacing: normal; /* was 0.02em */
   color: var(--color-light);
 }
 
@@ -5765,11 +5765,11 @@ h4 {
 
 .newsletter__issue-badge {
   display: block;
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 10px */
   font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.2em */
+  text-transform: none; /* was uppercase */
   color: rgba(249, 244, 243, 0.75);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -5861,11 +5861,11 @@ h4 {
 
 .engagement-item__tag {
   display: block;
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 10px */
   font-weight: 700;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.25em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin-bottom: 10px;
 }
@@ -5963,11 +5963,11 @@ h4 {
 
 .wwm-form-progress__label {
   display: block;
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-size: 18px;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.12em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin-bottom: 14px;
 }
@@ -6001,11 +6001,11 @@ h4 {
 }
 
 .wwm-form-nav__back {
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-size: 23px;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.08em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   background: none;
   border: none;
@@ -6152,11 +6152,11 @@ h4 {
 }
 
 .wwm-type-option__tag {
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-size: 19px;
   font-weight: 700;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.2em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
 }
 
@@ -6193,11 +6193,11 @@ h4 {
    bordered-pill treatment */
 .form-checkbox-group__label {
   display: block;
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-size: 18px;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.12em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin-bottom: 10px;
 }
@@ -6491,7 +6491,7 @@ h4 {
 
 .faq-item summary::after {
   content: '+';
-  font-family: var(--font-mono);
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
   font-size: 18px;
   color: var(--color-secondary);
   flex-shrink: 0;
@@ -6562,11 +6562,11 @@ h4 {
 }
 
 .presskit-facts dt {
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 11px */
   font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.1em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
 }
 
@@ -6596,11 +6596,11 @@ h4 {
 
 .presskit-bio__label {
   display: block;
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 11px */
   font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: normal; /* was 0.14em */
+  text-transform: none; /* was uppercase */
   color: var(--color-secondary);
   margin: 48px 0 16px;
 }
@@ -6692,7 +6692,7 @@ h4 {
 /* References list: arrows instead of bullet dots */
 .article-body .article-refs ul { list-style: none; margin-left: 24px; padding-left: 0; }
 .article-body .article-refs ul > li { position: relative; padding-left: 24px; }
-.article-body .article-refs ul > li::before { content: "\2192"; position: absolute; left: 0; top: 0; color: var(--color-secondary); font-family: var(--font-mono); }
+.article-body .article-refs ul > li::before { content: "\2192"; position: absolute; left: 0; top: 0; color: var(--color-secondary); font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */; }
 
 /* Essay pages: signup runs edge to edge; content stays on the essay's text column */
 .article-detail .essay-subscribe:not(.essay-subscribe--wide) {
@@ -7066,8 +7066,8 @@ h4 {
 }
 
 .work__count {
-  font-family: var(--font-mono);
-  font-size: 11px;
+  font-family: var(--font-main) /* was var(--font-mono): no monospace labels, owner 15 Dec 2026 */;
+  font-size: 14px; /* was 11px */
   color: var(--color-muted);
   margin-left: 2px;
 }
@@ -10104,5 +10104,203 @@ body.menu-open .hero-wine__photo { visibility: hidden; }
 
   .rp-numbers {
     margin-top: 168px;
+  }
+}
+
+/* No secondary labels (owner, 15 Dec 2026: "slop patterns"): date and type lines on cards, small caps section
+   labels, the footer's "Newsletter" label, read times, and the arrow after links. Kept in the markup, hidden. */
+.editorial-meta,
+.editorial-lead__text .editorial-meta,
+.editorial-card .editorial-meta,
+.section-label,
+.footer-newsletter-label,
+.article-meta {
+  display: none;
+}
+
+.link-arrow::after {
+  content: none; /* was ' \2192' */
+}
+
+.link-arrow,
+.content-grid .link-arrow {
+  font-family: var(--font-main);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+  transition: text-underline-offset 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.link-arrow:hover,
+.content-grid .link-arrow:hover {
+  color: var(--color-primary);
+  text-underline-offset: 3px;
+}
+
+/* Home: the book in the middle, text on either side, as in the hero (owner, 15 Dec 2026) */
+.paper-feature--split {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 40px clamp(40px, 5vw, 96px);
+  padding: 0 clamp(32px, 5vw, 88px) clamp(56px, 5vw, 88px);
+}
+
+.paper-feature--split .paper-feature__book {
+  padding-left: calc(var(--w) * 0.06);
+}
+
+.paper-feature__side {
+  align-self: center;
+  padding-top: clamp(40px, 4vw, 72px);
+}
+
+.paper-feature__side .paper-feature__title {
+  font-size: clamp(36px, calc(3.6vw / var(--zoom)), 60px);
+}
+
+.paper-feature__side p:not([class]) {
+  font-family: var(--font-main);
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--color-text);
+  max-width: 34ch;
+  margin: 0 0 32px;
+  text-wrap: pretty;
+}
+
+.paper-feature__side--end {
+  justify-self: end;
+}
+
+.paper-feature__side--end p:not([class]) {
+  margin-top: 0;
+}
+
+@media (max-width: 1100px) and (min-width: 761px) {
+  .paper-feature--split .paper-feature__book {
+    --w: clamp(190px, calc(22vw / var(--zoom)), 260px);
+  }
+}
+
+@media (max-width: 760px) {
+  .paper-feature--split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .paper-feature--split .paper-feature__book {
+    order: -1;
+    justify-self: center;
+  }
+
+  .paper-feature__side {
+    padding-top: 0;
+  }
+
+  .paper-feature__side--end {
+    justify-self: stretch;
+  }
+}
+
+.paper-feature--split .paper-feature__book {
+  display: grid;
+  justify-items: center;
+  gap: 56px; /* clears the book's shadow */
+}
+
+.paper-feature--split .paper-feature__book .paper-feature__action {
+  justify-content: center;
+}
+
+/* Split layout, tuned: a smaller book leaves the side columns room; the shadow sits under the book */
+.paper-feature--split {
+  gap: 40px clamp(32px, 4vw, 72px);
+}
+
+.paper-feature--split .paper-feature__book {
+  --w: clamp(210px, calc(19vw / var(--zoom)), 290px);
+  gap: 40px;
+}
+
+.paper-feature--split .book3d::after {
+  bottom: -14px;
+}
+
+.paper-feature__side p:not([class]) {
+  max-width: 38ch;
+}
+
+@media (max-width: 760px) {
+  /* Phones: book, then the text, then the link */
+  .paper-feature--split .paper-feature__book {
+    display: contents;
+  }
+
+  .paper-feature--split .book3d {
+    order: -1;
+    justify-self: center;
+    margin-top: -88px;
+  }
+
+  .paper-feature--split .paper-feature__book .paper-feature__action {
+    order: 5;
+    justify-content: flex-start;
+  }
+}
+
+/* The book's box is exactly the book, so its shadow sits right under it */
+.book3d {
+  aspect-ratio: 720 / 1019;
+  align-self: start;
+}
+
+@media (min-width: 761px) {
+  /* Full-width panel for the paper (owner, 15 Dec 2026); the text keeps to the page's grid */
+  .paper-feature--split {
+    margin-inline: calc(50% - 50vw / var(--zoom));
+    padding-inline: calc(50vw / var(--zoom) - 50% + clamp(32px, 5vw, 88px));
+    border-radius: 0;
+  }
+
+  /* Both side columns start at the same height */
+  .paper-feature--split .paper-feature__side {
+    align-self: start;
+    padding-top: clamp(64px, 7vw, 112px);
+  }
+}
+
+/* Bigger book, less padding round the text, the link right under the book (owner, 15 Dec 2026) */
+.paper-feature--split .paper-feature__book {
+  --w: clamp(230px, calc(25vw / var(--zoom)), 380px);
+  align-content: start;
+  gap: 32px;
+}
+
+.paper-feature__side p:not([class]) {
+  max-width: 44ch;
+}
+
+@media (min-width: 761px) {
+  .paper-feature--split {
+    gap: 32px clamp(28px, 3.5vw, 64px);
+    padding-inline: calc(50vw / var(--zoom) - 50%);
+    padding-bottom: clamp(48px, 4vw, 72px);
+  }
+
+  .paper-feature--split .paper-feature__side {
+    padding-top: clamp(40px, 4.5vw, 72px);
+  }
+}
+
+@media (max-width: 760px) {
+  .paper-feature--split {
+    gap: 24px;
+  }
+
+  .paper-feature__side p:not([class]) {
+    margin-bottom: 0;
   }
 }
