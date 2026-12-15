@@ -9765,3 +9765,89 @@ body.menu-open .hero-wine__photo { visibility: hidden; }
   .hero-wine__links { grid-row: 3; align-self: start; }
   .hero-wine__quote > .hero-wine__link { grid-row: 3; align-self: start; justify-self: end; } /* right edge on the surname's */
 }
+
+/* Home: the policy paper after the thesis, its real cover beside the text, on the light page (owner, 15 Dec 2026) */
+.lead-paper {
+  display: grid;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  gap: 48px clamp(40px, 6vw, 112px);
+  align-items: center;
+  margin-top: clamp(72px, 8vw, 120px);
+  padding: 0 clamp(0px, 3vw, 56px);
+}
+
+.lead-paper__cover {
+  display: block;
+  justify-self: center;
+  width: 100%;
+  max-width: 340px;
+}
+
+.lead-paper__cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 2px 4px rgba(40, 2, 1, 0.12), 0 28px 56px -18px rgba(40, 2, 1, 0.38);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lead-paper:has(a:hover) .lead-paper__cover img {
+  transform: translateY(-6px);
+  box-shadow: 0 2px 4px rgba(40, 2, 1, 0.12), 0 40px 70px -20px rgba(40, 2, 1, 0.42);
+}
+
+.lead-paper__meta {
+  font-family: var(--font-main);
+  font-size: 15px;
+  color: var(--color-muted);
+  margin: 0 0 16px;
+}
+
+.lead-paper__title {
+  font-family: var(--font-display);
+  font-size: clamp(34px, calc(3.4vw / var(--zoom)), 54px);
+  font-weight: 400;
+  line-height: 1.05;
+  color: var(--color-heading);
+  margin: 0 0 24px;
+}
+
+.lead-paper__text p:not(.lead-paper__meta) {
+  font-family: var(--font-main);
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--color-text);
+  max-width: 54ch;
+  margin: 0 0 32px;
+  text-wrap: pretty;
+}
+
+.lead-paper__link {
+  font-family: var(--font-main);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+
+.lead-paper__link:hover {
+  text-decoration-thickness: 2px;
+}
+
+@media (max-width: 760px) {
+  .lead-paper {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0;
+    margin-top: 64px;
+  }
+
+  .lead-paper__cover {
+    max-width: 240px;
+    justify-self: start;
+  }
+}
+
+.rp-numbers .lead-study__link { display: inline-block; margin-top: 20px; } /* the paper's link, under its status line */
