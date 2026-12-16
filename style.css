@@ -11026,3 +11026,9 @@ body.menu-open .site-nav .nav-logo::before {
 .paper-feature--page {
   margin-top: clamp(140px, 13vw, 200px);
 }
+
+/* AI regulation map: the common questions under the map, in the paper page's reading column (16 Dec 2026) */
+.aimap-faq {
+  padding-top: 0;
+  padding-bottom: clamp(72px, 8vw, 112px);
+}

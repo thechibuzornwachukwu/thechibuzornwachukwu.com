@@ -9,7 +9,7 @@ Research interests:
 - Deepfakes: whether people can tell AI-made images, voices and video from real ones (under way, through the Lagos pilot)
 - Lagos AI Oversight Pilot: a 12-week study of whether people in Lagos catch and override AI errors, using the "Can you spot AI?" web app (in development)
 - Missing from the record: a policy paper on how the sources that define AI risk see Africa (December 2026): https://www.thechibuzornwachukwu.com/research/africa-ai-risk-evidence
-- Smart Machines, Lazy People: Notes on AI and the thinking we hand over, a book (out January 2027)
+- Smart Machines, Lazy People: Notes on AI and the thinking we hand over, a book (out January 2027): https://www.thechibuzornwachukwu.com/smart-machines-lazy-people
 - AI laws around the world: a map of where every country stands on AI rules, including withdrawn drafts: https://www.thechibuzornwachukwu.com/ai-regulation-map
 - Adversarial attacks on retrieval-augmented generation (RAG) systems, including an Adversarial Risk Index (completed, undergraduate thesis)
 
@@ -21,6 +21,7 @@ Contact: thechibuzornwachukwu@gmail.com
 - [Research](https://www.thechibuzornwachukwu.com/research): the Lagos pilot, the policy paper, the RAG security thesis and the AI regulation map
 - [Missing from the record](https://www.thechibuzornwachukwu.com/research/africa-ai-risk-evidence): the policy paper, with its findings and recommendations
 - [AI laws around the world](https://www.thechibuzornwachukwu.com/ai-regulation-map): AI rules by country
+- [Smart Machines, Lazy People](https://www.thechibuzornwachukwu.com/smart-machines-lazy-people): the book, out January 2027, with common questions on AI, laziness and critical thinking
 - [Projects](https://www.thechibuzornwachukwu.com/projects): products built and data analysed
 - [Press kit](https://www.thechibuzornwachukwu.com/press-kit): short and long bios, photos
 - [Contact](https://www.thechibuzornwachukwu.com/contact): email and a short message form
