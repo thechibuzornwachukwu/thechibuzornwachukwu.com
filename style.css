@@ -11032,3 +11032,10 @@ body.menu-open .site-nav .nav-logo::before {
   padding-top: 0;
   padding-bottom: clamp(72px, 8vw, 112px);
 }
+
+/* Book page: each answer links to the essay that answers it in full */
+.faq-more a {
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
