@@ -11021,3 +11021,8 @@ body.menu-open .site-nav .nav-logo::before {
   font-weight: 700;
   color: var(--color-heading);
 }
+
+/* The book on the writing page: room above for the book rising out of its panel */
+.paper-feature--page {
+  margin-top: clamp(140px, 13vw, 200px);
+}
