@@ -10995,3 +10995,29 @@ body.menu-open .site-nav .nav-logo::before {
 .research__all {
   justify-self: center;
 }
+
+/* The book on the home page: a trade-paperback cover in the book's own teal (owner, 16 Dec 2026) */
+.paper-feature--book {
+  margin-top: 0;
+  margin-bottom: clamp(56px, 6vw, 96px);
+}
+
+.book3d--teal,
+.book3d--teal .book3d__body {
+  aspect-ratio: 720 / 1113;
+}
+
+.book3d--teal .book3d__spine {
+  background: linear-gradient(90deg, #00524b, #007b71 45%, #005f57);
+}
+
+.book3d--teal .book3d__back {
+  background: #005f57;
+}
+
+.paper-feature__release {
+  font-family: var(--font-main);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-heading);
+}
