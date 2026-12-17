@@ -11214,3 +11214,8 @@ body.menu-open .site-nav .nav-logo::before {
   .books__grid { grid-template-columns: 1fr; row-gap: 72px; }
   .books__item { grid-row: auto; grid-template-rows: none; }
 }
+
+/* The book's back cover on its 3D back (owner, 17 Dec 2026) */
+.book3d--teal .book3d__back {
+  background: #007B71 url("/assets/research/smart-machines-lazy-people-back.webp") center / cover no-repeat;
+}
