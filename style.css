@@ -11415,5 +11415,5 @@ body.menu-open .site-nav .nav-logo::before {
 /* No sideways scroll: 100vw includes the scrollbar, so full-bleed panels overran it and left a white strip at the right (owner, 17 Dec 2026). clip, unlike hidden, keeps position: sticky working. */
 html, body { overflow-x: clip; }
 @media (min-width: 1101px) {
-  .speak__text { width: min(520px, calc(100% - clamp(72px, 8vw, 152px) - clamp(24px, 5vw, 80px))); }
+  .speak__text { width: auto; max-width: 560px; }
 }
