@@ -11039,3 +11039,21 @@ body.menu-open .site-nav .nav-logo::before {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Book page: the common questions past the first five, folded (17 Dec 2026) */
+.faq-fold { margin-top: 32px; }
+.faq-fold summary {
+  display: flex; align-items: center; gap: 16px; padding: 16px 0;
+  border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);
+  cursor: pointer; list-style: none;
+  font-family: var(--font-display); font-size: 24px; color: var(--color-heading);
+}
+.faq-fold summary::-webkit-details-marker { display: none; }
+.faq-fold summary::after {
+  content: ""; width: 9px; height: 9px; margin: -4px 4px 0 auto;
+  border-right: 1.5px solid var(--color-muted); border-bottom: 1.5px solid var(--color-muted);
+  transform: rotate(45deg); transition: transform 0.2s ease;
+}
+.faq-fold[open] summary { border-bottom-color: transparent; }
+.faq-fold[open] summary::after { transform: rotate(-135deg); margin-top: 4px; }
+.faq-fold summary:focus-visible { outline: 2px solid var(--color-heading); outline-offset: 2px; }
