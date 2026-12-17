@@ -11057,3 +11057,160 @@ body.menu-open .site-nav .nav-logo::before {
 .faq-fold[open] summary { border-bottom-color: transparent; }
 .faq-fold[open] summary::after { transform: rotate(-135deg); margin-top: 4px; }
 .faq-fold summary:focus-visible { outline: 2px solid var(--color-heading); outline-offset: 2px; }
+
+/* ===== Home in four grounds (owner, 17 Dec 2026): wine landing, cream Work with me, near-black books, white Research ===== */
+.work-with {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(40px, 6vw, 112px);
+  align-items: start;
+  padding: clamp(88px, 9vw, 144px) clamp(24px, 5vw, 80px);
+  background: var(--color-light);
+}
+.work-with__photo {
+  position: sticky; /* stays beside the text as it scrolls */
+  top: 120px;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.work-with__title,
+.books__title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(48px, calc(5.6vw / var(--zoom)), 96px);
+  line-height: 1;
+  margin: 0 0 32px;
+}
+.work-with__title { color: var(--color-heading); }
+.work-with__lead {
+  font-family: var(--font-display);
+  font-size: clamp(26px, calc(2.4vw / var(--zoom)), 38px);
+  line-height: 1.2;
+  color: var(--color-heading);
+  max-width: 30ch;
+  margin: 0 0 24px;
+  text-wrap: balance;
+}
+.work-with__text > p:not([class]) {
+  font: 400 17px/1.7 var(--font-main);
+  color: var(--color-text);
+  max-width: 54ch;
+  margin: 0 0 40px;
+}
+.work-with__figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 0 0 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--color-border);
+}
+.work-with__figures dt {
+  font-family: var(--font-display);
+  font-size: 44px;
+  line-height: 1;
+  color: var(--color-primary);
+  margin: 0 0 10px;
+}
+.work-with__figures dd {
+  margin: 0;
+  font: 400 14px/1.5 var(--font-main);
+  color: var(--color-text);
+}
+.work-with__quote { margin: 0 0 40px; }
+.work-with__quote blockquote {
+  font-family: var(--font-display);
+  font-size: clamp(24px, calc(2vw / var(--zoom)), 30px);
+  line-height: 1.2;
+  color: var(--color-heading);
+  margin: 0 0 8px;
+}
+.work-with__quote figcaption { font: 400 15px/1.5 var(--font-main); color: var(--color-text); }
+.work-with__cta {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: var(--color-light);
+  font: 700 16px/1 var(--font-main);
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.work-with__cta:hover { background: var(--color-heading); color: #fff; }
+
+.books {
+  padding: clamp(88px, 9vw, 144px) clamp(24px, 5vw, 80px);
+  background: var(--color-deepest);
+  color: var(--color-light);
+}
+.books__title {
+  color: var(--color-light);
+  text-align: center;
+  margin-bottom: clamp(64px, 7vw, 112px);
+}
+.books__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(48px, 7vw, 128px);
+  max-width: 960px;
+  margin: 0 auto;
+}
+.books__item {
+  display: grid;
+  grid-row: span 5;
+  grid-template-rows: subgrid;
+  justify-items: center;
+  text-align: center;
+}
+.books__item .book3d {
+  --w: clamp(200px, calc(19vw / var(--zoom)), 280px);
+  align-self: end;
+  margin-bottom: 56px;
+}
+.books__item .book3d::after { background: radial-gradient(closest-side, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0)); }
+.books__item h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(26px, calc(2.2vw / var(--zoom)), 34px);
+  line-height: 1.1;
+  color: var(--color-light);
+  margin: 0 0 12px;
+}
+.books__item p:not([class]) {
+  font: 400 17px/1.6 var(--font-main);
+  color: rgba(249, 244, 243, 0.82);
+  max-width: 34ch;
+  margin: 0 0 20px;
+}
+.books__when {
+  font: 700 15px/1.4 var(--font-main);
+  color: var(--color-light);
+  margin: 0 0 16px;
+}
+.books__link {
+  font: 700 16px/1 var(--font-main);
+  color: var(--color-light);
+  text-decoration: underline;
+  text-underline-offset: 7px;
+  text-decoration-color: rgba(249, 244, 243, 0.45);
+  padding: 4px 0;
+}
+.books__link:hover { color: #fff; text-decoration-color: #fff; }
+.books__link--soon { text-decoration: none; color: rgba(249, 244, 243, 0.6); font-weight: 400; }
+
+/* The report: letter size, a thin wine spine */
+.book3d--report,
+.book3d--report .book3d__body { aspect-ratio: 612 / 792; }
+.book3d--report { --t: calc(var(--w) * 0.028); }
+.book3d--report .book3d__spine { background: #5B1A18; }
+.book3d--report .book3d__back { background: #5B1A18; }
+
+@media (max-width: 760px) {
+  .work-with { grid-template-columns: 1fr; }
+  .work-with__photo { position: static; max-width: 420px; }
+  .work-with__figures { grid-template-columns: 1fr; gap: 20px; }
+  .books__grid { grid-template-columns: 1fr; row-gap: 72px; }
+  .books__item { grid-row: auto; grid-template-rows: none; }
+}

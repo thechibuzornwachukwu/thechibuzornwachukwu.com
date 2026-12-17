@@ -249,6 +249,55 @@
   </section>
   </div>
 
+  <!-- Home in four grounds (owner, 17 Dec 2026): wine landing for the CV, cream Work with me, near-black books, then Research -->
+  <section class="work-with" id="work-with-me" aria-labelledby="work-with-title">
+    <img class="work-with__photo" src="/assets/images/profile/chibuzor nwachukwu 53.webp" alt="Chibuzor Nwachukwu, seated, in a dark suit and bow tie" width="884" height="1063" loading="lazy">
+    <div class="work-with__text">
+      <h2 class="work-with__title" id="work-with-title">Work with me</h2>
+      <p class="work-with__lead">I turn AI law and standards into controls and audit evidence an organisation can act on.</p>
+      <p>At a Canadian AI governance company, I work with the EU AI Act, ISO/IEC 42001 and the NIST AI RMF. If you&rsquo;re hiring for AI governance or assurance work, or need help putting these rules into practice, email me.</p>
+      <dl class="work-with__figures">
+        <div><dt>490</dt><dd>AI laws and policies, across 278 jurisdictions, in the tracker I built</dd></div>
+        <div><dt>500</dt><dd>cases I used to test whether AI judges can fairly score a children&rsquo;s tutoring chatbot</dd></div>
+        <div><dt>155</dt><dd>tests in each monthly security report I co-author, against the OWASP Top 10 for LLMs</dd></div>
+      </dl>
+      <a class="work-with__cta" href="mailto:thechibuzornwachukwu@gmail.com">Email me</a>
+    </div>
+  </section>
+
+  <section class="books" id="books" aria-labelledby="books-title">
+    <h2 class="books__title" id="books-title">Books and reports</h2>
+    <div class="books__grid">
+      <article class="books__item">
+        <a class="book3d book3d--teal" href="/smart-machines-lazy-people" aria-label="Smart Machines, Lazy People: Notes on AI and the thinking we hand over">
+          <span class="book3d__body">
+            <span class="book3d__cover"><img src="/assets/research/smart-machines-lazy-people-cover.webp" alt="" width="720" height="1113" loading="lazy"></span>
+            <span class="book3d__spine" aria-hidden="true">Smart Machines, Lazy People</span>
+            <span class="book3d__pages" aria-hidden="true"></span>
+            <span class="book3d__back" aria-hidden="true"></span>
+          </span>
+        </a>
+        <h3>Smart Machines, Lazy People</h3>
+        <p>What we hand over to AI when nobody is checking, and who gets worse at their own job along the way.</p>
+        <p class="books__when">A book, out in January 2027</p>
+        <a class="books__link" href="/smart-machines-lazy-people">About the book</a>
+      </article>
+      <article class="books__item">
+        <span class="book3d book3d--report" aria-hidden="true">
+          <span class="book3d__body">
+            <span class="book3d__cover"><img src="/assets/research/the-cost-of-ai-after-approval-cover.webp" alt="" width="720" height="932" loading="lazy"></span>
+            <span class="book3d__spine"></span>
+            <span class="book3d__pages"></span>
+            <span class="book3d__back"></span>
+          </span>
+        </span>
+        <h3>The cost of AI after approval</h3>
+        <p>Where the risks and the hidden costs of AI build up once a system is live, and five moves for leaders.</p>
+        <p class="books__when">A report, out in January 2027</p>
+      </article>
+    </div>
+  </section>
+
   <!-- Research interests: three focus areas with one honest status each, then what he does now. -->
   <section class="research" id="research">
     <!-- Previous: three equal columns of research interests (replaced 14 Dec 2026 by a short index of the studies):
@@ -485,14 +534,15 @@
       <p>At a Canadian AI governance company, I turn the EU AI Act, ISO/IEC 42001, the NIST AI RMF and Alberta's PIPA into controls and audit evidence an organisation can act on, and I built its tracker of about 490 AI laws and policies across 278 jurisdictions. On its AI red-teaming product I examined whether LLM judges could be trusted to score a children's tutoring chatbot across 500 cases, and I co-author monthly security reports against the OWASP Top 10 for LLM applications, 155 tests each.</p>
     </div>
     -->
-    <!-- The book, as a 3D book between two columns, like the paper; before Can you spot AI? (owner, 16 Dec 2026). First placed in Recent writing. -->
+    <!-- Moved to Books and reports, 17 Dec 2026:
+    <!~~ The book, as a 3D book between two columns, like the paper; before Can you spot AI? (owner, 16 Dec 2026). First placed in Recent writing. ~~>
     <article class="paper-feature paper-feature--split paper-feature--book paper-feature--page reveal-me">
       <div class="paper-feature__side">
         <h3 class="visually-hidden">Smart Machines, Lazy People</h3>
         <p>In October 2026, I joked that a book about productivity in the 2020s should be called Smart Machines, Lazy People. A reader wrote back that people now ask a bot questions that need emotional intelligence. This book takes that joke seriously.</p>
       </div>
       <div class="paper-feature__book">
-        <!-- Before 16 Dec 2026 the book was a span with tabindex="0"; now it opens the book's own page -->
+        <!~~ Before 16 Dec 2026 the book was a span with tabindex="0"; now it opens the book's own page ~~>
         <a class="book3d book3d--teal" href="/smart-machines-lazy-people" aria-label="Smart Machines, Lazy People: Notes on AI and the thinking we hand over">
           <span class="book3d__body">
             <span class="book3d__cover"><img src="/assets/research/smart-machines-lazy-people-cover.webp" alt="" width="720" height="1113" loading="lazy"></span>
@@ -504,10 +554,11 @@
         <p class="paper-feature__action paper-feature__release">Out in January 2027</p>
       </div>
       <div class="paper-feature__side paper-feature__side--end">
-        <!-- Same as the book page until 17 Dec 2026: <p>We govern AI at moments: you click agree, a model passes a test, someone signs off. AI does most of its work on us between those moments. The book follows what we hand over in the gaps, and who gets worse at their own job along the way.</p> -->
+        <!~~ Same as the book page until 17 Dec 2026: <p>We govern AI at moments: you click agree, a model passes a test, someone signs off. AI does most of its work on us between those moments. The book follows what we hand over in the gaps, and who gets worse at their own job along the way.</p> ~~>
         <p>What we hand over to AI when nobody is checking, and who gets worse at their own job along the way.</p>
       </div>
     </article>
+    -->
     <article class="map-feature spot-feature reveal-me">
       <div class="map-feature__text">
         <h3 class="map-feature__title">Can you spot AI?</h3>
@@ -519,8 +570,9 @@
         <img src="/assets/images/portfolio/spot-ai-results.webp" alt="" width="600" height="1299" loading="lazy">
       </a>
     </article>
+    <!-- Moved to Work with me, 17 Dec 2026:
     <div class="research__now now">
-      <!-- Before 15 Dec 2026 (owner: "lame"): <img class="now__photo" src="/assets/images/profile/chibuzor-nwachukwu-at-work.webp" alt="Chibuzor Nwachukwu at work at his laptop" width="710" height="410" loading="lazy"> -->
+      <!~~ Before 15 Dec 2026 (owner: "lame"): <img class="now__photo" src="/assets/images/profile/chibuzor-nwachukwu-at-work.webp" alt="Chibuzor Nwachukwu at work at his laptop" width="710" height="410" loading="lazy"> ~~>
       <img class="now__photo" src="/assets/images/profile/chibuzor-nwachukwu-speaking.webp" alt="Chibuzor Nwachukwu speaking at an event" width="740" height="428" loading="lazy">
       <div class="now__text">
         <h2 class="research__heading">Now</h2>
@@ -532,6 +584,7 @@
         </dl>
       </div>
     </div>
+    -->
     <!-- The builder side, one click away (owner, 15 Dec 2026: "is the home page not meant to link to products?") -->
     <p class="research__built">I also build products, among them <a href="https://quotla.app" target="_blank" rel="noopener">Quotla</a>, an AI business assistant for African small businesses. <a href="/projects">See my projects</a></p>
   </section>
