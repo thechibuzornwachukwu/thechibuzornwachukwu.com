@@ -11239,7 +11239,9 @@ body.menu-open .site-nav .nav-logo::before {
   width: 60%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 30%; /* him at the podium */
+  object-position: 62% 40%; /* him with the microphone */
+  transform: scale(1.4);
+  transform-origin: 40% 78%; /* the face, not the wall above it */
   z-index: -2;
 }
 .speak::before { /* wine from the right, so the words sit on a dark ground and the face stays clear */
@@ -11325,7 +11327,7 @@ body.menu-open .site-nav .nav-logo::before {
 }
 @media (max-width: 760px) {
   .speak { grid-template-columns: minmax(0, 1fr); min-height: 0; padding: 0 24px 72px; }
-  .speak__photo { position: static; width: 100vw; max-width: none; height: auto; aspect-ratio: 4 / 4.4; margin: 0 0 40px -24px; object-position: 50% 15%; } /* crops the sponsors' logos at the foot */
+  .speak__photo { position: static; width: 100vw; max-width: none; height: auto; aspect-ratio: 4 / 3.4; margin: 0 0 40px -24px; object-position: 62% 40%; transform: none; }
   .speak::before { content: none; }
   .speak__text { grid-column: 1; width: auto; padding: 0; }
 }
