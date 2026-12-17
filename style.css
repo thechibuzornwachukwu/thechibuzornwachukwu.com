@@ -11349,3 +11349,19 @@ body.menu-open .site-nav .nav-logo::before {
   .speak::before { content: none; }
   .speak__text { grid-column: 1; width: auto; max-width: 620px; padding: 0; }
 }
+
+/* Speaking on desktop: the words a little further right, the overlay unchanged (owner, 17 Dec 2026) */
+@media (min-width: 1101px) {
+  .speak__text { margin-left: clamp(72px, 8vw, 152px); }
+  /* A longer, softer fade (owner, 17 Dec 2026); the photo runs under it so no edge shows */
+  .speak__photo { width: 72%; }
+  .speak::before {
+    background: linear-gradient(90deg,
+      rgba(40, 2, 1, 0) 26%,
+      rgba(40, 2, 1, 0.18) 36%,
+      rgba(40, 2, 1, 0.45) 46%,
+      rgba(40, 2, 1, 0.72) 55%,
+      rgba(40, 2, 1, 0.9) 63%,
+      var(--color-heading) 71%);
+  }
+}
