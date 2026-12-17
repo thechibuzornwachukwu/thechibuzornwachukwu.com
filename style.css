@@ -11219,3 +11219,113 @@ body.menu-open .site-nav .nav-logo::before {
 .book3d--teal .book3d__back {
   background: #007B71 url("/assets/research/smart-machines-lazy-people-back.webp") center / cover no-repeat;
 }
+
+/* Speaking, on home in place of Can you spot AI? (owner, 17 Dec 2026): the photo full bleed, the words over its dark side */
+.speak {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 56fr) minmax(0, 44fr);
+  align-items: center;
+  min-height: calc(100vh / var(--zoom));
+  padding: 0;
+  background: var(--color-heading);
+  color: var(--color-light);
+  overflow: hidden;
+  isolation: isolate;
+}
+.speak__photo {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 60%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%; /* him at the podium */
+  z-index: -2;
+}
+.speak::before { /* wine from the right, so the words sit on a dark ground and the face stays clear */
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(40, 2, 1, 0) 44%, rgba(40, 2, 1, 0.9) 57%, var(--color-heading) 61%);
+  z-index: -1;
+}
+.speak__text {
+  grid-column: 2;
+  width: min(100%, 520px);
+  padding: clamp(80px, 8vw, 128px) clamp(24px, 5vw, 80px) clamp(80px, 8vw, 128px) 0;
+}
+.speak__title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(48px, calc(5.6vw / var(--zoom)), 96px);
+  line-height: 1;
+  color: var(--color-light);
+  margin: 0 0 28px;
+}
+.speak__lead {
+  font-family: var(--font-display);
+  font-size: clamp(24px, calc(2.2vw / var(--zoom)), 34px);
+  line-height: 1.2;
+  margin: 0 0 32px;
+  text-wrap: balance;
+}
+.speak__topics {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+  border-top: 1px solid rgba(249, 244, 243, 0.25);
+}
+.speak__topics li {
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(249, 244, 243, 0.25);
+  font: 400 15px/1.55 var(--font-main);
+  color: rgba(249, 244, 243, 0.82);
+}
+.speak__topics strong {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-light);
+}
+.speak__formats {
+  font: 400 15px/1.6 var(--font-main);
+  color: rgba(249, 244, 243, 0.82);
+  margin: 0 0 36px;
+}
+.speak__formats a {
+  color: var(--color-light);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.speak__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 32px;
+}
+.speak__cta {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 999px;
+  background: var(--color-light);
+  color: var(--color-heading);
+  font: 700 16px/1 var(--font-main);
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.speak__cta:hover { background: #fff; }
+.speak__kit {
+  font: 700 16px/1 var(--font-main);
+  color: var(--color-light);
+  text-decoration: underline;
+  text-underline-offset: 7px;
+  text-decoration-color: rgba(249, 244, 243, 0.45);
+  padding: 4px 0;
+}
+@media (max-width: 760px) {
+  .speak { grid-template-columns: minmax(0, 1fr); min-height: 0; padding: 0 24px 72px; }
+  .speak__photo { position: static; width: 100vw; max-width: none; height: auto; aspect-ratio: 4 / 4.4; margin: 0 0 40px -24px; object-position: 50% 15%; } /* crops the sponsors' logos at the foot */
+  .speak::before { content: none; }
+  .speak__text { grid-column: 1; width: auto; padding: 0; }
+}
