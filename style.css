@@ -11411,3 +11411,9 @@ body.menu-open .site-nav .nav-logo::before {
 .work-with__figures > div { display: grid; grid-template-columns: clamp(84px, calc(8vw / var(--zoom)), 124px) minmax(0, 1fr); column-gap: 20px; align-items: center; }
 .work-with__figures dt { margin: 0; font-size: clamp(40px, calc(3.4vw / var(--zoom)), 54px); }
 .work-with__figures dd { font-size: 15px; max-width: 40ch; }
+
+/* No sideways scroll: 100vw includes the scrollbar, so full-bleed panels overran it and left a white strip at the right (owner, 17 Dec 2026). clip, unlike hidden, keeps position: sticky working. */
+html, body { overflow-x: clip; }
+@media (min-width: 1101px) {
+  .speak__text { width: min(520px, calc(100% - clamp(72px, 8vw, 152px) - clamp(24px, 5vw, 80px))); }
+}
