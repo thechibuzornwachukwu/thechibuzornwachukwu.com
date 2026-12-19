@@ -346,7 +346,9 @@
     // var wide = window.matchMedia('(min-width: 1081px)'); (was; 769px from 14 Dec 2026 so a zoomed desktop gets it too)
     var wide = window.matchMedia('(min-width: 769px)');
     var syncNav = function () {
-      nav.classList.toggle('over-hero', wineHero.getBoundingClientRect().bottom > nav.getBoundingClientRect().bottom);
+      // nav.classList.toggle('over-hero', wineHero.getBoundingClientRect().bottom > nav.getBoundingClientRect().bottom); (was)
+      // The bar now slides up out of view on scroll down (Dec 2026), which moved its bottom edge; measure where it sits when shown
+      nav.classList.toggle('over-hero', wineHero.getBoundingClientRect().bottom > nav.getBoundingClientRect().height);
       // Desktop: no navbar at the very top, where the large name already shows; a little scroll hands over
       if (!handOver) return;
       var atTop = wide.matches && window.scrollY < 24;
@@ -357,6 +359,46 @@
     window.addEventListener('scroll', syncNav, { passive: true });
     window.addEventListener('resize', syncNav);
   }
+
+  // --- Hide on scroll (Dec 2026): the bar slides away on scroll down and comes back on any scroll up ---
+  // Always shown at the very top and while the phone menu is open.
+  var lastNavY = window.scrollY;
+  var navTicking = false;
+  var menuWasOpen = false;
+
+  function syncNavHide() {
+    var y = window.scrollY;
+    navTicking = false;
+    if (document.body.classList.contains('menu-open')) {
+      nav.classList.remove('is-hidden');
+      menuWasOpen = true;
+      return;
+    }
+    if (menuWasOpen) {
+      // Closing the menu jumps back to where the reader was; that jump is not a scroll down
+      menuWasOpen = false;
+      lastNavY = y;
+      nav.classList.remove('is-hidden');
+      return;
+    }
+    if (y <= nav.offsetHeight) {
+      nav.classList.remove('is-hidden');
+      lastNavY = y;
+    } else if (y > lastNavY + 4) {
+      nav.classList.add('is-hidden');
+      lastNavY = y;
+    } else if (y < lastNavY) {
+      nav.classList.remove('is-hidden');
+      lastNavY = y;
+    }
+  }
+
+  window.addEventListener('scroll', function () {
+    if (!navTicking) {
+      navTicking = true;
+      requestAnimationFrame(syncNavHide);
+    }
+  }, { passive: true });
 
   // --- Reveal on scroll: blocks rise in once as they enter, siblings a beat apart ---
   var revealable = document.querySelectorAll('.research__item, .research__now, .editorial-card, .editorial-lead, .brands__grid, .reveal-me');
