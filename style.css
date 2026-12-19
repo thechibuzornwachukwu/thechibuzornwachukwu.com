@@ -11433,7 +11433,7 @@ html, body { overflow-x: clip; }
   height: 64px;
   padding: 0 clamp(20px, 4.5vw, 64px);
   background: rgba(249, 244, 243, 0.94);
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid transparent; /* no hairline under the bar, as on nitafarahany.com */
   box-shadow: none;
   -webkit-backdrop-filter: saturate(140%) blur(10px);
   backdrop-filter: saturate(140%) blur(10px);
