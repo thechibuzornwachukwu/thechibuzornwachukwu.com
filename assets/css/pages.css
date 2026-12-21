@@ -1331,3 +1331,4 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
   .np-book .np-duo .np-img img { aspect-ratio: auto; object-fit: contain; }
   .np-book .np-fold > summary { margin-inline: auto; }
 }
+#preorder .np-actions { justify-content: center; } /* pre-order button centred under its centred heading at every width (21 Dec) */
