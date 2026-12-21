@@ -740,13 +740,13 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
 @media (max-width: 860px) { .np-close--speak { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
 
 /* Book: "A look inside" as the book's own contents, four parts side by side, no boxes (20 Dec) */
-.np-toc { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(28px, 3.4vw, 56px); max-width: 1180px; margin: 0 auto; }
+.np-toc { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 3.4vw, 56px); max-width: 1180px; margin: 0 auto; }
 .np-toc__label { font: 600 13px/1.4 var(--font-main); letter-spacing: 0.04em; color: var(--color-primary); }
 .np-toc__title { margin-top: 8px; font-family: var(--font-display); font-weight: 400; font-size: clamp(24px, 2vw, 30px); line-height: 1.12; color: var(--color-heading); }
 .np-toc__list { margin-top: 20px; display: grid; gap: 12px; }
 .np-toc__list li { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); font-size: 15px; line-height: 1.45; color: var(--color-text); }
 .np-toc__n { font-variant-numeric: tabular-nums; color: var(--color-muted); }
-@media (max-width: 1080px) { .np-toc { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 48px; } }
+@media (max-width: 860px) { .np-toc { grid-template-columns: minmax(0, 1fr); row-gap: 44px; max-width: 440px; } }
 @media (max-width: 560px) { .np-toc { grid-template-columns: minmax(0, 1fr); row-gap: 40px; } }
 
 /* Speaking: features as editorial rows, no boxes or placeholder tiles (20 Dec) */
@@ -802,7 +802,7 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
   .np-notify { margin-left: 0; }
   .np-book .np-duo .np-img { display: none; }
 }
-.np-toc { gap: 40px; max-width: 1200px; }
+.np-toc { gap: 40px; max-width: 1080px; }
 
 /* About */
 .np-img--cutout img { background: none; }
