@@ -1336,3 +1336,4 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
 .rs-notify { margin: 28px 0 0; max-width: 460px; flex-wrap: wrap; row-gap: 6px; }
 .rs-notify__label { flex-basis: 100%; font: 600 14px/1.4 var(--font-main); color: var(--color-heading); padding-top: 4px; }
 .rs-notify + .pv-form-note { text-align: left; }
+.np-lawmap .map-faq { padding-top: clamp(40px, 5vw, 72px); } /* less empty space between the map and its questions (21 Dec) */
