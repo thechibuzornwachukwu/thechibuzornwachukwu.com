@@ -1315,3 +1315,4 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
   .rs-frame--screens { aspect-ratio: auto; }
   .np-split__grid > .np-img, .np-split__grid > figure { order: -1; }
 }
+@media (max-width: 560px) { .np-open .np-title, .np-open .np-sub, .np-open .np-dash { margin-left: 0; margin-right: 0; } }
