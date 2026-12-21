@@ -1316,3 +1316,18 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
   .np-split__grid > .np-img, .np-split__grid > figure { order: -1; }
 }
 @media (max-width: 560px) { .np-open .np-title, .np-open .np-sub, .np-open .np-dash { margin-left: 0; margin-right: 0; } }
+
+/* ===== Book page on phones, 21 Dec: after nitafarahany.com/books/cognitive-extinction. The opener,
+   section heads and sign-up centred; a large cover; body text and lists stay left; the back cover
+   shown whole after the About text instead of hidden. Scoped to .np-book only. ===== */
+@media (max-width: 860px) {
+  .np-book .np-open { text-align: center; }
+  .np-book .np-open .np-title,
+  .np-book .np-open .np-sub { margin-left: auto; margin-right: auto; }
+  .np-book .np-open .np-cover { width: min(78vw, 320px); margin-left: auto !important; margin-right: auto; justify-self: center; }
+  .np-book .np-head { text-align: center; margin-left: auto; margin-right: auto; }
+  .np-book .np-notify { margin-inline: auto; }
+  .np-book .np-duo .np-img { display: block; order: 1; justify-self: center; width: min(86vw, 400px); }
+  .np-book .np-duo .np-img img { aspect-ratio: auto; object-fit: contain; }
+  .np-book .np-fold > summary { margin-inline: auto; }
+}
