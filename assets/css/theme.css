@@ -824,3 +824,15 @@ main h1, main h2, main h3 { text-wrap: balance; }
   .pv-press { display: block; }
   .pv-press__title { margin: 0 0 28px; padding-right: 0; }
 }
+
+/* ===== Small screens, 21 Dec: home picture and text pairs stack picture first, with less empty space. ===== */
+@media (max-width: 860px) {
+  .pv-hero { min-height: min(64svh, 560px); min-height: min(64vh, 560px); }
+  .pv-brief { padding-top: 40px; gap: 28px; }
+  .pv-brief__photo { order: -1; justify-self: stretch; max-width: 420px; }
+  .pv-brief__photo img { aspect-ratio: 4 / 5; width: 100%; max-height: none; object-fit: cover; object-position: center 20%; }
+  .pv-press { padding-top: 0; padding-bottom: 72px; }
+  .pv-book { padding-top: 0; padding-bottom: 72px; gap: 28px; }
+  .pv-book__cover { width: min(62%, 260px); }
+  .pv-res { padding-top: 72px; padding-bottom: 72px; }
+}
