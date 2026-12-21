@@ -313,8 +313,6 @@
   align-items: center;
   gap: 16px;
   padding: 16px 0;
-  border-top: 1px solid var(--color-border);
-  border-bottom: 1px solid var(--color-border);
   cursor: pointer;
   list-style: none;
 }
@@ -332,42 +330,6 @@
 .aimap__method dt { font-weight: 700; color: var(--color-heading); display: flex; gap: 8px; align-items: center; }
 .aimap__method dd { margin: 0; color: var(--color-text); }
 
-/* Desktop (owner, 15 Dec 2026): the title takes the name's place at the left of the navbar, and the name and
-   logo move to its centre. The title stays the page's h1 in <main>, pinned over the fixed navbar. Below 1240px (phones, tablets) keep
-   the name left and the menu right, with the title under them. */
-@media (min-width: 1240px) {
-  body:has(.aimap) .nav-logo {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-  }
-  body:has(.aimap) .nav-links { margin-left: auto; }
-  .aimap__title {
-    position: fixed;
-    z-index: 1001;
-    top: 0;
-    left: 72px;
-    height: 84px;
-    display: flex;
-    align-items: center;
-    margin: 0;
-    font-size: 2.3rem;
-    animation: navFadeIn 0.6s ease forwards;
-  }
-  .aimap { padding-top: 120px; }
-}
-@media (min-width: 1380px) and (max-width: 1700px) {
-  .aimap__title { left: 40px; font-size: 2rem; }
-}
-/* Small laptops: the three no longer fit at full size */
-@media (min-width: 1240px) and (max-width: 1379px) {
-  body:has(.aimap) .site-nav { padding: 0 40px; }
-  body:has(.aimap) .nav-logo,
-  .aimap__title { font-size: 1.8rem; }
-  .aimap__title { left: 40px; }
-  body:has(.aimap) .nav-links { gap: 26px; }
-}
-
 @media (max-width: 1000px) {
   .aimap__stage { grid-template-columns: 1fr; }
   .aimap__card { position: static; }
@@ -382,12 +344,7 @@
 @media (prefers-reduced-motion: reduce) {
   .aimap__country path { transition: none; }
 }
-/* With Projects in the menu (15 Dec 2026) the centred name no longer fits beside the title and five links
-   below 1920px: the mark alone sits in the centre there */
-@media (min-width: 1240px) and (max-width: 2399px) {
-  body:has(.aimap) .nav-logo {
-    width: 1.2em;
-    overflow: hidden;
-    white-space: nowrap;
-  }
-}
+
+/* preview: no rules round the method */
+.aimap__method summary { padding: 8px 0; }
+.aimap__find { border-bottom: 0; } .aimap__doc, .aimap__doc:last-of-type { border-top: 0; border-bottom: 0; }

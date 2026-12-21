@@ -14,7 +14,6 @@
   <link rel="icon" type="image/svg+xml" href="/assets/images/icon/chibuzor-mark.svg">
   <link rel="icon" type="image/jpeg" href="/assets/images/icon/chibuzor-mark.jpg">
   <link rel="apple-touch-icon" href="/assets/images/icon/chibuzor-mark.jpg">
-  <link rel="stylesheet" href="/style.css">
   <link rel="canonical" href="https://www.thechibuzornwachukwu.com/research/africa-ai-risk-evidence">
   <script type="application/ld+json">
   {
@@ -109,73 +108,54 @@
   <meta name="twitter:image" content="https://www.thechibuzornwachukwu.com/assets/images/social/missing-from-the-record.jpg">
   <meta name="twitter:image:alt" content="Missing from the record, a policy paper by Chibuzor Nwachukwu">
   <meta name="theme-color" content="#5B1A18">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/theme.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <nav class="site-nav">
-    <a href="/" class="nav-logo">Chibuzor Nwachukwu</a>
-    <div class="nav-links">
+  <header class="pv-nav" id="pv-nav">
+    <a href="/" class="pv-nav__logo">Chibuzor Nwachukwu</a>
+    <nav class="pv-nav__links" aria-label="Main">
       <a href="/about">About</a>
       <a href="/smart-machines-lazy-people">Book</a>
-      <a href="/research" class="active" aria-current="page">Research</a>
+      <a href="/research" aria-current="page">Research</a>
       <a href="/writing">Writing</a>
-      <a href="/contact" class="nav-cta">Contact</a>
-    </div>
-    <button class="menu-toggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
+      <a href="/speaking">Speaking</a>
+      <a href="/contact" class="pv-nav__cta">Contact</a>
+    </nav>
+    <button class="pv-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="pv-menu">
+      <span></span><span></span>
     </button>
-  </nav>
+  </header>
 
-  <div class="mobile-menu-overlay">
+  <div class="mobile-menu-overlay" id="pv-menu">
     <div class="mobile-menu-links">
       <a href="/about">About</a>
       <a href="/smart-machines-lazy-people">Book</a>
       <a href="/research" aria-current="page">Research</a>
       <a href="/writing">Writing</a>
+      <a href="/speaking">Speaking</a>
       <a href="/contact" class="nav-cta">Contact</a>
     </div>
   </div>
 
-  <main class="research-page paper-page" id="main">
-    <!-- The paper's own page (15 Dec 2026): the title, what it found, what it asks for, and the PDF -->
-    <article class="rp-numbers paper-page__band" aria-labelledby="paper-title">
-      <div class="rp-numbers__inner">
-        <div class="rp-paper">
-          <div class="rp-paper__text">
-            <h1 class="rp-numbers__title" id="paper-title">Missing from the record</h1>
-            <p class="rp-numbers__lede">How the sources that define AI risk see Africa, and what African governments and global risk mappers should do about it.</p>
-            <p class="paper-feature__action paper-feature__action--light"><a class="paper-feature__link" href="/assets/research/Missing-from-the-Record-Chibuzor-Nwachukwu.pdf" target="_blank" rel="noopener">Read the paper (PDF)</a></p>
-          </div>
-          <div class="rp-paper__book">
-            <a class="book3d" href="/assets/research/Missing-from-the-Record-Chibuzor-Nwachukwu.pdf" target="_blank" rel="noopener" aria-label="Read Missing from the record (PDF)">
-              <span class="book3d__body">
-                <span class="book3d__cover"><img src="/assets/research/missing-from-the-record-cover.webp" alt="" width="720" height="1019"></span>
-                <span class="book3d__spine" aria-hidden="true">Missing from the record</span>
-                <span class="book3d__pages" aria-hidden="true"></span>
-                <span class="book3d__back" aria-hidden="true"></span>
-              </span>
-            </a>
-          </div>
+  <main class="np np-paper" id="main">
+    <header class="np-sec pp-head">
+      <div class="np-wrap rs-duo rs-duo--flip pp-duo">
+        <div class="rs-text">
+          <h1 class="np-title pp-title">Missing from the record</h1>
+          <p class="np-lead">How the sources that define AI risk see Africa, and what African governments and global risk mappers should do about it.</p>
+          <p class="np-meta pp-meta">Policy paper, Mission To Scale, 2026</p>
+          <div class="np-actions"><a class="np-btn" href="https://www.thechibuzornwachukwu.com/assets/research/Missing-from-the-Record-Chibuzor-Nwachukwu.pdf" target="_blank" rel="noopener">Read the paper (PDF)</a></div>
         </div>
-        <dl class="rp-figures">
-          <div>
-            <dt>0 of 74</dt>
-            <dd>documents behind the MIT AI Risk Repository are led from an African institution. Only 3 have any author at one.</dd>
-          </div>
-          <div>
-            <dt>None</dt>
-            <dd>of the safety frameworks of Anthropic, OpenAI and Google DeepMind mentions a region, a country or a language.</dd>
-          </div>
-          <div>
-            <dt>1.3%</dt>
-            <dd>of the incidents in the OECD's monitor come from African countries.</dd>
-          </div>
-        </dl>
+        <a class="rs-frame rs-frame--cover" href="https://www.thechibuzornwachukwu.com/assets/research/Missing-from-the-Record-Chibuzor-Nwachukwu.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="/assets/research/missing-from-the-record-cover.webp" alt="" width="720" height="1019">
+        </a>
       </div>
-    </article>
-
-    <div class="paper-page__body">
+    </header>
+    <div class="np-sec np-wrap pol-grid pp-grid">
+      <div class="pol-side"><nav class="pol-toc" aria-label="On this page"><a href="#summary-title">Summary</a><a href="#rec-title">Recommendations</a><a href="#limits-title">Limits</a><a href="#faq-title">Common questions</a><a href="#cite-title">Cite this paper</a></nav><a class="pol-other" href="/research">All research</a></div>
+      <article class="pol-text pp-text">
       <section aria-labelledby="summary-title">
         <h2 id="summary-title">Summary</h2>
         <p>To set AI priorities, governments read the same few sources: the MIT AI Risk Repository, the International AI Safety Report, frameworks of frontier labs, and the incident databases kept by the OECD and the AI Incident Database. This paper checked how often those sources mention Africa, an African country or an African language, as well as who wrote these materials.</p>
@@ -206,7 +186,7 @@
         <p>This paper counts mentions and authorship. A framework can be silent on Africa and still be useful there, and a framework written in Africa could repeat the same blind spots. The incident shares come from one analysis of two databases. Some well-known cases could not be confirmed against a primary source and were left out, so the cases above understate what has happened. Court rulings are cited from press reports, not from the judgments.</p>
       </section>
 
-      <!-- The questions people search about AI risk and Africa, answered from the paper (16 Dec 2026) -->
+      
       <section aria-labelledby="faq-title">
         <h2 id="faq-title">Common questions</h2>
         <h3>What are the risks of AI in Africa?</h3>
@@ -228,74 +208,127 @@
       <section aria-labelledby="cite-title">
         <h2 id="cite-title">Cite this paper</h2>
         <p class="paper-page__cite">Nwachukwu, C. (2026). <i>Missing from the record: how the sources that define AI risk see Africa, and what African governments and global risk mappers should do about it</i>. Mission To Scale. https://www.thechibuzornwachukwu.com/research/africa-ai-risk-evidence</p>
-        <p><a class="map-feature__link" href="/assets/research/Missing-from-the-Record-Chibuzor-Nwachukwu.pdf" target="_blank" rel="noopener">Read the paper (PDF)</a></p>
+        <p><a class="np-btn" href="https://www.thechibuzornwachukwu.com/assets/research/Missing-from-the-Record-Chibuzor-Nwachukwu.pdf" target="_blank" rel="noopener">Read the paper (PDF)</a></p>
       </section>
+    
+      </article>
     </div>
   </main>
-
-  <div class="contact-footer-panel">
-  <section class="contact-preview" id="contact">
-    <h2>Get in touch</h2>
-    <p class="contact-headline">
-      If you hold records of AI harms in an African country, or want to challenge a number in the paper, email me.</p>
-      <!-- Same line on every page until 17 Dec 2026 (owner: copy audit), now one per page:
-      If you supervise research on AI oversight or security, hire for AI governance or assurance work, or want to
-      collaborate on AI oversight research in West Africa, email me. -->
-    <a href="mailto:thechibuzornwachukwu@gmail.com" class="link-arrow">thechibuzornwachukwu@gmail.com</a>
-  </section>
-
-  <footer class="site-footer">
-    <div class="footer-main">
-      <div class="footer-left">
-        <a href="/" class="footer-logo">Chibuzor Nwachukwu</a>
-        <nav class="footer-nav" aria-label="Footer">
-          <a href="/research">Research</a>
-          <a href="/writing">Writing</a>
-          <a href="/projects">Projects</a>
-          <a href="/about">About</a>
-          <a href="/contact">Contact</a>
-          <a href="/musings">Musings</a>
-        </nav>
-      </div>
-      <div class="footer-right">
-        <span class="footer-newsletter-label">Newsletter</span>
-        <form class="footer-newsletter-form" action="https://formspree.io/f/mbdayyqn" method="POST">
-          <input type="email" name="email" placeholder="Enter your email" required>
-          <button type="submit">Subscribe</button>
-        </form>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="footer-social">
-        <a href="https://x.com/thechibuzornwac" target="_blank" rel="noopener" aria-label="X (Twitter)">
-          <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-        </a>
-        <a href="https://linkedin.com/in/thechibuzornwachukwu" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-        </a>
-        <a href="https://github.com/thechibuzornwachukwu" target="_blank" rel="noopener" aria-label="GitHub">
-          <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-        </a>
-        <a href="https://medium.com/@thechibuzornwachukwu" target="_blank" rel="noopener" aria-label="Medium">
-          <svg viewBox="0 0 24 24"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
-        </a>
-        <a href="https://substack.com/@thechibuzornwachukwu" target="_blank" rel="noopener" aria-label="Substack">
-          <svg viewBox="0 0 24 24"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>
-        </a>
-      </div>
-      <div class="footer-legal">
-        <span>&copy; 2026 Chibuzor Nwachukwu</span>
-        <span class="footer-legal-divider">|</span>
-        <a href="/terms">Terms</a>
-        <span class="footer-legal-divider">|</span>
-        <a href="/privacy">Privacy</a>
+  <footer class="pv-foot">
+    <div class="pv-foot__inner">
+      <a class="pv-foot__name" href="/">Chibuzor Nwachukwu</a>
+      <div class="pv-foot__side">
+        <div class="pv-foot__news">
+          <p class="pv-foot__title">Mission To Scale</p>
+          <form class="pv-notify pv-foot__form" action="https://formspree.io/f/mbdayyqn" method="POST">
+            <label class="visually-hidden" for="pv-foot-email">Email</label>
+            <input id="pv-foot-email" type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+        <div class="pv-foot__cols">
+          <nav class="pv-foot__col" aria-label="Explore">
+            <p class="pv-foot__label">Explore</p>
+            <a href="/about">About</a>
+            <a href="/smart-machines-lazy-people">Book</a>
+            <a href="/research">Research</a>
+            <a href="/writing">Writing</a>
+            <a href="/speaking">Speaking</a>
+            <a href="/projects">Projects</a>
+            <a href="/contact">Contact</a>
+            <a href="/musings">Musings</a>
+          </nav>
+          <div class="pv-foot__col">
+            <p class="pv-foot__label">Elsewhere</p>
+            <a href="https://linkedin.com/in/thechibuzornwachukwu" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://substack.com/@thechibuzornwachukwu" target="_blank" rel="noopener">Substack</a>
+            <a href="https://medium.com/@thechibuzornwachukwu" target="_blank" rel="noopener">Medium</a>
+            <a href="https://github.com/thechibuzornwachukwu" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://x.com/thechibuzornwac" target="_blank" rel="noopener">X</a>
+          </div>
+        </div>
+        <p class="pv-foot__legal"><span>&copy; 2026 Chibuzor Nwachukwu</span><a href="/terms">Terms</a><a href="/privacy">Privacy</a></p>
       </div>
     </div>
   </footer>
-  </div>
 
-  <script src="/nav.js"></script>
+  <script>
+  (function () {
+    var nav = document.getElementById('pv-nav');
+    // The bar sits clear over the page's wine band, if it has one, and turns cream once that band has gone.
+    var hero = document.querySelector('.pv-hero, .page-wine, .paper-page__band');
+    var toggle = nav.querySelector('.pv-nav__toggle');
+    var menu = document.getElementById('pv-menu');
+    var lastY = window.scrollY, ticking = false;
+
+    function sync() {
+      var y = window.scrollY;
+      nav.classList.toggle('is-solid', !hero || hero.getBoundingClientRect().bottom <= nav.offsetHeight);
+      if (document.body.classList.contains('menu-open') || y < nav.offsetHeight) {
+        nav.classList.remove('is-hidden');
+      } else if (y > lastY + 4) {
+        nav.classList.add('is-hidden');
+      } else if (y < lastY - 4) {
+        nav.classList.remove('is-hidden');
+      }
+      if (Math.abs(y - lastY) > 4) lastY = y;
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(sync); }
+    }, { passive: true });
+    window.addEventListener('resize', sync);
+    sync();
+
+    function setMenu(on) {
+      menu.classList.toggle('open', on);
+      toggle.classList.toggle('is-open', on);
+      toggle.setAttribute('aria-expanded', on ? 'true' : 'false');
+      toggle.setAttribute('aria-label', on ? 'Close menu' : 'Open menu');
+      document.body.classList.toggle('menu-open', on);
+      sync();
+    }
+    toggle.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
+    menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('open')) setMenu(false); });
+
+    // Sign-ups and the contact form post in the background to Formspree, as on the live site.
+    document.querySelectorAll('form[action^="https://formspree.io/"]').forEach(function (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var btn = form.querySelector('button[type="submit"]');
+        var label = btn ? btn.textContent : '';
+        var note = form.parentNode.querySelector('.pv-form-note');
+        if (!note) {
+          note = document.createElement('p');
+          note.className = 'pv-form-note';
+          note.setAttribute('role', 'status');
+          form.insertAdjacentElement('afterend', note);
+        }
+        var body = new FormData(form);
+        body.append('page', location.pathname);
+        if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+        fetch(form.action, { method: 'POST', body: body, headers: { Accept: 'application/json' } })
+          .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+          .then(function () {
+            form.reset();
+            note.textContent = form.classList.contains('np-form') ? 'Thanks. Your message has been sent.' : "Thanks. You're on the list.";
+          })
+          .catch(function () { note.textContent = 'That did not go through. Please try again.'; })
+          .then(function () { if (btn) { btn.disabled = false; btn.textContent = label; } });
+      });
+    });
+
+    // Same reveal as the live site's nav.js: blocks rise in once as they enter.
+    var items = document.querySelectorAll('.reveal-me, .research__item, .research__now, .editorial-card, .editorial-lead');
+    if (items.length && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+    }
+  })();
+  </script>
   <script data-goatcounter="https://chibuzor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-
 </body>
 </html>

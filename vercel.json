@@ -1,0 +1,12 @@
+{
+  "redirects": [
+    { "source": "/gallery", "destination": "/press-kit#photos", "permanent": true },
+    { "source": "/gallery/", "destination": "/press-kit#photos", "permanent": true },
+    { "source": "/portfolio", "destination": "/projects", "permanent": true },
+    { "source": "/portfolio/", "destination": "/projects", "permanent": true },
+    { "source": "/portfolio/design", "destination": "/projects", "permanent": true },
+    { "source": "/portfolio/design/", "destination": "/projects", "permanent": true },
+    { "source": "/work-with-me", "destination": "/contact", "permanent": true },
+    { "source": "/work-with-me/", "destination": "/contact", "permanent": true }
+  ]
+}

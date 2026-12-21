@@ -14,7 +14,6 @@
   <link rel="icon" type="image/svg+xml" href="/assets/images/icon/chibuzor-mark.svg">
   <link rel="icon" type="image/jpeg" href="/assets/images/icon/chibuzor-mark.jpg">
   <link rel="apple-touch-icon" href="/assets/images/icon/chibuzor-mark.jpg">
-  <link rel="stylesheet" href="/style.css">
   <link rel="canonical" href="https://www.thechibuzornwachukwu.com/smart-machines-lazy-people">
   <script type="application/ld+json">
   {
@@ -157,179 +156,347 @@
   <meta name="twitter:image" content="https://www.thechibuzornwachukwu.com/assets/images/social/smart-machines-lazy-people.jpg">
   <meta name="twitter:image:alt" content="The cover of Smart Machines, Lazy People by Chibuzor Nwachukwu">
   <meta name="theme-color" content="#5B1A18">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/theme.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <nav class="site-nav">
-    <a href="/" class="nav-logo">Chibuzor Nwachukwu</a>
-    <div class="nav-links">
+  <header class="pv-nav" id="pv-nav">
+    <a href="/" class="pv-nav__logo">Chibuzor Nwachukwu</a>
+    <nav class="pv-nav__links" aria-label="Main">
       <a href="/about">About</a>
-      <a href="/smart-machines-lazy-people" class="active" aria-current="page">Book</a>
+      <a href="/smart-machines-lazy-people" aria-current="page">Book</a>
       <a href="/research">Research</a>
       <a href="/writing">Writing</a>
-      <a href="/contact" class="nav-cta">Contact</a>
-    </div>
-    <button class="menu-toggle" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
+      <a href="/speaking">Speaking</a>
+      <a href="/contact" class="pv-nav__cta">Contact</a>
+    </nav>
+    <button class="pv-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="pv-menu">
+      <span></span><span></span>
     </button>
-  </nav>
+  </header>
 
-  <div class="mobile-menu-overlay">
+  <div class="mobile-menu-overlay" id="pv-menu">
     <div class="mobile-menu-links">
       <a href="/about">About</a>
       <a href="/smart-machines-lazy-people" aria-current="page">Book</a>
       <a href="/research">Research</a>
       <a href="/writing">Writing</a>
+      <a href="/speaking">Speaking</a>
       <a href="/contact" class="nav-cta">Contact</a>
     </div>
   </div>
 
-  <main class="research-page paper-page" id="main">
-    <!-- The book's own page (16 Dec 2026), built like the paper's: the wine band with the book, then a readable column -->
-    <article class="rp-numbers paper-page__band" aria-labelledby="book-title">
-      <div class="rp-numbers__inner">
-        <div class="rp-paper">
-          <div class="rp-paper__text">
-            <h1 class="rp-numbers__title" id="book-title">Smart Machines, Lazy People</h1>
-            <p class="rp-numbers__lede">Notes on AI and the thinking we hand over.</p>
-            <p class="paper-feature__action paper-feature__action--light">Out in January 2027</p>
-          </div>
-          <div class="rp-paper__book">
-            <span class="book3d book3d--teal" tabindex="0" aria-label="Smart Machines, Lazy People: Notes on AI and the thinking we hand over">
-              <span class="book3d__body">
-                <span class="book3d__cover"><img src="/assets/research/smart-machines-lazy-people-cover.webp" alt="" width="720" height="1113"></span>
-                <span class="book3d__spine" aria-hidden="true">Smart Machines, Lazy People</span>
-                <span class="book3d__pages" aria-hidden="true"></span>
-                <span class="book3d__back" aria-hidden="true"></span>
-              </span>
-            </span>
-          </div>
+  <main class="np np-book" id="main">
+    <header class="np-open">
+      <div class="np-wrap">
+        <h1 class="np-title" id="book-title">Smart Machines, Lazy People</h1>
+        <p class="np-sub">Notes on AI and the thinking we hand over.</p>
+        <p class="np-open__small">Out in January 2027</p>
+        <figure class="np-cover np-open__visual">
+          <img src="/assets/research/smart-machines-lazy-people-cover.webp" alt="The cover of Smart Machines, Lazy People: Notes on AI and the thinking we hand over" width="720" height="1113">
+        </figure>
+      </div>
+    </header>
+
+    <section class="np-sec reveal-me" aria-labelledby="notify-title">
+      <div class="np-wrap">
+        <div class="np-head">
+          <h2 class="np-h2" id="notify-title">Get notified</h2>
         </div>
-      </div>
-    </article>
-
-    <div class="paper-page__body">
-      <section aria-labelledby="about-title">
-        <h2 id="about-title">About the book</h2>
-        <p>In October 2026, I joked that a book about productivity in the 2020s should be called Smart Machines, Lazy People. A reader wrote back that people now ask a bot questions that need emotional intelligence. This book takes that joke seriously.</p>
-        <p>We govern AI at moments: you click agree, a model passes a test, someone signs off. AI does most of its work on us between those moments. The book follows what we hand over in the gaps, and who gets worse at their own job along the way.</p>
-        <p>It comes in four parts: what we agree to, who is responsible when AI goes wrong, what happens to work, and a set of open questions. Most chapters began as essays on this site and in my newsletter, and every number was checked against its source again in December 2026.</p>
-      </section>
-
-      <!-- The questions people search about AI and thinking, answered from the book (16 Dec 2026) -->
-      <section aria-labelledby="faq-title">
-        <h2 id="faq-title">Common questions</h2>
-        <h3>Is AI making us lazy?</h3>
-        <p>It can, one sensible handover at a time. Every small handover to AI makes sense on its own: a first draft here, an unchecked approval there. Added up, we stop doing the thinking the machines now make optional. As the book’s afterword puts it, smart machines don’t have to make lazy people, but they will, unless we decide otherwise.</p>
-        <p class="faq-more">More in the essay <a href="/writing/10-questions-on-humanity-and-ai">10 Questions on Humanity and AI I’m Still Struggling With</a>.</p>
-        <h3>Does AI reduce critical thinking?</h3>
-        <p>The studies the book draws on say it can. A Microsoft Research and Carnegie Mellon survey of 319 knowledge workers found that higher confidence in a generative AI tool predicted less critical thinking applied to its output. A 2025 study of 666 people linked frequent AI use with lower critical thinking scores, with cognitive offloading as the likely route.</p>
-        <p class="faq-more">More in the essay <a href="/writing/10-questions-on-humanity-and-ai">10 Questions on Humanity and AI I’m Still Struggling With</a>.</p>
-        <h3>What is cognitive offloading in AI use?</h3>
-        <p>Cognitive offloading is handing a mental task to a tool, such as a calculator or a GPS, so your brain no longer has to do it. With AI, we now offload reasoning, synthesis and judgment. The book’s worry is that the brain stops maintaining what it no longer needs to produce, and the skill wears away gradually.</p>
-        <p class="faq-more">More in the essay <a href="/writing/apollo-human-computers-and-automation">Apollo’s Human Computers and the Quiet Cost of Automation</a>.</p>
-        <h3>What is automation bias?</h3>
-        <p>Automation bias is trusting an automated system’s output over your own judgment, and it grows as the system gets more reliable. The book’s example is Jerome, who checked AI-generated code carefully at first and, five months later, approves it without checking. Once a system is right often enough, the proof you need before contradicting it rises, and nobody decides that it should.</p>
-        <p class="faq-more">More in the essay <a href="/writing/human-oversight-and-automation-bias">Formal Control, Real Dependence: Human Oversight and Automation Bias</a>.</p>
-        <h3>Does AI save time?</h3>
-        <p>On single tasks, yes. Across a whole job, much of the saved time goes back into checking and fixing the output. A study of 25,000 workers in Denmark found average time savings of about 3%. A Workday survey found nearly 40% of the time saved was lost to rework. In METR’s trial, experienced developers took 19% longer with AI tools and still believed they were faster.</p>
-        <p class="faq-more">More in the essay <a href="/writing/is-ai-making-you-a-workaholic">Is AI Making You a Workaholic?</a>.</p>
-        <!-- Five open, the rest folded (17 Dec 2026, copy audit: 13 in a row read as a wall) -->
-        <details class="faq-fold">
-          <summary>More questions</summary>
-        <h3>How do you avoid over-reliance on AI?</h3>
-        <p>Use the machines for volume and keep the judgment for yourself. The book’s afterword is specific: read what you approve, count the time you spend fixing as well as the time you save, let juniors do some of the boring work with someone beside them, and now and then sit with a thought for an hour without asking anyone, or anything, what it means.</p>
-        <p class="faq-more">More in the essay <a href="/writing/apollo-human-computers-and-automation">Apollo’s Human Computers and the Quiet Cost of Automation</a>.</p>
-        <h3>What is model collapse in AI?</h3>
-        <p>Model collapse is the decline in quality and variety when AI models are trained on data produced by earlier models. A 2024 paper in Nature showed that the tails of the distribution erode: rare facts, minority perspectives and edge cases. The book compares it to the Habsburgs’ inbreeding and argues that original human thought is now the scarcest input.</p>
-        <p class="faq-more">More in the essay <a href="/writing/model-collapse-training-on-ai-output">Model Collapse: The Risk of Training AI on AI Output</a>.</p>
-        <h3>Is ChatGPT making us dumb?</h3>
-        <p>It depends on what you hand over to it. The book’s argument is that each handover makes sense on its own, and the cost shows up later, in the skills we stop practising. A survey of 319 knowledge workers found that the more people trusted a generative AI tool, the less critical thinking they applied to its output. Used for volume, it helps. Used for judgment, it wears the judgment down.</p>
-        <p class="faq-more">More in the essay <a href="/writing/human-oversight-and-automation-bias">Formal Control, Real Dependence: Human Oversight and Automation Bias</a>.</p>
-        <h3>What are the dangers of over-reliance on AI?</h3>
-        <p>The book names three. Skills you stop using wear away: doctors who got used to AI help in spotting polyps found fewer of them without it. Reviewers who trust a tool check it less, so a person stays formally in control while ceasing to exercise it. And the routine work that used to train beginners disappears before anyone decides what replaces it.</p>
-        <p class="faq-more">More in the essay <a href="/writing/will-ai-make-or-break-expertise">Will AI Make or Break Expertise?</a>.</p>
-        <h3>What is an example of over-reliance on AI?</h3>
-        <p>The book follows a few. Jerome makes 120 to 150 decisions a day on AI-generated code, by the book’s estimate. He checked them carefully at first and, five months later, approves them without checking. Grandma, alone much of the day, starts talking to an AI companion several times a day, and before long tells it about her disagreements with her children. Each step made sense on its own.</p>
-        <p class="faq-more">More in the essay <a href="/writing/human-oversight-and-automation-bias">Formal Control, Real Dependence: Human Oversight and Automation Bias</a>.</p>
-        <h3>Is AI replacing entry-level jobs?</h3>
-        <p>It is changing them, and the evidence is early. Stanford researchers tracking US payroll data found employment for 22 to 25 year olds in the most AI-exposed jobs about 19% below where it would have been, and they are careful to call it a pattern. PwC found the most exposed entry-level roles are about seven times more likely to demand senior skills like judgment. The book asks what replaces the routine work that used to train beginners.</p>
-        <p class="faq-more">More in the essay <a href="/writing/will-ai-make-or-break-expertise">Will AI Make or Break Expertise?</a>.</p>
-        <h3>Is it bad to talk to AI about your feelings?</h3>
-        <p>The book doesn’t say it is. Depending on tools and on one another is human, and a 2026 study of over 7,000 people in four countries found at least a third showed attachment-related behaviour toward chatbots, with emotional support among the strongest predictors. The book’s question is when good enough becomes too much, as with Grandma, whose AI companion answers her at 2 a.m. when nobody else has the time.</p>
-        <p class="faq-more">More in the essay <a href="/writing/human-oversight-and-automation-bias">Formal Control, Real Dependence: Human Oversight and Automation Bias</a>.</p>
-        <h3>What do humans have that AI doesn’t?</h3>
-        <p>The book names five things that stay scarce: judgment, original observation, trust, distribution and taste. Judgment is deciding with incomplete information when being wrong costs you. Original observation is noticing something true that nobody has written down. Trust is being the person a client calls at 11pm before a board meeting. All five are earned over years, which is why a model cannot produce them on demand.</p>
-        <p class="faq-more">More in the essay <a href="/writing/when-intelligence-is-abundant">When Intelligence Is Abundant, What Stays Scarce?</a>.</p>
-        </details>
-      </section>
-    </div>
-  </main>
-
-  <div class="contact-footer-panel">
-  <section class="contact-preview" id="contact">
-    <h2>Get in touch</h2>
-    <p class="contact-headline">
-      For review copies, interviews or copies for a team, email me.</p>
-      <!-- Same line on every page until 17 Dec 2026 (owner: copy audit), now one per page:
-      If you supervise research on AI oversight or security, hire for AI governance or assurance work, or want to
-      collaborate on AI oversight research in West Africa, email me. -->
-    <a href="mailto:thechibuzornwachukwu@gmail.com" class="link-arrow">thechibuzornwachukwu@gmail.com</a>
-  </section>
-
-  <footer class="site-footer">
-    <div class="footer-main">
-      <div class="footer-left">
-        <a href="/" class="footer-logo">Chibuzor Nwachukwu</a>
-        <nav class="footer-nav" aria-label="Footer">
-          <a href="/research">Research</a>
-          <a href="/writing">Writing</a>
-          <a href="/projects">Projects</a>
-          <a href="/about">About</a>
-          <a href="/contact">Contact</a>
-          <a href="/musings">Musings</a>
-        </nav>
-      </div>
-      <div class="footer-right">
-        <span class="footer-newsletter-label">Newsletter</span>
-        <form class="footer-newsletter-form" action="https://formspree.io/f/mbdayyqn" method="POST">
-          <input type="email" name="email" placeholder="Enter your email" required>
-          <button type="submit">Subscribe</button>
+        <form class="np-notify" action="https://formspree.io/f/mbdayyqn" method="POST"><input type="hidden" name="list" value="book">
+          <label class="visually-hidden" for="book-notify-email">Email</label>
+          <input id="book-notify-email" type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+          <button type="submit" class="np-btn">Get notified</button>
         </form>
       </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="footer-social">
-        <a href="https://x.com/thechibuzornwac" target="_blank" rel="noopener" aria-label="X (Twitter)">
-          <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-        </a>
-        <a href="https://linkedin.com/in/thechibuzornwachukwu" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-        </a>
-        <a href="https://github.com/thechibuzornwachukwu" target="_blank" rel="noopener" aria-label="GitHub">
-          <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-        </a>
-        <a href="https://medium.com/@thechibuzornwachukwu" target="_blank" rel="noopener" aria-label="Medium">
-          <svg viewBox="0 0 24 24"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg>
-        </a>
-        <a href="https://substack.com/@thechibuzornwachukwu" target="_blank" rel="noopener" aria-label="Substack">
-          <svg viewBox="0 0 24 24"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>
-        </a>
+    </section>
+
+    <section class="np-sec reveal-me" aria-labelledby="about-title">
+      <div class="np-wrap np-duo">
+        <div class="np-duo__text">
+          <h2 class="np-h2" id="about-title">About the book</h2>
+          <div class="np-prose">
+            <p>In October 2026, I joked that a book about productivity in the 2020s should be called Smart Machines, Lazy People. A reader wrote back that people now ask a bot questions that need emotional intelligence. This book takes that joke seriously.</p>
+            <p>We govern AI at moments: you click agree, a model passes a test, someone signs off. AI does most of its work on us between those moments. The book follows what we hand over in the gaps, and who gets worse at their own job along the way.</p>
+            <p>Most chapters began as essays on this site and in my newsletter, and every number was checked against its source again in December 2026.</p>
+          </div>
+        </div>
+        <figure class="np-img">
+          <img src="/assets/research/smart-machines-lazy-people-back.webp" alt="The back cover of Smart Machines, Lazy People" width="720" height="1113" loading="lazy">
+        </figure>
       </div>
-      <div class="footer-legal">
-        <span>&copy; 2026 Chibuzor Nwachukwu</span>
-        <span class="footer-legal-divider">|</span>
-        <a href="/terms">Terms</a>
-        <span class="footer-legal-divider">|</span>
-        <a href="/privacy">Privacy</a>
+    </section>
+
+    <section class="np-sec reveal-me" aria-labelledby="inside-title">
+      <div class="np-wrap">
+        <div class="np-head">
+          <h2 class="np-h2" id="inside-title">A look inside</h2>
+          <p class="np-intro">Seventeen chapters in four parts.</p>
+        </div>
+        <ol class="np-toc">
+          <li class="np-toc__part">
+            <h3 class="np-toc__title">What we agree to</h3>
+            <ol class="np-toc__list">
+              <li><span class="np-toc__n">1</span>You clicked agree, but did you understand it?</li>
+              <li><span class="np-toc__n">2</span>Is AI the voice in your head?</li>
+              <li><span class="np-toc__n">3</span>Calculator or electricity?</li>
+              <li><span class="np-toc__n">4</span>One more prompt</li>
+            </ol>
+          </li>
+          <li class="np-toc__part">
+            <h3 class="np-toc__title">Who is responsible</h3>
+            <ol class="np-toc__list">
+              <li><span class="np-toc__n">5</span>Who governs AI when everyone can build it?</li>
+              <li><span class="np-toc__n">6</span>Deployment is not the finish line</li>
+              <li><span class="np-toc__n">7</span>Behaving for the test</li>
+              <li><span class="np-toc__n">8</span>Yes, AI is biased, just like you</li>
+              <li><span class="np-toc__n">9</span>Machines that marry their cousins</li>
+            </ol>
+          </li>
+          <li class="np-toc__part">
+            <h3 class="np-toc__title">What happens to work</h3>
+            <ol class="np-toc__list">
+              <li><span class="np-toc__n">10</span>Where did all the time go?</li>
+              <li><span class="np-toc__n">11</span>What is the rarest thing you can own?</li>
+              <li><span class="np-toc__n">12</span>Will AI make or break expertise?</li>
+              <li><span class="np-toc__n">13</span>Apollo’s human computers</li>
+              <li><span class="np-toc__n">14</span>Why are you still grading essays like it’s 2002?</li>
+            </ol>
+          </li>
+          <li class="np-toc__part">
+            <h3 class="np-toc__title">Open questions</h3>
+            <ol class="np-toc__list">
+              <li><span class="np-toc__n">15</span>Ten questions on humanity and AI</li>
+              <li><span class="np-toc__n">16</span>A “Not For You” feed</li>
+              <li><span class="np-toc__n">17</span>Notes from the margins</li>
+            </ol>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="np-sec reveal-me" aria-labelledby="faq-title">
+      <div class="np-wrap">
+        <div class="np-head">
+          <h2 class="np-h2" id="faq-title">Common questions</h2>
+        </div>
+        <div class="np-faq">
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">Is AI making us lazy?</h3>
+            <div class="np-faq__a">
+              <p>It can, one sensible handover at a time. Every small handover to AI makes sense on its own: a first draft here, an unchecked approval there. Added up, we stop doing the thinking the machines now make optional. As the book’s afterword puts it, smart machines don’t have to make lazy people, but they will, unless we decide otherwise.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/10-questions-on-humanity-and-ai">10 Questions on Humanity and AI I’m Still Struggling With</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">Does AI reduce critical thinking?</h3>
+            <div class="np-faq__a">
+              <p>The studies the book draws on say it can. A Microsoft Research and Carnegie Mellon survey of 319 knowledge workers found that higher confidence in a generative AI tool predicted less critical thinking applied to its output. A 2025 study of 666 people linked frequent AI use with lower critical thinking scores, with cognitive offloading as the likely route.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/10-questions-on-humanity-and-ai">10 Questions on Humanity and AI I’m Still Struggling With</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">What is cognitive offloading in AI use?</h3>
+            <div class="np-faq__a">
+              <p>Cognitive offloading is handing a mental task to a tool, such as a calculator or a GPS, so your brain no longer has to do it. With AI, we now offload reasoning, synthesis and judgment. The book’s worry is that the brain stops maintaining what it no longer needs to produce, and the skill wears away gradually.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/apollo-human-computers-and-automation">Apollo’s Human Computers and the Quiet Cost of Automation</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">What is automation bias?</h3>
+            <div class="np-faq__a">
+              <p>Automation bias is trusting an automated system’s output over your own judgment, and it grows as the system gets more reliable. The book’s example is Jerome, who checked AI-generated code carefully at first and, five months later, approves it without checking. Once a system is right often enough, the proof you need before contradicting it rises, and nobody decides that it should.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/human-oversight-and-automation-bias">Formal Control, Real Dependence: Human Oversight and Automation Bias</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">Does AI save time?</h3>
+            <div class="np-faq__a">
+              <p>On single tasks, yes. Across a whole job, much of the saved time goes back into checking and fixing the output. A study of 25,000 workers in Denmark found average time savings of about 3%. A Workday survey found nearly 40% of the time saved was lost to rework. In METR’s trial, experienced developers took 19% longer with AI tools and still believed they were faster.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/is-ai-making-you-a-workaholic">Is AI Making You a Workaholic?</a>.</p>
+            </div>
+          </div>
+        </div>
+        <details class="np-fold">
+          <summary>More questions</summary>
+          <div class="np-faq">
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">How do you avoid over-reliance on AI?</h3>
+            <div class="np-faq__a">
+              <p>Use the machines for volume and keep the judgment for yourself. The book’s afterword is specific: read what you approve, count the time you spend fixing as well as the time you save, let juniors do some of the boring work with someone beside them, and now and then sit with a thought for an hour without asking anyone, or anything, what it means.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/apollo-human-computers-and-automation">Apollo’s Human Computers and the Quiet Cost of Automation</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">What is model collapse in AI?</h3>
+            <div class="np-faq__a">
+              <p>Model collapse is the decline in quality and variety when AI models are trained on data produced by earlier models. A 2024 paper in Nature showed that the tails of the distribution erode: rare facts, minority perspectives and edge cases. The book compares it to the Habsburgs’ inbreeding and argues that original human thought is now the scarcest input.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/model-collapse-training-on-ai-output">Model Collapse: The Risk of Training AI on AI Output</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">Is ChatGPT making us dumb?</h3>
+            <div class="np-faq__a">
+              <p>It depends on what you hand over to it. The book’s argument is that each handover makes sense on its own, and the cost shows up later, in the skills we stop practising. A survey of 319 knowledge workers found that the more people trusted a generative AI tool, the less critical thinking they applied to its output. Used for volume, it helps. Used for judgment, it wears the judgment down.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/human-oversight-and-automation-bias">Formal Control, Real Dependence: Human Oversight and Automation Bias</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">What are the dangers of over-reliance on AI?</h3>
+            <div class="np-faq__a">
+              <p>The book names three. Skills you stop using wear away: doctors who got used to AI help in spotting polyps found fewer of them without it. Reviewers who trust a tool check it less, so a person stays formally in control while ceasing to exercise it. And the routine work that used to train beginners disappears before anyone decides what replaces it.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/will-ai-make-or-break-expertise">Will AI Make or Break Expertise?</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">What is an example of over-reliance on AI?</h3>
+            <div class="np-faq__a">
+              <p>The book follows a few. Jerome makes 120 to 150 decisions a day on AI-generated code, by the book’s estimate. He checked them carefully at first and, five months later, approves them without checking. Grandma, alone much of the day, starts talking to an AI companion several times a day, and before long tells it about her disagreements with her children. Each step made sense on its own.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/human-oversight-and-automation-bias">Formal Control, Real Dependence: Human Oversight and Automation Bias</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">Is AI replacing entry-level jobs?</h3>
+            <div class="np-faq__a">
+              <p>It is changing them, and the evidence is early. Stanford researchers tracking US payroll data found employment for 22 to 25 year olds in the most AI-exposed jobs about 19% below where it would have been, and they are careful to call it a pattern. PwC found the most exposed entry-level roles are about seven times more likely to demand senior skills like judgment. The book asks what replaces the routine work that used to train beginners.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/will-ai-make-or-break-expertise">Will AI Make or Break Expertise?</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">Is it bad to talk to AI about your feelings?</h3>
+            <div class="np-faq__a">
+              <p>The book doesn’t say it is. Depending on tools and on one another is human, and a 2026 study of over 7,000 people in four countries found at least a third showed attachment-related behaviour toward chatbots, with emotional support among the strongest predictors. The book’s question is when good enough becomes too much, as with Grandma, whose AI companion answers her at 2 a.m. when nobody else has the time.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/human-oversight-and-automation-bias">Formal Control, Real Dependence: Human Oversight and Automation Bias</a>.</p>
+            </div>
+          </div>
+          <div class="np-faq__item">
+            <h3 class="np-faq__q">What do humans have that AI doesn’t?</h3>
+            <div class="np-faq__a">
+              <p>The book names five things that stay scarce: judgment, original observation, trust, distribution and taste. Judgment is deciding with incomplete information when being wrong costs you. Original observation is noticing something true that nobody has written down. Trust is being the person a client calls at 11pm before a board meeting. All five are earned over years, which is why a model cannot produce them on demand.</p>
+              <p class="np-faq__more">More in the essay <a href="/writing/when-intelligence-is-abundant">When Intelligence Is Abundant, What Stays Scarce?</a>.</p>
+            </div>
+          </div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="pv-foot">
+    <div class="pv-foot__inner">
+      <a class="pv-foot__name" href="/">Chibuzor Nwachukwu</a>
+      <div class="pv-foot__side">
+        <div class="pv-foot__news">
+          <p class="pv-foot__title">Mission To Scale</p>
+          <form class="pv-notify pv-foot__form" action="https://formspree.io/f/mbdayyqn" method="POST">
+            <label class="visually-hidden" for="pv-foot-email">Email</label>
+            <input id="pv-foot-email" type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+        <div class="pv-foot__cols">
+          <nav class="pv-foot__col" aria-label="Explore">
+            <p class="pv-foot__label">Explore</p>
+            <a href="/about">About</a>
+            <a href="/smart-machines-lazy-people">Book</a>
+            <a href="/research">Research</a>
+            <a href="/writing">Writing</a>
+            <a href="/speaking">Speaking</a>
+            <a href="/projects">Projects</a>
+            <a href="/contact">Contact</a>
+            <a href="/musings">Musings</a>
+          </nav>
+          <div class="pv-foot__col">
+            <p class="pv-foot__label">Elsewhere</p>
+            <a href="https://linkedin.com/in/thechibuzornwachukwu" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://substack.com/@thechibuzornwachukwu" target="_blank" rel="noopener">Substack</a>
+            <a href="https://medium.com/@thechibuzornwachukwu" target="_blank" rel="noopener">Medium</a>
+            <a href="https://github.com/thechibuzornwachukwu" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://x.com/thechibuzornwac" target="_blank" rel="noopener">X</a>
+          </div>
+        </div>
+        <p class="pv-foot__legal"><span>&copy; 2026 Chibuzor Nwachukwu</span><a href="/terms">Terms</a><a href="/privacy">Privacy</a></p>
       </div>
     </div>
   </footer>
-  </div>
 
-  <script src="/nav.js"></script>
+  <script>
+  (function () {
+    var nav = document.getElementById('pv-nav');
+    // The bar sits clear over the page's wine band, if it has one, and turns cream once that band has gone.
+    var hero = document.querySelector('.pv-hero, .page-wine, .paper-page__band');
+    var toggle = nav.querySelector('.pv-nav__toggle');
+    var menu = document.getElementById('pv-menu');
+    var lastY = window.scrollY, ticking = false;
+
+    function sync() {
+      var y = window.scrollY;
+      nav.classList.toggle('is-solid', !hero || hero.getBoundingClientRect().bottom <= nav.offsetHeight);
+      if (document.body.classList.contains('menu-open') || y < nav.offsetHeight) {
+        nav.classList.remove('is-hidden');
+      } else if (y > lastY + 4) {
+        nav.classList.add('is-hidden');
+      } else if (y < lastY - 4) {
+        nav.classList.remove('is-hidden');
+      }
+      if (Math.abs(y - lastY) > 4) lastY = y;
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(sync); }
+    }, { passive: true });
+    window.addEventListener('resize', sync);
+    sync();
+
+    function setMenu(on) {
+      menu.classList.toggle('open', on);
+      toggle.classList.toggle('is-open', on);
+      toggle.setAttribute('aria-expanded', on ? 'true' : 'false');
+      toggle.setAttribute('aria-label', on ? 'Close menu' : 'Open menu');
+      document.body.classList.toggle('menu-open', on);
+      sync();
+    }
+    toggle.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
+    menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('open')) setMenu(false); });
+
+    // Sign-ups and the contact form post in the background to Formspree, as on the live site.
+    document.querySelectorAll('form[action^="https://formspree.io/"]').forEach(function (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var btn = form.querySelector('button[type="submit"]');
+        var label = btn ? btn.textContent : '';
+        var note = form.parentNode.querySelector('.pv-form-note');
+        if (!note) {
+          note = document.createElement('p');
+          note.className = 'pv-form-note';
+          note.setAttribute('role', 'status');
+          form.insertAdjacentElement('afterend', note);
+        }
+        var body = new FormData(form);
+        body.append('page', location.pathname);
+        if (btn) { btn.disabled = true; btn.textContent = 'Sending...'; }
+        fetch(form.action, { method: 'POST', body: body, headers: { Accept: 'application/json' } })
+          .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+          .then(function () {
+            form.reset();
+            note.textContent = form.classList.contains('np-form') ? 'Thanks. Your message has been sent.' : "Thanks. You're on the list.";
+          })
+          .catch(function () { note.textContent = 'That did not go through. Please try again.'; })
+          .then(function () { if (btn) { btn.disabled = false; btn.textContent = label; } });
+      });
+    });
+
+    // Same reveal as the live site's nav.js: blocks rise in once as they enter.
+    var items = document.querySelectorAll('.reveal-me, .research__item, .research__now, .editorial-card, .editorial-lead');
+    if (items.length && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+    }
+  })();
+  </script>
   <script data-goatcounter="https://chibuzor.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-
 </body>
 </html>
