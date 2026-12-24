@@ -205,15 +205,34 @@
 
     <section class="np-sec reveal-me" id="preorder" aria-labelledby="preorder-title">
       <div class="np-wrap">
-        <div class="np-head">
-          <h2 class="np-h2" id="preorder-title">Pre-order</h2>
-          <p class="np-intro">₦5,000 until 26 January 2027, then ₦7,500. Outside Nigeria, Selar shows the price in your currency.</p>
+        <div class="po">
+          <div class="po__buy">
+            <h2 class="po__title" id="preorder-title">Pre-order</h2>
+            <p class="po__price"><span class="po__now">₦5,000</span><s class="po__was">₦7,500</s></p>
+            <p class="po__when">Pre-order price until 26 January 2027<span class="po__days" data-launch="2027-01-26T08:00:00Z"></span>.</p>
+            <a class="po__btn" href="https://selar.com/b9553wtyq3" target="_blank" rel="noopener" data-goatcounter-click="preorder-book">Pre-order the ebook</a>
+            <p class="po__fine">Paid on Selar. Outside Nigeria, it shows the price in your currency.</p>
+          </div>
+          <div class="po__side">
+            <h3 class="po__h3">What you get</h3>
+            <ul class="po__list">
+              <li>The ebook, 12 chapters in three parts, in your inbox on launch day</li>
+              <li>14 full-page illustrations, plus a print-quality PDF of all 14 for pre-order buyers</li>
+              <li>Sources for every chapter, each figure checked again in December 2026</li>
+            </ul>
+            <h3 class="po__h3">For teams</h3>
+            <a class="po__pack" href="https://selar.com/b9553wtyq3" target="_blank" rel="noopener" data-goatcounter-click="preorder-team-pack"><span><b>Team pack</b>5 copies and a 45-minute session with your team</span><span class="po__go" aria-hidden="true">→</span></a>
+            <a class="po__pack" href="https://selar.com/b9553wtyq3" target="_blank" rel="noopener" data-goatcounter-click="preorder-org-pack"><span><b>Organisation pack</b>20 copies and a half-day briefing on governing AI after approval</span><span class="po__go" aria-hidden="true">→</span></a>
+          </div>
         </div>
-        <div class="np-actions np-actions--center">
-          <a href="https://selar.com/b9553wtyq3" target="_blank" rel="noopener" class="np-btn" data-goatcounter-click="preorder-book">Pre-order on Selar</a>
-        </div>
-        <p class="np-team">Buying for a team? The 5-copy pack comes with a 45-minute session with your team, and the 20-copy pack with a half-day briefing. Pick a pack on Selar.</p>
       </div>
+      <script>
+      (function () {
+        var el = document.querySelector('.po__days'); if (!el) return;
+        var d = Math.ceil((new Date(el.dataset.launch) - new Date()) / 86400000);
+        if (d > 1) el.textContent = ', ' + d + ' days left'; else if (d === 1) el.textContent = ', last day';
+      })();
+      </script>
     </section>
 
     <section class="np-sec reveal-me" aria-labelledby="about-title">
@@ -407,7 +426,6 @@
             <a href="/speaking">Speaking</a>
             <a href="/projects">Projects</a>
             <a href="/contact">Contact</a>
-            <a href="/musings">Musings</a>
           </nav>
           <div class="pv-foot__col">
             <p class="pv-foot__label">Elsewhere</p>
