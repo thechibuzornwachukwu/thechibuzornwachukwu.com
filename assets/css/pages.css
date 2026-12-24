@@ -1432,3 +1432,9 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
 .pol-text ul.rc p{margin:0;font-size:.98rem;line-height:1.5}
 .pol-text ul.rc li:last-child:nth-child(odd){grid-column:1 / -1;max-width:calc(50% - 1.1rem)}
 @media(max-width:700px){.pol-text ul.rc{grid-template-columns:1fr;gap:1.5rem}.pol-text ul.rc li:last-child:nth-child(odd){max-width:none}}
+
+/* Branded diagram images */
+.pol-text figure.dg{margin:1.6rem 0 0;padding:0}
+.pol-text figure.dg img,.np-paper figure.dg img{display:block;width:100%;max-width:720px;height:auto;border-radius:6px;box-shadow:none;margin:0;transform:none}
+.rs-frame--dg{aspect-ratio:auto;background:none;padding:0;display:block}
+.rs-frame--dg img{display:block;width:100%;height:auto;border-radius:6px}

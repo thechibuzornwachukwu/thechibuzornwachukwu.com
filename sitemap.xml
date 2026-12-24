@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://www.thechibuzornwachukwu.com/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://www.thechibuzornwachukwu.com/about</loc><lastmod>2026-10-15</lastmod></url>
-  <url><loc>https://www.thechibuzornwachukwu.com/research</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.thechibuzornwachukwu.com/research</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://www.thechibuzornwachukwu.com/assets/images/diagrams/adversarial-attacks-rag-llm-success-rates-chibuzor-nwachukwu.webp</image:loc></image:image><image:image><image:loc>https://www.thechibuzornwachukwu.com/assets/images/diagrams/ai-laws-around-the-world-map-chibuzor-nwachukwu.webp</image:loc></image:image></url>
   <url><loc>https://www.thechibuzornwachukwu.com/research/africa-ai-risk-evidence</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://www.thechibuzornwachukwu.com/research/after-the-click</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://www.thechibuzornwachukwu.com/research/cost-of-ai-after-approval</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.thechibuzornwachukwu.com/research/after-the-click</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://www.thechibuzornwachukwu.com/assets/images/diagrams/six-moments-ai-governance-after-the-click-chibuzor-nwachukwu.webp</image:loc></image:image><image:image><image:loc>https://www.thechibuzornwachukwu.com/assets/images/diagrams/ai-governance-recommendations-after-the-click-chibuzor-nwachukwu.webp</image:loc></image:image></url>
+  <url><loc>https://www.thechibuzornwachukwu.com/research/cost-of-ai-after-approval</loc><lastmod>2026-12-24</lastmod><image:image><image:loc>https://www.thechibuzornwachukwu.com/assets/images/diagrams/cost-of-ai-after-approval-key-findings-chibuzor-nwachukwu.webp</image:loc></image:image><image:image><image:loc>https://www.thechibuzornwachukwu.com/assets/images/diagrams/cost-of-ai-after-approval-five-moves-for-leaders-chibuzor-nwachukwu.webp</image:loc></image:image></url>
   <url><loc>https://www.thechibuzornwachukwu.com/ai-regulation-map</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://www.thechibuzornwachukwu.com/smart-machines-lazy-people</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://www.thechibuzornwachukwu.com/projects</loc><lastmod>2026-12-15</lastmod></url>
