@@ -1,12 +1,54 @@
 {
   "redirects": [
-    { "source": "/gallery", "destination": "/press-kit#photos", "permanent": true },
-    { "source": "/gallery/", "destination": "/press-kit#photos", "permanent": true },
-    { "source": "/portfolio", "destination": "/projects", "permanent": true },
-    { "source": "/portfolio/", "destination": "/projects", "permanent": true },
-    { "source": "/portfolio/design", "destination": "/projects", "permanent": true },
-    { "source": "/portfolio/design/", "destination": "/projects", "permanent": true },
-    { "source": "/work-with-me", "destination": "/contact", "permanent": true },
-    { "source": "/work-with-me/", "destination": "/contact", "permanent": true }
+    {
+      "source": "/gallery",
+      "destination": "/press-kit#photos",
+      "permanent": true
+    },
+    {
+      "source": "/gallery/",
+      "destination": "/press-kit#photos",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/design",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio/design/",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/work-with-me",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/work-with-me/",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/assets/research/After-the-Click-the-Test-and-the-Launch-Chibuzor-Nwachukwu.pdf",
+      "destination": "/research/after-the-click/After-the-Click-the-Test-and-the-Launch-Chibuzor-Nwachukwu.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/assets/research/The-Cost-of-AI-After-Approval-Chibuzor-Nwachukwu.pdf",
+      "destination": "/research/cost-of-ai-after-approval/The-Cost-of-AI-After-Approval-Chibuzor-Nwachukwu.pdf",
+      "permanent": true
+    }
   ]
 }

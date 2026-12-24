@@ -1,30 +1,37 @@
 # Chibuzor Nwachukwu
 
-> Chibuzor Nwachukwu works on AI policy and ethics, informed by hands-on work testing how AI systems break. Based in Nigeria. Background in AI engineering and data science.
+> Chibuzor Nwachukwu is a Lagos-based researcher in AI safety, security and governance. He studies how far people and institutions can trust AI, and how to govern it where they cannot. He is the author of Smart Machines, Lazy People (January 2027) and writes the newsletter Mission To Scale.
 
-Current work: AI policy and compliance analyst at a Canadian AI governance company (Sep 2026 to present).
+Current work: AI policy and compliance analyst at a Canadian AI governance company (since September 2026).
 
-Research interests:
+Contact for interviews, talks, team briefings and research collaboration: thechibuzornwachukwu@gmail.com, or https://www.thechibuzornwachukwu.com/contact. Speaking: https://www.thechibuzornwachukwu.com/speaking
 
-- Deepfakes: whether people can tell AI-made images, voices and video from real ones (under way, through the Lagos pilot)
-- Lagos AI Oversight Pilot: a 12-week study of whether people in Lagos catch and override AI errors, using the "Can you spot AI?" web app (in development)
-- Missing from the record: a policy paper on how the sources that define AI risk see Africa (December 2026): https://www.thechibuzornwachukwu.com/research/africa-ai-risk-evidence
-- Smart Machines, Lazy People: What we hand over to AI, and what we become, a book (out January 2027): https://www.thechibuzornwachukwu.com/smart-machines-lazy-people
-- AI laws around the world: a map of where every country stands on AI rules, including withdrawn drafts: https://www.thechibuzornwachukwu.com/ai-regulation-map
-- Adversarial attacks on retrieval-augmented generation (RAG) systems, including an Adversarial Risk Index (completed, undergraduate thesis)
+## Book
 
-Contact: thechibuzornwachukwu@gmail.com
+- [Smart Machines, Lazy People: What we hand over to AI, and what we become](https://www.thechibuzornwachukwu.com/smart-machines-lazy-people): ebook, out 26 January 2027. Pre-order on Selar (https://selar.com/b9553wtyq3) for ₦5,000 until launch day, then ₦7,500; Selar shows the price in the buyer's currency. Team (5 copies, with a 45-minute session) and organisation (20 copies, with a half-day briefing) packs are available. Twelve chapters on what everyday handovers to AI add up to: consent, evaluation, deployment, bias, productivity, expertise and model collapse.
+
+## Papers (free to read and download)
+
+- [After the Click, the Test and the Launch: governing AI over time](https://www.thechibuzornwachukwu.com/research/after-the-click) (white paper, December 2026, 15 pages): six points where AI governance treats a continuing relationship as a single event (consent, evaluation, deployment, oversight, productivity, skill), with recommendations for deployers, data protection authorities, evaluators and employers.
+- [The cost of AI after approval](https://www.thechibuzornwachukwu.com/research/cost-of-ai-after-approval) (report, December 2026, 12 pages): where the risks and hidden costs of AI build up once a system is live, and five moves for leaders.
+- [Missing from the record](https://www.thechibuzornwachukwu.com/research/africa-ai-risk-evidence) (policy paper, December 2026): how the sources that define AI risk see Africa, and what African governments and global risk mappers should do.
+
+## Research and tools
+
+- [AI laws around the world](https://www.thechibuzornwachukwu.com/ai-regulation-map): where every country stands on AI rules, including withdrawn drafts.
+- Lagos AI Oversight Pilot: a 12-week study of whether people in Lagos catch and override AI errors (in development).
+- Deepfakes: whether people can tell AI-made images, voices and video from real ones (under way).
+- Adversarial attacks on retrieval-augmented generation (RAG) systems, including an Adversarial Risk Index (completed undergraduate thesis, Caleb University).
 
 ## Pages
 
 - [About](https://www.thechibuzornwachukwu.com/about): experience, education and credentials
-- [Research](https://www.thechibuzornwachukwu.com/research): the Lagos pilot, the policy paper, the RAG security thesis and the AI regulation map
-- [Missing from the record](https://www.thechibuzornwachukwu.com/research/africa-ai-risk-evidence): the policy paper, with its findings and recommendations
-- [AI laws around the world](https://www.thechibuzornwachukwu.com/ai-regulation-map): AI rules by country
-- [Smart Machines, Lazy People](https://www.thechibuzornwachukwu.com/smart-machines-lazy-people): the book, out January 2027, with common questions on AI, laziness and critical thinking
+- [Research](https://www.thechibuzornwachukwu.com/research): all papers, the AI regulation map and current studies
+- [Speaking](https://www.thechibuzornwachukwu.com/speaking): talks and how to book one
 - [Projects](https://www.thechibuzornwachukwu.com/projects): products built and data analysed
 - [Press kit](https://www.thechibuzornwachukwu.com/press-kit): short and long bios, photos
 - [Contact](https://www.thechibuzornwachukwu.com/contact): email and a short message form
+- [Newsletter](https://thechibuzornwachukwu.substack.com): Mission To Scale on Substack
 
 ## Writing
 
