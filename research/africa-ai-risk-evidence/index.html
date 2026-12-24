@@ -37,70 +37,69 @@
     "publisher": { "@type": "Organization", "name": "Mission To Scale" }
   }
   </script>
-  <script type="application/ld+json">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What are the risks of AI in Africa?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The harms are already documented, though mostly outside the databases most governments read. South Africa withdrew a national AI policy that had invented citations. Content moderators in Kenya have brought court cases. South Africa’s financial regulator flagged deepfake investment scams, and cloned voices appeared in Ghana’s 2024 election. A leading model, GPT-4o, scored 20 to 26 points lower in Yoruba, Hausa and Igbo than in English."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the MIT AI Risk Repository?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It is one of the few sources governments read to set AI priorities, alongside the International AI Safety Report, the safety frameworks of frontier labs, and the incident databases kept by the OECD and the AI Incident Database. I checked who wrote the 74 documents behind it. None is led from an African institution, and only 3 have any author based at one."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is an AI incident database?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "It is a running record of reported AI incidents, and governments read these records to decide which risks matter. This paper checked two: the OECD’s AI incidents monitor and the AI Incident Database. African countries account for about 1.3% of the incidents in the OECD’s monitor and 4.2% of the records in the AI Incident Database, mostly deepfakes, scams and fraud."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is AI incident reporting?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "AI incident reporting lets people tell an official body when an AI system has harmed them, so the harm gets counted. The paper recommends that bodies already planned in national AI strategies, such as Nigeria’s AI governance regulatory body and Kenya’s complaints and redress mechanism, take reports from the public in English, French, Arabic, Portuguese and the main local languages, and publish a yearly summary."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How can governments mitigate AI risks?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Start by collecting the evidence at home. The paper asks African governments to give the oversight bodies their AI strategies already plan the job of receiving incident reports, to require error and override logs for every public-sector AI deployment, to test models in local languages before buying them, and to share incident reports through the African Union, so a harm found in one country is known in the next."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How well does AI work in African languages?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Worse than in English. In the evidence this paper cites, GPT-4o, a leading model, scored 20 to 26 points lower in Yoruba, Hausa and Igbo than in English. So the paper asks governments to test a model in the languages of the people it will serve before buying it, using public African benchmarks such as IrokoBench and AfroBench, and to publish the results with the contract."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much AI risk research comes from Africa?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Very little. None of the 74 documents behind the MIT AI Risk Repository is led from an African institution, and only 3 have any author at one. The safety frameworks of Anthropic, OpenAI and Google DeepMind never mention a region, a country or a language. The paper asks global risk mappers to include work by African institutions and to invite African experts to write sections of the next International AI Safety Report."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "What are the risks of AI in Africa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A range of harms has been documented, although largely not in the databases most governments read. South Africa withdrew a national AI policy that contained invented citations. Kenyan content moderators have taken legal action. South Africa's financial regulator also identified fraudulent 'deepfake' investment schemes, and cloned voices were used in Ghana during its 2024 election. Moreover, one of the most prominent AI models (GPT-4o) performed 20 to 26 points worse in Yoruba, Hausa and Igbo than in English."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the MIT AI Risk Repository?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is one of the few sources governments consult to set AI priorities, besides the International AI Safety Report, the safety frameworks used by leading AI labs, and the incident databases of the OECD and the AI Incident Database. I analysed the 74 documents underlying it. None is led from an African institution and just three have authors affiliated with one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is an AI incident database?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a database tracking reported AI incidents, and governments consult such databases to identify key concerns. This paper analysed two: the OECD AI incidents monitor and the AI Incident Database. Around 1.3% of incidents in the OECD monitor are from African countries, and 4.2% of records in the AI Incident Database. Predominantly these relate to deepfakes, fraud and scams."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is AI incident reporting?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "People can report instances where AI has harmed them to an official body, so that these harms are counted. The paper suggests that oversight bodies already planned in national AI strategies (for example, Nigeria's AI governance regulatory body and Kenya's complaints and redress mechanism) accept reports in English, French, Arabic, Portuguese and key local languages and produce a yearly summary of them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can governments mitigate AI risks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "African governments should give the oversight bodies identified in their own AI strategies the job of receiving incident reports, and ensure that all public sector AI systems keep records of both mistakes made and instances where staff overrode them. They should also test AI models in local languages prior to procurement and share incident reports through the African Union, so that problems recognised in one nation are known in others, the paper says."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How well does AI work in African languages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Worse than in English. A leading model (GPT-4o) performed 20 to 26 points worse in Yoruba, Hausa and Igbo than in English. To address this, the paper recommends that governments test any model they plan to deploy for specific communities on public African benchmarks such as IrokoBench and AfroBench before buying it. Results should then be published along with the contract."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much AI risk research comes from Africa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Very little. None of the 74 documents behind the MIT AI Risk Repository is led from an African institution, and only three have an author at one. Nor do the safety frameworks of Anthropic, OpenAI and Google DeepMind reference any region, country or language. The paper urges global risk mappers to include work by African institutions and to invite African experts to write sections of the next International AI Safety Report."
+      }
     }
-  </script>
+  ]
+}
+</script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta property="og:site_name" content="Chibuzor Nwachukwu">
   <meta property="og:locale" content="en_GB">
@@ -173,41 +172,41 @@
         <h2 id="rec-title">Recommendations</h2>
         <h3>For African governments</h3>
         <ul>
-          <li>Give the oversight bodies already planned in national AI strategies, such as Nigeria's AI governance regulatory body and Kenya's complaints and redress mechanism, the job of receiving AI incident reports from the public, in English, French, Arabic, Portuguese and the main local languages, and of publishing a yearly summary.</li>
-          <li>Require every public-sector AI deployment to log its errors and the times staff override it, and to share those logs with the oversight body.</li>
-          <li>Test models in the languages of the people they will serve before procurement, using public African benchmarks such as IrokoBench and AfroBench, and publish the results with the contract.</li>
-          <li>Share incident reports through the African Union, as its Continental AI Strategy already proposes, so that a harm found in one country is known in the next.</li>
+          <li>Oversight bodies already planned in national AI strategies (for example, Nigeria's AI governance regulatory body and Kenya's complaints and redress mechanism) should be tasked with receiving and processing AI incident reports from members of the public, in English, French, Arabic, Portuguese and key local languages, and then producing an annual summary of these.</li>
+          <li>All government AI systems must record and report any errors made and instances where staff override them.</li>
+          <li>Models should also be tested in the languages of the communities they will serve, using open African benchmarks including IrokoBench and AfroBench, and the results published along with the contract.</li>
+          <li>Incident information should be shared through the African Union, as its Continental AI Strategy proposes, so that problems identified in one country are recognised in another.</li>
         </ul>
         <h3>For global risk mappers</h3>
         <ul>
-          <li>Publish geographic coverage statistics with every update: the share of incidents, frameworks and authors from each region.</li>
-          <li>Take in incident reports through African partners, such as fact-checkers, universities and civil society groups, and accept them in local languages.</li>
-          <li>Include frameworks and evidence written by African institutions, and invite African experts to write sections of the next International AI Safety Report as well as review them.</li>
+          <li>With each update, statistics should be published on the proportion of incidents, frameworks and authors originating from each region.</li>
+          <li>Engage African fact-checkers, universities and civil society groups to receive incident reports, and accept them in local languages.</li>
+          <li>Recognise frameworks and evidence developed by African institutions. Further, encourage African experts to write and review parts of the forthcoming International AI Safety Report.</li>
         </ul>
       </section>
 
       <section aria-labelledby="limits-title">
         <h2 id="limits-title">Limits</h2>
-        <p>This paper counts mentions and authorship. A framework can be silent on Africa and still be useful there, and a framework written in Africa could repeat the same blind spots. The incident shares come from one analysis of two databases. Some well-known cases could not be confirmed against a primary source and were left out, so the cases above understate what has happened. Court rulings are cited from press reports, not from the judgments.</p>
+        <p>This paper counts mentions and authorship, so a framework may ignore Africa and yet still prove helpful there. Conversely, an African-developed framework may also overlook similar issues. Information about incidents was drawn from one analysis of two databases. Some prominent cases could not be verified using primary sources and were excluded, meaning that the cases given do not fully reflect what has occurred. Court rulings referred to here are sourced from media reports rather than the judgments.</p>
       </section>
 
       
       <section aria-labelledby="faq-title">
         <h2 id="faq-title">Common questions</h2>
         <h3>What are the risks of AI in Africa?</h3>
-        <p>The harms are already documented, though mostly outside the databases most governments read. South Africa withdrew a national AI policy that had invented citations. Content moderators in Kenya have brought court cases. South Africa’s financial regulator flagged deepfake investment scams, and cloned voices appeared in Ghana’s 2024 election. A leading model, GPT-4o, scored 20 to 26 points lower in Yoruba, Hausa and Igbo than in English.</p>
+        <p>A range of harms has been documented, although largely not in the databases most governments read. South Africa withdrew a national AI policy that contained invented citations. Kenyan content moderators have taken legal action. South Africa's financial regulator also identified fraudulent 'deepfake' investment schemes, and cloned voices were used in Ghana during its 2024 election. Moreover, one of the most prominent AI models (GPT-4o) performed 20 to 26 points worse in Yoruba, Hausa and Igbo than in English.</p>
         <h3>What is the MIT AI Risk Repository?</h3>
-        <p>It is one of the few sources governments read to set AI priorities, alongside the International AI Safety Report, the safety frameworks of frontier labs, and the incident databases kept by the OECD and the AI Incident Database. I checked who wrote the 74 documents behind it. None is led from an African institution, and only 3 have any author based at one.</p>
+        <p>It is one of the few sources governments consult to set AI priorities, besides the International AI Safety Report, the safety frameworks used by leading AI labs, and the incident databases of the OECD and the AI Incident Database. I analysed the 74 documents underlying it. None is led from an African institution and just three have authors affiliated with one.</p>
         <h3>What is an AI incident database?</h3>
-        <p>It is a running record of reported AI incidents, and governments read these records to decide which risks matter. This paper checked two: the OECD’s AI incidents monitor and the AI Incident Database. African countries account for about 1.3% of the incidents in the OECD’s monitor and 4.2% of the records in the AI Incident Database, mostly deepfakes, scams and fraud.</p>
+        <p>It is a database tracking reported AI incidents, and governments consult such databases to identify key concerns. This paper analysed two: the OECD AI incidents monitor and the AI Incident Database. Around 1.3% of incidents in the OECD monitor are from African countries, and 4.2% of records in the AI Incident Database. Predominantly these relate to deepfakes, fraud and scams.</p>
         <h3>What is AI incident reporting?</h3>
-        <p>AI incident reporting lets people tell an official body when an AI system has harmed them, so the harm gets counted. The paper recommends that bodies already planned in national AI strategies, such as Nigeria’s AI governance regulatory body and Kenya’s complaints and redress mechanism, take reports from the public in English, French, Arabic, Portuguese and the main local languages, and publish a yearly summary.</p>
+        <p>People can report instances where AI has harmed them to an official body, so that these harms are counted. The paper suggests that oversight bodies already planned in national AI strategies (for example, Nigeria's AI governance regulatory body and Kenya's complaints and redress mechanism) accept reports in English, French, Arabic, Portuguese and key local languages and produce a yearly summary of them.</p>
         <h3>How can governments mitigate AI risks?</h3>
-        <p>Start by collecting the evidence at home. The paper asks African governments to give the oversight bodies their AI strategies already plan the job of receiving incident reports, to require error and override logs for every public-sector AI deployment, to test models in local languages before buying them, and to share incident reports through the African Union, so a harm found in one country is known in the next.</p>
+        <p>African governments should give the oversight bodies identified in their own AI strategies the job of receiving incident reports, and ensure that all public sector AI systems keep records of both mistakes made and instances where staff overrode them. They should also test AI models in local languages prior to procurement and share incident reports through the African Union, so that problems recognised in one nation are known in others, the paper says.</p>
         <h3>How well does AI work in African languages?</h3>
-        <p>Worse than in English. In the evidence this paper cites, GPT-4o, a leading model, scored 20 to 26 points lower in Yoruba, Hausa and Igbo than in English. So the paper asks governments to test a model in the languages of the people it will serve before buying it, using public African benchmarks such as IrokoBench and AfroBench, and to publish the results with the contract.</p>
+        <p>Worse than in English. A leading model (GPT-4o) performed 20 to 26 points worse in Yoruba, Hausa and Igbo than in English. To address this, the paper recommends that governments test any model they plan to deploy for specific communities on public African benchmarks such as IrokoBench and AfroBench before buying it. Results should then be published along with the contract.</p>
         <h3>How much AI risk research comes from Africa?</h3>
-        <p>Very little. None of the 74 documents behind the MIT AI Risk Repository is led from an African institution, and only 3 have any author at one. The safety frameworks of Anthropic, OpenAI and Google DeepMind never mention a region, a country or a language. The paper asks global risk mappers to include work by African institutions and to invite African experts to write sections of the next International AI Safety Report.</p>
+        <p>Very little. None of the 74 documents behind the MIT AI Risk Repository is led from an African institution, and only three have an author at one. Nor do the safety frameworks of Anthropic, OpenAI and Google DeepMind reference any region, country or language. The paper urges global risk mappers to include work by African institutions and to invite African experts to write sections of the next International AI Safety Report.</p>
       </section>
 
       <section aria-labelledby="cite-title">
