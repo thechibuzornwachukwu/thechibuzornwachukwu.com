@@ -12,7 +12,7 @@ Contact for interviews, talks, team briefings and research collaboration: thechi
 
 ## Papers (free to read and download)
 
-- [After the Click, the Test and the Launch: governing AI over time](https://www.thechibuzornwachukwu.com/research/after-the-click) (white paper, December 2026, 15 pages): six points where AI governance treats a continuing relationship as a single event (consent, evaluation, deployment, oversight, productivity, skill), with recommendations for deployers, data protection authorities, evaluators and employers.
+- [After the Click, the Test and the Launch: governing AI over time](https://www.thechibuzornwachukwu.com/research/after-the-click) (white paper, December 2026, 13 pages): six points where AI governance treats a continuing relationship as a single event (consent, evaluation, deployment, oversight, productivity, skill), with recommendations for deployers, data protection authorities, evaluators and employers.
 - [The cost of AI after approval](https://www.thechibuzornwachukwu.com/research/cost-of-ai-after-approval) (report, December 2026, 12 pages): where the risks and hidden costs of AI build up once a system is live, and five moves for leaders.
 - [Missing from the record](https://www.thechibuzornwachukwu.com/research/africa-ai-risk-evidence) (policy paper, December 2026): how the sources that define AI risk see Africa, and what African governments and global risk mappers should do.
 
