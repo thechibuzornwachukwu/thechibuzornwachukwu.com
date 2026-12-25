@@ -842,3 +842,5 @@ main h1, main h2, main h3 { text-wrap: balance; }
 
 /* Branded diagram images in the home Research cards */
 .pv-res__frame--dg img{height:100%;width:auto;max-width:100%;object-fit:contain;display:block;border-radius:4px;box-shadow:0 18px 32px -22px rgba(40,2,1,.45)}
+/* 25 Dec: on phones the home page book cover fills the column, so it lines up with the text under it */
+@media (max-width: 860px) { .pv-book__cover { width: 100%; max-width: 440px; } }

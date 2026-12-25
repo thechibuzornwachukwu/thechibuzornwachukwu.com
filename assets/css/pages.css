@@ -1438,3 +1438,10 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
 .pol-text figure.dg img,.np-paper figure.dg img{display:block;width:100%;max-width:720px;height:auto;border-radius:6px;box-shadow:none;margin:0;transform:none}
 .rs-frame--dg{aspect-ratio:auto;background:none;padding:0;display:block}
 .rs-frame--dg img{display:block;width:100%;height:auto;border-radius:6px}
+/* 25 Dec: "Missing from the record" reads like the other papers: left-aligned, no hyphen breaks; full width on phones */
+#who-counts-the-harm .rs-text p { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+@media (max-width: 860px) {
+  #who-counts-the-harm .rs-duo, #who-counts-the-harm .rs-text { width: auto; }
+  #who-counts-the-harm .rs-text p { contain: none; font-size: 15px; }
+  #who-counts-the-harm .rs-frame--cover { contain: none; }
+}
