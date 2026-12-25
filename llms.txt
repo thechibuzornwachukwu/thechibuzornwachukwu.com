@@ -1,6 +1,6 @@
 # Chibuzor Nwachukwu
 
-> Chibuzor Nwachukwu is a Lagos-based researcher in AI safety, security and governance. He studies how far people and institutions can trust AI, and how to govern it where they cannot. He is the author of Smart Machines, Lazy People (January 2027) and writes the newsletter Mission To Scale.
+> Chibuzor Nwachukwu is a researcher and founder in Lagos who studies what happens after people say yes to AI: whether people catch its mistakes, whose harms get counted, and what it costs after approval. He is the author of Smart Machines, Lazy People (January 2027) and writes the newsletter Mission To Scale.
 
 Current work: AI policy and compliance analyst at a Canadian AI governance company (since September 2026).
 

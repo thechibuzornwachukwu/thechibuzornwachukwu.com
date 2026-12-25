@@ -844,3 +844,6 @@ main h1, main h2, main h3 { text-wrap: balance; }
 .pv-res__frame--dg img{height:100%;width:auto;max-width:100%;object-fit:contain;display:block;border-radius:4px;box-shadow:0 18px 32px -22px rgba(40,2,1,.45)}
 /* 25 Dec: on phones the home page book cover fills the column, so it lines up with the text under it */
 @media (max-width: 860px) { .pv-book__cover { width: 100%; max-width: 440px; } }
+/* 25 Dec: a line under the home question that only he can say */
+.pv-hero { align-content: center; row-gap: clamp(20px, 3vw, 36px); }
+.pv-hero__sub { max-width: 34em; margin: 0; font: 400 clamp(16px, 1.35vw, 20px)/1.55 var(--font-main); color: var(--color-muted); text-wrap: balance; }
