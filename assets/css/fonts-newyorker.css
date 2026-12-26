@@ -4,4 +4,4 @@
 @font-face { font-family: "Libre Caslon Text"; src: url("/assets/fonts/newyorker/libre-caslon-text-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 @font-face { font-family: "Libre Caslon Text"; src: url("/assets/fonts/newyorker/libre-caslon-text-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
 :root { --font-display: "Libre Caslon Text", Georgia, serif; }
-.pv-nav__logo { font-family: "Belarus", serif; }
+.pv-nav__logo, .pv-foot__name { font-family: "Belarus", serif; }
