@@ -847,3 +847,6 @@ main h1, main h2, main h3 { text-wrap: balance; }
 /* 25 Dec: a line under the home question that only he can say */
 .pv-hero { align-content: center; row-gap: clamp(20px, 3vw, 36px); }
 .pv-hero__sub { max-width: 34em; margin: 0; font: 400 clamp(16px, 1.35vw, 20px)/1.55 var(--font-main); color: var(--color-muted); text-wrap: balance; }
+/* 26 Dec: hero type 20% smaller, as asked (was clamp(60px, 10vw, 160px) and clamp(16px, 1.35vw, 20px)) */
+.pv-hero__title { font-size: clamp(48px, 8vw, 128px); }
+.pv-hero__sub { font-size: clamp(13px, 1.08vw, 16px); }
