@@ -1446,3 +1446,14 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
   #who-counts-the-harm .rs-text p { contain: none; font-size: 15px; }
   #who-counts-the-harm .rs-frame--cover { contain: none; }
 }
+/* 26 Dec: Writing page lead on wide screens: session video on the left (wider), text on the right, justified */
+@media (min-width: 1001px) {
+  .np-lead-duo { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: clamp(32px, 4vw, 64px); align-items: center; }
+  .np-lead-duo .np-video { order: 1; margin: 0; }
+  .np-lead-duo .np-head { order: 2; margin: 0; max-width: none; text-align: left; }
+  .np-lead-duo .np-head .np-h2, .np-lead-duo .np-head .np-intro, .np-lead-duo .np-head .np-meta { margin-left: 0; margin-right: 0; max-width: none; text-align: left; }
+  .np-lead-duo .np-head .np-h2 { line-height: 1.15; }
+  .np-lead-duo .np-head .np-intro { text-align: justify; hyphens: manual; }
+  .np-lead-duo .np-head .np-meta { justify-content: flex-start; }
+  .np-lead-duo .np-actions--center { justify-content: flex-start; }
+}
