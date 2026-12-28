@@ -850,3 +850,5 @@ main h1, main h2, main h3 { text-wrap: balance; }
 /* 26 Dec: hero type 20% smaller, as asked (was clamp(60px, 10vw, 160px) and clamp(16px, 1.35vw, 20px)) */
 .pv-hero__title { font-size: clamp(48px, 8vw, 128px); }
 .pv-hero__sub { font-size: clamp(13px, 1.08vw, 16px); }
+/* 28 Dec: home Speaking lead in body text, quieter, so the title leads */
+.speak__lead { font-family: var(--font-main); font-size: clamp(16px, calc(1.25vw / var(--zoom, 1)), 19px); line-height: 1.6; color: rgba(249, 244, 243, 0.78); max-width: 30em; text-wrap: pretty; }
