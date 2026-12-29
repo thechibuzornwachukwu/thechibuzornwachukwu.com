@@ -1166,7 +1166,7 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
 .pp-text ul { list-style: disc; padding-left: 1.3em; }
 .pp-text li + li { margin-top: 0.6em; }
 .pp-text .np-btn { margin-top: 20px; }
-.paper-page__cite { font-size: 15px !important; color: var(--color-text); }
+.paper-page__cite { font-size: 15px !important; color: var(--color-text); overflow-wrap: anywhere; }
 
 /* ===== Map page ===== */
 .np-lawmap .aimap { padding-top: calc(var(--pv-nav-h, 64px) + clamp(40px, 6vw, 80px)); padding-inline: var(--np-pad); }
