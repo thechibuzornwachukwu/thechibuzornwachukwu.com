@@ -75,6 +75,7 @@
               <label><input type="radio" name="topic" value="Research" required><span>Research or supervision</span></label>
               <label><input type="radio" name="topic" value="Role"><span>A role or hiring</span></label>
               <label><input type="radio" name="topic" value="Speaking"><span>Speaking or a podcast</span></label>
+              <label><input type="radio" name="topic" value="Partnership"><span>A partnership or collaboration</span></label>
               <label><input type="radio" name="topic" value="Press"><span>Press or an interview</span></label>
               <label><input type="radio" name="topic" value="Other"><span>Something else</span></label>
             </div>
@@ -121,7 +122,36 @@
                 </label>
                 <label><span>Where</span><input type="text" name="talk_place" placeholder="City, or online"></label>
               </div>
+              <label><span>Budget</span>
+                <select name="talk_budget" required>
+                  <option value="">Choose one</option>
+                  <option>Speaker fee</option>
+                  <option>Honorarium</option>
+                  <option>Travel and expenses only</option>
+                  <option>No budget</option>
+                  <option>Not sure yet</option>
+                </select>
+              </label>
               <label><span>Audience and topic</span><textarea name="talk_message" rows="5" required></textarea></label>
+            </div>
+
+            <div class="ct-set" data-for="Partnership">
+              <div class="np-form__pair">
+                <label><span>Organisation</span><input type="text" name="partner_org" autocomplete="organization" required></label>
+                <label><span>Website <em>(optional)</em></span><input type="url" name="partner_link" placeholder="https://"></label>
+              </div>
+              <label><span>Kind of partnership</span>
+                <select name="partner_kind" required>
+                  <option value="">Choose one</option>
+                  <option>Content collaboration</option>
+                  <option>Research or a report</option>
+                  <option>Sponsorship</option>
+                  <option>Book copies for a team or event</option>
+                  <option>Advisory work</option>
+                  <option>Something else</option>
+                </select>
+              </label>
+              <label><span>What do you have in mind?</span><textarea name="partner_message" rows="5" required></textarea></label>
             </div>
 
             <div class="ct-set" data-for="Press">
@@ -264,7 +294,7 @@
     var fields = form.querySelector('.ct-fields');
     var sets = form.querySelectorAll('.ct-set');
     var subject = form.querySelector('input[name="_subject"]');
-    var subjects = { Research: 'Research or supervision', Role: 'A role', Speaking: 'Speaking invitation', Press: 'Press request', Other: 'Website message' };
+    var subjects = { Research: 'Research or supervision', Role: 'A role', Speaking: 'Speaking invitation', Partnership: 'Partnership enquiry', Press: 'Press request', Other: 'Website message' };
     function show(topic) {
       fields.hidden = false;
       sets.forEach(function (s) {
@@ -279,7 +309,7 @@
       r.addEventListener('change', function () { show(r.value); });
     });
     var pre = new URLSearchParams(location.search).get('about');
-    var map = { research: 'Research', role: 'Role', speaking: 'Speaking', press: 'Press', other: 'Other' };
+    var map = { research: 'Research', role: 'Role', speaking: 'Speaking', partnership: 'Partnership', press: 'Press', other: 'Other' };
     if (pre && map[pre]) { var r = form.querySelector('input[value="' + map[pre] + '"]'); r.checked = true; show(map[pre]); }
   })();
   </script>
