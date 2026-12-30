@@ -852,3 +852,8 @@ main h1, main h2, main h3 { text-wrap: balance; }
 .pv-hero__sub { font-size: clamp(13px, 1.08vw, 16px); }
 /* 28 Dec: home Speaking lead in body text, quieter, so the title leads */
 .speak__lead { font-family: var(--font-main); font-size: clamp(16px, calc(1.25vw / var(--zoom, 1)), 19px); line-height: 1.6; color: rgba(249, 244, 243, 0.78); max-width: 30em; text-wrap: pretty; }
+
+/* Featured in: label on top, logos centred under it (owner, 30 Dec 2026) */
+.pv-press { display: block; text-align: center; }
+.pv-press__title { margin: 0 0 clamp(28px, 3.4vw, 44px); padding-right: 0; white-space: normal; text-align: center; }
+.pv-press .pk-logos { justify-content: center; max-width: 1040px; margin: 0 auto; }
