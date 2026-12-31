@@ -1606,14 +1606,18 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
 @media (prefers-reduced-motion: reduce) { .po2__map path { transition: none; } }
 /* Pre-order, map version (Dec 31) */
 .po3 { display: grid; gap: clamp(24px, 3vw, 36px); padding: clamp(36px, 5vw, 72px) clamp(24px, 5vw, 80px); border-radius: 8px; background: var(--color-primary); color: #F4EDE3; }
-.po3__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 32px; }
+.po3__head { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 20px 32px; }
+.po3__text { display: grid; gap: 8px; }
 .po3__title { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(32px, calc(3.6vw / var(--zoom, 1)), 54px); line-height: 1.05; color: #F4EDE3; }
 .po3__sub { margin: 0; font-size: clamp(15px, calc(1.2vw / var(--zoom, 1)), 18px); color: rgba(244, 237, 227, 0.82); }
-.po3__btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.po3__btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-end; }
+.po3 .po2__af path, .po3 .po2__rw path, .po3 .po2__map:has(.po2__rw:hover) .po2__af path { fill: #874139; }
+.po3 .po2__map a:hover path, .po3 .po2__map a:focus-visible path { fill: #F4EDE3; }
 .po3__btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid rgba(244, 237, 227, 0.6); border-radius: 999px; color: #F4EDE3; font-weight: 600; font-size: 16px; text-decoration: none; transition: background-color 0.2s ease, color 0.2s ease; }
 .po3__btn:hover { background: #F4EDE3; color: var(--color-heading); }
 .po3__btn:focus-visible { outline: 2px solid #F4EDE3; outline-offset: 3px; }
 .po3 .po2__pin { opacity: 0; transition: opacity 0.2s ease; }
 .po3 .po2__map:has(.po2__af:hover) .po2__pin--af, .po3 .po2__map:has(.po2__af:focus-visible) .po2__pin--af,
 .po3 .po2__map:has(.po2__rw:hover) .po2__pin--rw, .po3 .po2__map:has(.po2__rw:focus-visible) .po2__pin--rw { opacity: 1; }
-@media (max-width: 640px) { .po3__btn { flex: 1 1 100%; justify-content: center; } }
+@media (max-width: 720px) { .po3__head { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .po3__btns { width: 100%; justify-content: stretch; } .po3__btn { flex: 1 1 100%; justify-content: center; } }
