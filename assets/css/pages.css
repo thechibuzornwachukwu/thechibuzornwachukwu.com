@@ -1528,4 +1528,4 @@ body { background: var(--np-paper) url("/assets/images/paper-grain.webp") repeat
 @media (prefers-reduced-motion: reduce) { .bk-acc__icon::after, .po__store { transition: none; } }
 @media (max-width: 1000px) { .po { grid-template-columns: minmax(0, 1fr); } .po__buy .po__prices, .po__stores { max-width: 560px; } }
 #preorder { scroll-margin-top: 80px; }
-.po__stores:has(> .po__store:only-child) { grid-template-columns: minmax(0, 1fr); max-width: 360px; margin-top: clamp(26px, 3vw, 36px); }
+.po__buy .po__when + .po__stores { margin-top: clamp(28px, 3.4vw, 40px); }
