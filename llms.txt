@@ -1,14 +1,69 @@
 # Chibuzor Nwachukwu
 
-> Chibuzor Nwachukwu is a researcher, founder and author who studies how AI changes the way we think, work and trust each other: whether people catch its mistakes, whose harms get counted, and what it costs after approval. He is the author of Smart Machines, Lazy People (January 2027) and writes the newsletter Mission To Scale.
+> Chibuzor Nwachukwu is an AI safety and governance researcher, founder, product and technology innovator, and author. He works on problems most people overlook. His question is what happens after people say yes to AI: whether they still catch its mistakes, whose harms get recorded, and what it costs once a system is part of everyday work. He is the author of Smart Machines, Lazy People (January 2027) and writes the newsletter Mission To Scale.
 
-Current work: AI policy and compliance analyst at a Canadian AI governance company (since September 2026).
+## In short
 
-Contact for interviews, talks, team briefings and research collaboration: thechibuzornwachukwu@gmail.com, or https://www.thechibuzornwachukwu.com/contact. Speaking: https://www.thechibuzornwachukwu.com/speaking
+- Turns AI law into evidence. At a Canadian AI governance company (since September 2026) he maps the EU AI Act, ISO/IEC 42001 and the NIST AI Risk Management Framework onto testable controls and audit evidence. He built its research base of about 490 AI laws and policies across 278 jurisdictions.
+- Tests whether AI can be trusted to judge AI. On the same company's red-teaming product he examined whether LLM judges could be trusted to score a children's tutoring chatbot across 500 cases, and separates real harms from grader errors in red-team results.
+- Breaks systems to learn how they fail. For his undergraduate thesis he built a retrieval-augmented generation (RAG) pipeline, attacked it, and created an Adversarial Risk Index to score the damage: deleting words at medium strength succeeded 80% of the time.
+- Builds products for overlooked problems. He leads product and engineering on Quotla (since October 2025), an AI assistant that runs quotes, invoices, tax and stock for African small businesses on the web or on WhatsApp, so a trader can see what is left on the shelf and who still owes money from a phone browser. As Chief Product Officer and Product Engineer at Berean (since September 2025) he turned 40+ interviews into the roadmap for Testifi and owns its product direction, review gate and releases. At Valor AI his team built image recognition that grades produce for farmers, vendors and buyers, starting with whether a mango is ripe or spoiling. He also built AI pipelines for DecisionSpaak Technologies in Doha and led Safe Signal, an anonymous reporting product designed around privacy and trust.
+- Writes for a general reader. Thirteen essays on AI policy and ethics, a white paper, a policy paper, three reports and a book, with figures checked against the original studies.
+- Studies the people, not only the models. He is designing a 12-week study of whether traders, students and office workers can tell AI-made media from real and catch errors in AI answers, and wrote a policy paper on how little of the evidence behind AI risk frameworks comes from Africa.
+
+## Where his work is heading
+
+His next step is a research master's in AI security and human oversight (from 2027), then work at an AI safety institute, a standards body or an AI assurance team. The thread running through all of it is the people and problems that get left out: rules for AI assume a person will catch the mistakes, risk evidence comes from a few countries, and tools are rarely built for the trader or the farmer. He studies whether that person can still catch the mistakes, and builds for the people the tools skip.
+
+## Recognition
+
+- First Class BSc in Computer Science, Caleb University (August 2025), CGPA 4.64 out of 5; Vice-Chancellor's List three times.
+- Named Vice-Chancellor for One Day by the Caleb University Council (December 2024).
+- President of the university's chapter of the National Association of Computing Students (2024 to 2025).
+- First place and Most Innovative Solution, BellsTech Hackathon (May 2025), for Valor, an AI tool that judges mango ripeness.
+- Diploma in Product Management, TS Academy, on a full scholarship; BlueDot Impact's The Future of AI course.
+
+## Talks and features
+
+- [Who governs AI when everyone can build it?](https://www.thechibuzornwachukwu.com/speaking) Fireside conversation with Tobi Oladimeji, Data Fellows, 18 September 2026 (48 minutes): accountability, security, data access and shadow AI when staff build their own agents.
+- The Redefiner's Blueprint: page editorial, Future Africa, October 2026.
+
+## Questions he can speak to
+
+- Is AI making us lazy, and what happens to skills nobody practises any more?
+- Who is accountable when anyone can build and deploy AI?
+- Why does a model that passes its test still fail after launch?
+- Do AI rules work if the human in the loop has stopped checking?
+- Whose harms count when the evidence behind AI risk comes from a few countries?
+- Where does the time AI saves actually go?
 
 ## Book
 
-- [Smart Machines, Lazy People: What we hand over to AI, and what we become](https://www.thechibuzornwachukwu.com/smart-machines-lazy-people): ebook, out 26 January 2027. Pre-order price until launch day: $8.99, £6.99 or ₦5,000 (then $10.99, £8.49 or ₦7,500). Order worldwide on Gumroad (https://thechibuzornwachukwu.gumroad.com/l/smart-machines-lazy-people), in dollars, or in Nigeria on Selar (https://selar.com/b9553wtyq3), in naira. Team (5 copies, with a 45-minute session) and organisation (20 copies, with a half-day briefing) packs are available. Twelve chapters on what everyday handovers to AI add up to: consent, evaluation, deployment, bias, productivity, expertise and model collapse.
+- [Smart Machines, Lazy People: What we hand over to AI, and what we become](https://www.thechibuzornwachukwu.com/smart-machines-lazy-people): ebook, out 26 January 2027. Twelve chapters in three parts on what everyday handovers to AI add up to: consent, evaluation, deployment, bias, productivity, expertise and model collapse, with 14 full-page illustrations and sources for every chapter. Pre-order price until launch day: $8.99, £6.99 or ₦5,000 (then $10.99, £8.49 or ₦7,500). Order from Africa on Selar (https://selar.com/b9553wtyq3) or from anywhere else on Gumroad (https://thechibuzornwachukwu.gumroad.com/l/smart-machines-lazy-people). Team packs (5 copies, with a 45-minute session) and organisation packs (20 copies, with a half-day briefing) are available on both.
+
+## Questions the book answers
+
+Each is answered on the book page (https://www.thechibuzornwachukwu.com/smart-machines-lazy-people) and in full in the book:
+
+- Is AI making us lazy?
+- Does AI reduce critical thinking?
+- What is cognitive offloading in AI use?
+- What is automation bias?
+- Does AI save time?
+- How do you avoid over-reliance on AI?
+- What is model collapse in AI?
+- Is ChatGPT making us dumb?
+- What are the dangers of over-reliance on AI?
+- What is an example of over-reliance on AI?
+- Is AI replacing entry-level jobs?
+- Is it bad to talk to AI about your feelings?
+- What do humans have that AI doesn’t?
+- Do people read privacy policies before clicking agree?
+- Who is responsible when an AI chatbot gives wrong information?
+- Can AI models tell when they are being tested?
+- Why do AI systems fail after deployment?
+- Is AI biased?
+- Should schools ban AI?
 
 ## Papers (free to read and download)
 
@@ -57,3 +112,7 @@ Essays on AI policy and ethics. Index: https://www.thechibuzornwachukwu.com/writ
 - [LinkedIn](https://linkedin.com/in/thechibuzornwachukwu)
 - [GitHub](https://github.com/thechibuzornwachukwu)
 - [X](https://x.com/thechibuzornwac)
+
+## Contact
+
+Email: thechibuzornwachukwu@gmail.com. Message form: https://www.thechibuzornwachukwu.com/contact. Talks: https://www.thechibuzornwachukwu.com/speaking. Bios and photos: https://www.thechibuzornwachukwu.com/press-kit
